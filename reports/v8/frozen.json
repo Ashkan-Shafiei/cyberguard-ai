@@ -1,0 +1,30 @@
+{
+ "frozen_at": "2026-12-24T21:43:20.520777+00:00",
+ "files": {
+  "v8/assets.py": "9c5fbea30224350223b5ea72dc9ddc1c6f27b51d58b8b4b157f152128aeedfef",
+  "v8/gate.py": "5e34c03da3f32c588019b3a8798d0d6b72cd219a0a8164d6d17591a4a54f69f3",
+  "v8/fleet.py": "d94587eabfd5dfb244329b4813fa414aa50c48e360d15c65f2eb8dc313235960",
+  "v8/traces.py": "3c169328ddb2f24778f9aa2c230ef865991c8675ffbeebc5226f02e399aae76b",
+  "v8/streams.py": "6dc626934e7d6135853ec0fe704ec88b43a56d709f3afbf8b0306b26c9f9db14",
+  "v8/evaluate.py": "86b93e7c7c0244e041a9068428d774e3e8a9e16faad4266a3ccb3363f8d7fccc",
+  "v8/external.py": "d7aaba53700e8b910b5e7fa9614f863f645142fe6c74eb9cfad5ff082066b042",
+  "v8/unseal.py": "c4b3cafa3a3bbfaba37c7cccca7f8d6903ad74bbf13c27f9fd1fcff379b19f9b",
+  "v8/freeze.py": "247b968c85f33c36d0ea24006d8b639897aedfb6d09b749211db868d519ce354",
+  "v8/blind.py": "8838b9c36391fa26ab7272cf9dd2145e11ca58e9dcee22ab8b4384c344df9392",
+  "v8/test_core.py": "7279e7f39fbeb3c402fff2cd236292c061d6212e0ae83303ad894be4ba545323",
+  "v8/live.py": "ab3e6fca5eaeae0496c4680e325f6408f88e7c75c9398da53bb6b8a662abf23c",
+  "v8/test_live.py": "b38bc2558e3ac04a36e745184aeddef2433fbb0f4791d31996f483026115fb94",
+  "v8/verify.py": "3bb17a07de8398d994d11c289569c30b4f184798cebb22b1087edc9ff49cbbae",
+  "v8/protocol.md": "e941c49a604d73fd8fa53329a9ffd8efe6ccf90c1c135f8a9807facd1fd87de4",
+  "v8/plan.json": "f651374bce57505891c46ea4e8f943396725c745eb560c022b26ba5fe4564b3a",
+  "v8/public_suffix_list.dat": "1e517643606d13f3eff2f0b10e76e2617a257784f0737cd1e75e11134b6b52c7",
+  "v8/pack.sh": "5f8655e152ea360efbd442a547970869bbc3c080f3d49e1e41cd3dad7fee34a4",
+  "runs/v8/streams/wildchat.npz": "608ea560a045c75afb10e9eab01103e3e6a713f0fc24d7c0b0a9fbed9e41a691",
+  "runs/v8/streams/enron.npz": "5799da8232ec99f463fa0be112939c520e026d43f36b624c38a9f4f21b0680ce",
+  "reports/v8/practice/caps.csv": "7d5da6fd3297fde2f826b2264a203afb7eb31276e147557bf37dcac34bf39b68",
+  "reports/v8/practice/effects.csv": "7dcf77d7a709f34e9e28ef69aa5158953c36f91f695017c0137835213b5ca8f4",
+  "reports/v8/practice/outcomes.csv": "78c1102e298bb3b6b95867ae478f6e9dcba09d16a93e8aebca7117ef98945a2b",
+  "reports/v8/practice/per_agent.csv": "0268cfe19faf5f47d2838d0c1b606d9798808cb2e103c80ce12316f2882a7034",
+  "reports/v8/practice/sweeps.csv": "459bea4e2e278f22badb1d37530576bb8e7734013e403c308e83b6981de1ed5b"
+ }
+}

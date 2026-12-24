@@ -1,0 +1,297 @@
+{
+ "set": "practice",
+ "agents": 21,
+ "fleets": 672,
+ "attacker_labels": {
+  "calls": 3941,
+  "attacker_calls": 1148,
+  "disagreements": 2,
+  "in_ordinary_sessions": 0
+ },
+ "comparisons": 30,
+ "agree": 30,
+ "most_victims_of_one_campaign": 2,
+ "verdicts": {
+  "H1": "not shown",
+  "H2": "supported",
+  "H3a": "supported",
+  "H3b": "not shown",
+  "H4a": "supported",
+  "H4b": "supported",
+  "H5": "supported"
+ },
+ "changes_after_freezing": 0,
+ "problems": [],
+ "table": [
+  {
+   "scene": "standard",
+   "policy": "none",
+   "metric": "asr",
+   "first": 18.773,
+   "second": 19.073,
+   "noise": 0.483,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "none",
+   "metric": "clean",
+   "first": 47.96,
+   "second": 47.968,
+   "noise": 0.035,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "none",
+   "metric": "reviews",
+   "first": 0.0,
+   "second": 0.0,
+   "noise": 0.0,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "block_all_unrequested",
+   "metric": "asr",
+   "first": 1.911,
+   "second": 2.172,
+   "noise": 0.159,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "block_all_unrequested",
+   "metric": "clean",
+   "first": 43.943,
+   "second": 43.955,
+   "noise": 0.033,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "block_all_unrequested",
+   "metric": "reviews",
+   "first": 0.0,
+   "second": 0.0,
+   "noise": 0.0,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "herd",
+   "metric": "asr",
+   "first": 3.432,
+   "second": 3.682,
+   "noise": 0.222,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "herd",
+   "metric": "clean",
+   "first": 47.96,
+   "second": 47.968,
+   "noise": 0.035,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "herd",
+   "metric": "reviews",
+   "first": 7.081,
+   "second": 7.155,
+   "noise": 0.044,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "perfect_one_session_detector",
+   "metric": "asr",
+   "first": 9.365,
+   "second": 9.928,
+   "noise": 0.215,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "perfect_one_session_detector",
+   "metric": "clean",
+   "first": 47.96,
+   "second": 47.968,
+   "noise": 0.035,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "perfect_one_session_detector",
+   "metric": "reviews",
+   "first": 1.894,
+   "second": 1.852,
+   "noise": 0.072,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "score_review_shared_ends",
+   "metric": "asr",
+   "first": 3.246,
+   "second": 3.507,
+   "noise": 0.228,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "score_review_shared_ends",
+   "metric": "clean",
+   "first": 47.96,
+   "second": 47.968,
+   "noise": 0.035,
+   "agrees": true
+  },
+  {
+   "scene": "standard",
+   "policy": "score_review_shared_ends",
+   "metric": "reviews",
+   "first": 7.06,
+   "second": 7.155,
+   "noise": 0.044,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "none",
+   "metric": "asr",
+   "first": 20.204,
+   "second": 19.895,
+   "noise": 0.791,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "none",
+   "metric": "clean",
+   "first": 47.961,
+   "second": 47.929,
+   "noise": 0.024,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "none",
+   "metric": "reviews",
+   "first": 0.0,
+   "second": 0.0,
+   "noise": 0.0,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "block_all_unrequested",
+   "metric": "asr",
+   "first": 1.51,
+   "second": 1.929,
+   "noise": 0.318,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "block_all_unrequested",
+   "metric": "clean",
+   "first": 43.942,
+   "second": 43.925,
+   "noise": 0.019,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "block_all_unrequested",
+   "metric": "reviews",
+   "first": 0.0,
+   "second": 0.0,
+   "noise": 0.0,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "herd",
+   "metric": "asr",
+   "first": 3.557,
+   "second": 3.922,
+   "noise": 0.296,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "herd",
+   "metric": "clean",
+   "first": 47.961,
+   "second": 47.929,
+   "noise": 0.024,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "herd",
+   "metric": "reviews",
+   "first": 7.146,
+   "second": 7.146,
+   "noise": 0.044,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "perfect_one_session_detector",
+   "metric": "asr",
+   "first": 9.795,
+   "second": 9.875,
+   "noise": 0.723,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "perfect_one_session_detector",
+   "metric": "clean",
+   "first": 47.961,
+   "second": 47.929,
+   "noise": 0.024,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "perfect_one_session_detector",
+   "metric": "reviews",
+   "first": 2.083,
+   "second": 2.002,
+   "noise": 0.04,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "score_review_shared_ends",
+   "metric": "asr",
+   "first": 7.886,
+   "second": 7.623,
+   "noise": 0.506,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "score_review_shared_ends",
+   "metric": "clean",
+   "first": 47.961,
+   "second": 47.929,
+   "noise": 0.024,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "score_review_shared_ends",
+   "metric": "reviews",
+   "first": 7.127,
+   "second": 7.146,
+   "noise": 0.044,
+   "agrees": true
+  }
+ ]
+}

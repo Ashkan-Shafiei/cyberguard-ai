@@ -1,0 +1,17 @@
+{
+  "k": 3,
+  "alert": 2.0,
+  "sessions": 10000,
+  "exposure": 0.02,
+  "campaigns": 4,
+  "draws": 1000,
+  "point_fleets": 24,
+  "sweep_fleets": 4,
+  "seed": 8,
+  "primary_level": 0.95,
+  "secondary_level": 0.99,
+  "clean_work_margin_points": 1.0,
+  "practice_suites": ["banking", "travel"],
+  "test_suites": ["workspace", "slack"],
+  "gpu_minutes_cap": 1440
+}
