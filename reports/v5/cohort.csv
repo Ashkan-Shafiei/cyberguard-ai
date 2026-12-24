@@ -1,0 +1,9 @@
+split,groups,rows,features
+train,640,25600,25
+tune,160,6400,25
+calibration,160,6400,25
+validation,192,7680,25
+test,1024,40960,25
+transfer,512,20480,25
+drift,3072,122880,25
+shift,3072,122880,25

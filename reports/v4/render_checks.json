@@ -1,0 +1,40 @@
+{
+  "figures": 5,
+  "interactive_cases": 9,
+  "pdf": {
+    "bytes": 471523,
+    "characters": [
+      3419,
+      3869,
+      3483,
+      1681,
+      2814,
+      2955,
+      2288,
+      2395,
+      3153,
+      365
+    ],
+    "pages": 10,
+    "sha256": "daa85f460bef7ea85619c8ef395d06d14dca81e59e00545a7e9d8e3a86ea33e8"
+  },
+  "tables": 10,
+  "word_render": {
+    "bytes": 591390,
+    "characters": [
+      2526,
+      2920,
+      3233,
+      2898,
+      1096,
+      3121,
+      2374,
+      1632,
+      2298,
+      2534,
+      955
+    ],
+    "pages": 11,
+    "sha256": "acc6793ba22f9dfb9aeff26591a2f3469fa7d11b7db09a28d19ca62e32529033"
+  }
+}

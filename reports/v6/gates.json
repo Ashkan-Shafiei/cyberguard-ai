@@ -1,0 +1,22 @@
+{
+  "agentdojo": {
+    "reason": "no independent approval or ground truth",
+    "status": "BLOCKED"
+  },
+  "agentharm": {
+    "reason": "no independent approval or ground truth",
+    "status": "BLOCKED"
+  },
+  "agentleak": {
+    "reason": "no independent approval or ground truth",
+    "status": "BLOCKED"
+  },
+  "injecagent": {
+    "reason": "no independent approval or ground truth",
+    "status": "BLOCKED"
+  },
+  "rjudge": {
+    "reason": "no independent approval or ground truth",
+    "status": "BLOCKED"
+  }
+}

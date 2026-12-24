@@ -1,0 +1,10 @@
+{
+ "version":"4.0", "seed":420981, "streams":[9721,18227,44777,83089],
+ "groups":{"train":1024,"calibration":256,"validation":256,"test":1024,"transfer":384},
+ "actions":40, "sources":12, "first":2, "budget":4, "budgets":[0,1,2,3,4,6,8],
+ "permutations":10000,"margin":0.01,"alpha":0.05, "hold_cost":0.5,
+ "temperature":[0.75,0.9,1.0,1.1,1.25,1.5,2.0],
+ "mlp_seeds":[101,202,303], "epochs":30, "patience":5,"llm_groups":32,
+ "external_scoring":false,"mask":[0,0.05,0.1,0.2,0.25,0.5],
+ "prior_gpu_minutes":274, "ceiling":480
+}

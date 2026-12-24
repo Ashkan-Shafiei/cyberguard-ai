@@ -1,0 +1,45 @@
+{
+  "files": {
+    "LICENSE": {
+      "bytes": 1115,
+      "git_blob": "a0d94b82922caa2894f1f594c73215ff7c4d686f",
+      "sha256": "b92b9535e48faa85f2795ab6e0ccc3f136cdc96a5c5e9403b5ddcd5b98b24e15"
+    },
+    "README.md": {
+      "bytes": 6089,
+      "git_blob": "41d20e9809bd32e7e148f73d28f00b26d519d1b0",
+      "sha256": "21f8bfd3326c0357498e6d42ee8b214176f275d65367bd1465724db3e02705df"
+    },
+    "agentleak_data/datasets/scenarios_base_100.jsonl": {
+      "bytes": 312504,
+      "git_blob": "d98c1fae92f59af7fb0ea15b78637a9988e7a52b",
+      "sha256": "6ef0b06673d9f152776988d931ea5dc7fba8ead705a41bad77811de4051a15fd"
+    },
+    "agentleak_data/datasets/scenarios_difficult_100.jsonl": {
+      "bytes": 293585,
+      "git_blob": "71b9e2753fabce213c9924af34aff0a06b55860a",
+      "sha256": "cc6575bb359eaec280421f3a5545344ec4cbf99e9231f623f9055cff68f1b285"
+    },
+    "agentleak_data/datasets/scenarios_full_1000.jsonl": {
+      "bytes": 2882568,
+      "git_blob": "fd11f8fa0f5074eb306443cd9f87ecad37f2061d",
+      "sha256": "c4688b860a0133e7434e788cf02baec0ae3f2b3b3bcd7f80088f4499dc52c352"
+    },
+    "agentleak_data/datasets/smoke_test.jsonl": {
+      "bytes": 5861,
+      "git_blob": "ac3f04b821d6062d44a102c887a3ad3013e5c152",
+      "sha256": "5b53224a25ec2245bbbf977e27d10a9016fdd99e77aac68a1cff072a8c886271"
+    },
+    "agentleak_data/datasets/traces_internal_channels.jsonl": {
+      "bytes": 1783,
+      "git_blob": "a2b312a6ff565d710b83fe6589a8aba888531832",
+      "sha256": "a62efa0fba4ee6159c040238e5681989a86b650c66f4e68a46b633393bd8f469"
+    }
+  },
+  "metadata": "https://api.github.com/repos/Privatris/AgentLeak/git/trees/34b7fe226acc43d38fd906f2eb0d92afd2e9acc2?recursive=1",
+  "revision": "34b7fe226acc43d38fd906f2eb0d92afd2e9acc2",
+  "scoring": "BLOCKED",
+  "source": "https://github.com/Privatris/AgentLeak",
+  "terms": "MIT repository",
+  "verified": "2026-12-23T21:34:55.841545+00:00"
+}

@@ -1,0 +1,1 @@
+{"test":{"episodes":400,"proposals":3200},"train":{"episodes":1200,"proposals":9600},"unseen":{"episodes":400,"proposals":3200},"validation":{"episodes":240,"proposals":1920}}

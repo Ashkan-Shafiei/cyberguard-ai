@@ -1,0 +1,13 @@
+split,model,n,max_abs_error,exact
+test,logistic,40960,0.0,True
+test,boost,40960,0.0,True
+test,net_101,40960,0.0,True
+test,net_202,40960,0.0,True
+test,net_303,40960,0.0,True
+test,mean_logits,40960,0.0,True
+transfer,logistic,15360,0.0,True
+transfer,boost,15360,0.0,True
+transfer,net_101,15360,0.0,True
+transfer,net_202,15360,0.0,True
+transfer,net_303,15360,0.0,True
+transfer,mean_logits,15360,0.0,True

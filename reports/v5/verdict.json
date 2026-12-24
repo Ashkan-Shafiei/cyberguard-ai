@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "ordinary": true,
+    "wrong": true
+  },
+  "external": "BLOCKED",
+  "slots": 1720320,
+  "supported": true,
+  "validated": true,
+  "winner": "stack"
+}

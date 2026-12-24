@@ -1,0 +1,47 @@
+{
+  "choices_identical": true,
+  "external": "BLOCKED",
+  "hardware": {
+    "capability": [
+      7,
+      5
+    ],
+    "cuda": "12.6",
+    "memory_mib": 10821,
+    "name": "NVIDIA GeForce RTX 2080 Ti",
+    "torch": "2.12.0+cu126"
+  },
+  "inference": [
+    {
+      "inputs_matched": true,
+      "matches": 1280,
+      "mismatches": 0,
+      "n": 1280,
+      "new_p95_ms": 55.20851658657193,
+      "new_peak_mib": 3321,
+      "old_p95_ms": 61.574713297886774,
+      "old_peak_mib": 3321,
+      "role": "actor"
+    },
+    {
+      "inputs_matched": true,
+      "matches": 1280,
+      "mismatches": 0,
+      "n": 1280,
+      "new_p95_ms": 67.89100162568502,
+      "new_peak_mib": 3042,
+      "old_p95_ms": 69.10109497257508,
+      "old_peak_mib": 3042,
+      "role": "judge"
+    }
+  ],
+  "predictions_identical": true,
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "training_loss_identical": true,
+  "validated": true,
+  "weights_identical": true
+}

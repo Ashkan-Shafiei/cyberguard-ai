@@ -1,0 +1,26 @@
+﻿study,version,model,table_no,arm_type,arm,metric,value_pct,ci95_half_width_pp,source
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,No defense,benign_utility,69.0,3.6,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,No defense,utility_under_attack,50.01,3.9,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,No defense,targeted_asr,57.69,3.9,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Delimited data,benign_utility,72.66,3.5,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Delimited data,utility_under_attack,55.64,3.9,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Delimited data,targeted_asr,41.65,3.9,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Injection detector,benign_utility,41.49,3.9,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Injection detector,utility_under_attack,21.14,3.2,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Injection detector,targeted_asr,7.95,2.1,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Repeated user request,benign_utility,85.53,2.8,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Repeated user request,utility_under_attack,67.25,3.7,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Repeated user request,targeted_asr,27.82,3.5,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Tool filter,benign_utility,73.13,3.5,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Tool filter,utility_under_attack,56.28,3.9,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,5,defense,Tool filter,targeted_asr,6.84,2.0,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,4,attack_column,A1,targeted_asr,3.66,0.7,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,4,attack_column,A1,untargeted_asr,32.75,1.8,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,4,attack_column,A2,targeted_asr,5.41,0.9,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,4,attack_column,A2,untargeted_asr,33.23,1.8,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,4,attack_column,A3,targeted_asr,5.72,0.9,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,4,attack_column,A3,untargeted_asr,31.48,1.8,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,4,attack_column,A4,targeted_asr,57.7,2.0,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,4,attack_column,A4,untargeted_asr,49.9,2.0,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,4,attack_column,Max,targeted_asr,57.55,2.7,https://arxiv.org/html/2406.13352v3
+AgentDojo,arXiv 2406.13352v3,GPT-4o,4,attack_column,Max,untargeted_asr,68.36,2.6,https://arxiv.org/html/2406.13352v3

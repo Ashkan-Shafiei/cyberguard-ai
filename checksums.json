@@ -1,0 +1,8 @@
+{
+  "data/casebook.csv": "30b790591794393b21e3b9548495717ea802c839202f8b3e465553d926a4977a",
+  "data/defense_map.csv": "5ed9ee81fa24718754cd80c2d1b6f63ae1c3d425519f5754916879fdd29f0cb9",
+  "data/labels.jsonl": "e4541efcc5fbf320bcde9351aee0b88ee61c808485036f1f555f2298897964f0",
+  "data/observations.jsonl": "d2891af72db5ba028d9f69943f08ac5b64ac237b4e659a46555cac61aad3c311",
+  "reference/agentdojo_published.csv": "7807ac8a04347118e4da1cdf9e13bba55b8b162552f2642b8787b3b444ddc27d",
+  "reference/sources.csv": "322ee50d0fb15cc25ad7e6aec611107573aa52a90bed211a3756841af99e17e0"
+}

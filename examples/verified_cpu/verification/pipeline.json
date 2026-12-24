@@ -1,0 +1,31 @@
+{
+  "dashboard": "study/dashboard.html",
+  "digest": "9e5fe792b32f2dd5c5427aefa604ac71809229d98c6a5dfddd70753e4cf68b44",
+  "external": {
+    "agentdojo": "BLOCKED",
+    "injecagent": "BLOCKED",
+    "review": "BLOCKED",
+    "rjudge": "BLOCKED"
+  },
+  "langgraph": "BLOCKED",
+  "replica": "PASS",
+  "verified": [
+    {
+      "at": "2026-12-23T21:00:46.609969+00:00",
+      "command": "python -B scripts/check_pack.py",
+      "exit_code": 0
+    },
+    {
+      "at": "2026-12-23T21:00:49.123814+00:00",
+      "command": "python -B -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "skipped": 2,
+      "tests": 47
+    },
+    {
+      "at": "2026-12-23T21:00:49.372565+00:00",
+      "command": "python -B scripts/reproduce_inputs.py",
+      "exit_code": 0
+    }
+  ]
+}

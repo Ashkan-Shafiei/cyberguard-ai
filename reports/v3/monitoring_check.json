@@ -1,0 +1,29 @@
+{
+  "expressions": 6,
+  "grafana": {
+    "dashboard": "cyberguard-demo-v2",
+    "definition_matched": true,
+    "frames": [
+      3,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "interface": "server API",
+    "package": "https://dl.grafana.com/grafana/release/13.4.1/grafana_13.4.1_50820429376_linux_amd64.deb",
+    "panels": 6,
+    "sha256": "df7525dc6bb7b971cc2fda58c25b9ad1823daf71954e8c2f2a57f1b2c1529850",
+    "version": "13.4.1"
+  },
+  "scraped": 7,
+  "series": [
+    3,
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}

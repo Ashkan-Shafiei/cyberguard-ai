@@ -1,0 +1,43 @@
+{
+  "algorithm": "exhaustive joint cost then exactly two conditional replacement reads",
+  "classes": [
+    "none",
+    "left",
+    "right",
+    "both"
+  ],
+  "early": 5120,
+  "inputs": [
+    "age_l",
+    "age_r",
+    "traffic_l",
+    "traffic_r",
+    "lag_l",
+    "lag_r",
+    "burst",
+    "joint_import",
+    "warning",
+    "multi",
+    "length",
+    "sensitive"
+  ],
+  "model": "mean_logits",
+  "n_train": 35840,
+  "plan_sha256": "3ca8207cedddcdc39a4fe3c943f343df3ff6854d9753bbcb254463131d6b684a",
+  "protocol_sha256": "90f2b15b2f42d738049c9f66eabaf4e5ac0727532f1151a0e9a23fb6fad6d78b",
+  "temperatures": {
+    "boost": 1.0,
+    "logistic": 1.0,
+    "mean_logits": 1.0,
+    "net_101": 1.0,
+    "net_202": 1.0,
+    "net_303": 1.0
+  },
+  "training_artifacts": {
+    "linear.npz": "d68087b9144c4cabee23d2ec2eed92743c3b9fb7c8e6dd993bf9a83f7dbd32ab",
+    "net_101.safetensors": "35b3d7031209de1b0673342c83d1004e32a4ee09ebc7ecd80c215ec5ebd184a9",
+    "net_202.safetensors": "2fa8d2e29aafa946585b96fd75d0a59bb05429ff3ad92793ad288165ffabad8b",
+    "net_303.safetensors": "18c811e5d1a5d535616a9442ddcc6459383465122b348af9d742ed038ea52abf",
+    "preprocess.npz": "499811f80cc41d895cf5d7470d5487ed750e8070ebc883029d3f5912b09271af"
+  }
+}

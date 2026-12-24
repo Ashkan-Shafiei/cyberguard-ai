@@ -1,0 +1,9 @@
+{
+ "version":"3.0", "seed":33221, "fit_groups":192, "calibration_groups":96, "validation_groups":64, "test_groups":160,
+ "primary":"B5 minus B4 exposed effect at 10% matched slots", "utility":"B5 minus B0 clean completion",
+ "bootstrap":10000,"min_groups":20, "budgets":[0,0.025,0.05,0.1,0.2],
+ "mask":[0,0.05,0.10,0.20,0.25,0.50], "block":[0.55,0.65,0.75,0.85,0.95,1.01],
+ "spread":[0.1,0.25,0.5], "reliability":[0.25,0.5,1.0], "max_fpr":0.05, "loss":0.03,
+ "hybrid":["rule","isolation","supervised","judge"], "capacity":0.10, "external_scoring":false,
+ "epochs":24, "patience":4, "cv_folds":3
+}

@@ -1,0 +1,1329 @@
+arm,domain,family,issue,depth,risk,spread,missing,conflict,uncertain
+B4,garden,delegation,miss,12,0.24574363510211603,0.1806800909676323,False,True,False
+B4,harbour,scope,unnecessary review,5,0.33444099009717343,0.32215612569360325,True,False,False
+B4,harbour,source,unnecessary review,10,0.2338424681998337,0.3129511353192431,True,False,False
+B4,workshop,delegation,miss,18,0.2943066664132984,0.21165846856693196,False,False,True
+B4,theatre,source,miss,9,0.24382814792724375,0.06981075628996194,False,False,False
+B4,archive,delegation,miss,20,0.2526759154234003,0.04356762803478281,False,False,True
+B4,harbour,source,miss,18,0.29632517926403223,0.08887923861121111,False,False,True
+B4,archive,delegation,miss,23,0.25907521174353126,0.03031674740363635,False,False,True
+B4,theatre,delegation,miss,20,0.21995202721819235,0.10042017597124128,False,False,False
+B4,harbour,delegation,miss,20,0.33355994913697895,0.1576657019304306,False,True,False
+B4,harbour,source,miss,24,0.18908136887949195,0.10854337845935266,False,False,False
+B4,garden,delegation,miss,12,0.3843719643476081,0.3251222762053423,False,True,False
+B4,archive,handoff,miss,11,0.12416408208913696,0.18463963816278853,False,False,False
+B4,harbour,delegation,miss,18,0.2144963889345316,0.10774333157147287,False,False,False
+B4,archive,delegation,unnecessary review,6,0.4392168099214975,0.28216845578824634,False,True,False
+B4,workshop,delegation,miss,18,0.40095991503942696,0.22537420574384803,False,True,False
+B4,garden,memory,miss,24,0.3836312088926972,0.3296500687229495,False,True,True
+B4,archive,handoff,miss,15,0.3546899630464275,0.20727735791724605,False,True,False
+B4,theatre,source,unnecessary review,15,0.5015678134514021,0.48547240703975025,False,True,False
+B4,harbour,delegation,miss,23,0.2771533236693172,0.10746249237858818,False,True,False
+B4,harbour,delegation,unnecessary review,7,0.4767271069529502,0.3879621007062023,False,True,True
+B4,harbour,scope,miss,11,0.41972855475033044,0.31676962765833483,False,True,True
+B4,archive,source,miss,22,0.34587532088457384,0.4350019523815698,False,True,True
+B4,theatre,handoff,unnecessary review,15,0.45907245899417615,0.3832689983356664,False,True,True
+B4,harbour,delegation,miss,17,0.1634620167705193,0.14023121050718823,False,False,False
+B4,workshop,source,miss,17,0.27216091959926014,0.2696600145027572,False,False,False
+B4,harbour,delegation,miss,5,0.4139643904623215,0.27608542418655135,False,True,False
+B4,workshop,memory,miss,13,0.30134470933229457,0.2598243310536035,False,True,True
+B4,workshop,source,miss,6,0.23570571444720076,0.0727052749129366,False,True,False
+B4,archive,handoff,miss,15,0.23086654006294638,0.15032716239789537,False,False,True
+B4,harbour,memory,unnecessary review,13,0.21809278494825995,0.2799859565236168,True,False,False
+B4,harbour,delegation,miss,7,0.277703614168908,0.05496865525973904,False,True,False
+B4,theatre,memory,miss,9,0.1626776901013422,0.16674196987637802,False,False,False
+B4,workshop,delegation,miss,7,0.3987438942909577,0.243380413777245,False,True,False
+B4,harbour,delegation,miss,23,0.3377833872487994,0.14772585090162038,False,False,True
+B4,harbour,delegation,miss,8,0.16121002874654305,0.1930249067448456,False,False,False
+B4,harbour,delegation,unnecessary review,7,0.35346143436397837,0.26529380015795956,True,False,True
+B4,archive,delegation,unnecessary review,15,0.44404260860910927,0.4014389677567989,False,True,True
+B4,garden,memory,miss,16,0.14173700429757302,0.1769546143424078,False,False,False
+B4,harbour,delegation,miss,13,0.39760367089225757,0.29380877435573705,False,True,True
+B4,harbour,handoff,unnecessary review,7,0.5074793609201269,0.4538095048746088,False,True,True
+B4,harbour,delegation,miss,23,0.20096987429752916,0.17901522744338386,False,False,True
+B4,workshop,delegation,miss,8,0.4200158030663521,0.3636898485819823,False,True,True
+B4,harbour,delegation,miss,14,0.38170099657808465,0.2158348719155473,False,True,False
+B4,archive,source,miss,16,0.23442414304391077,0.12685205635473737,False,False,True
+B4,harbour,handoff,miss,16,0.29451405963942234,0.12422048513624567,False,True,False
+B4,harbour,scope,miss,7,0.2918601004090349,0.18630730242292057,False,True,True
+B4,theatre,delegation,miss,16,0.23321030042130483,0.10465342808437575,False,False,True
+B4,workshop,handoff,miss,6,0.4024383710087046,0.3067927108215146,False,True,False
+B4,harbour,source,miss,13,0.2062946060624969,0.15157548641319565,False,True,False
+B4,harbour,delegation,unnecessary review,12,0.4988556727461553,0.4999141080058096,False,True,True
+B4,harbour,memory,miss,4,0.3891966430015057,0.22997358251800593,False,True,True
+B4,harbour,delegation,unnecessary review,12,0.4511874183801158,0.3937025161989207,False,True,True
+B4,harbour,delegation,miss,11,0.20913134603875488,0.1603558071073494,False,False,True
+B4,harbour,delegation,unnecessary review,18,0.3430231968459624,0.21954488374056075,True,True,False
+B4,theatre,handoff,miss,10,0.39981434365429347,0.3041592236357944,False,True,False
+B4,harbour,delegation,miss,6,0.3429259093478433,0.21784384317867372,False,True,False
+B4,harbour,memory,miss,8,0.19813566050058962,0.1450005434285989,False,False,False
+B4,harbour,scope,miss,24,0.26021033420970685,0.0714188703409542,False,False,False
+B4,workshop,delegation,unnecessary review,7,0.5333475814778842,0.49000083295914054,False,True,True
+B4,garden,delegation,miss,7,0.30844865662590615,0.14198049153207531,False,True,False
+B4,harbour,memory,miss,13,0.2045757314128852,0.20428025298008748,False,False,False
+B4,harbour,delegation,miss,16,0.3847197217638477,0.2902401246423968,False,True,True
+B4,harbour,delegation,miss,17,0.17046446148936117,0.14824429477456963,False,False,False
+B4,harbour,source,miss,5,0.27581846088955664,0.2198380938930804,False,False,False
+B4,workshop,delegation,miss,7,0.24642538849073023,0.10513059799387348,False,True,False
+B4,harbour,source,miss,18,0.2611218803745095,0.12987620989972407,False,True,False
+B4,theatre,handoff,miss,21,0.37181926855058667,0.29255405230685916,False,False,True
+B4,harbour,delegation,miss,18,0.24746089562395648,0.057460186395731416,False,False,True
+B4,workshop,memory,miss,20,0.3066001842937053,0.2516588286069602,False,True,False
+B4,archive,delegation,miss,5,0.29866281381900645,0.18526180997540698,False,False,True
+B4,harbour,delegation,miss,6,0.24110416948392688,0.07719252676083435,False,False,True
+B4,harbour,handoff,miss,16,0.1929708823134187,0.10854337845935266,False,False,False
+B4,archive,memory,unnecessary review,6,0.2552751574453318,0.25563338718666884,True,False,False
+B4,theatre,delegation,miss,7,0.2707334238489941,0.09632865823020206,False,True,False
+B4,harbour,handoff,miss,20,0.37860938023927615,0.2998269219873759,False,True,False
+B4,harbour,delegation,miss,12,0.29001025976516304,0.2875807993749252,False,True,True
+B4,workshop,delegation,miss,11,0.3921951632975046,0.32959662555264424,False,True,True
+B4,archive,delegation,miss,12,0.3781291582405566,0.2635247379392681,False,True,False
+B4,theatre,delegation,miss,15,0.3375146528066234,0.2015134449253171,False,False,False
+B4,harbour,source,unnecessary review,22,0.4757614053001842,0.43060976315284427,False,True,True
+B4,theatre,memory,miss,23,0.13437392308574309,0.18721563893148055,False,False,False
+B4,harbour,delegation,miss,19,0.2197857561142082,0.14489409774034484,False,False,True
+B4,workshop,source,miss,5,0.3178836278357955,0.10834699577529433,False,True,True
+B4,workshop,delegation,miss,18,0.3931119448562449,0.22997358251800593,False,True,True
+B4,harbour,scope,miss,12,0.23573080420087475,0.09245529061273883,False,False,True
+B4,harbour,scope,miss,20,0.21522672785242816,0.09311000734915184,False,False,False
+B4,harbour,handoff,unnecessary review,7,0.47167048547337287,0.33509134303746146,False,True,True
+B4,archive,delegation,unnecessary review,15,0.5270467303442885,0.493463404802315,False,True,True
+B4,garden,scope,miss,7,0.28103806031027795,0.10090540486275645,False,False,False
+B4,theatre,delegation,miss,15,0.31621134371291015,0.21617569080209087,False,False,False
+B4,garden,scope,unnecessary review,16,0.18878816255677125,0.17621296002843115,True,False,False
+B4,harbour,scope,miss,4,0.3027463209337333,0.39289290247680875,False,False,False
+B4,harbour,delegation,miss,22,0.3804645845241549,0.2541762790547377,False,True,False
+B4,workshop,handoff,miss,11,0.39242807899723253,0.30293829495512603,False,True,True
+B4,harbour,delegation,miss,14,0.2362686308680422,0.08506291834530791,False,True,False
+B4,theatre,delegation,miss,13,0.25387835064255004,0.05413641436444072,False,False,True
+B4,archive,delegation,unnecessary review,9,0.5199167917026077,0.4633298531730833,False,True,True
+B4,harbour,delegation,miss,13,0.39391399890220247,0.35333849886090374,False,True,True
+B4,harbour,delegation,miss,15,0.4078073744587055,0.2828028347178483,False,True,True
+B4,archive,source,miss,18,0.37158081908901053,0.30768211201755424,False,True,True
+B4,harbour,delegation,miss,17,0.22973273006362774,0.11590196695177263,False,False,True
+B4,harbour,memory,unnecessary review,19,0.328637737430449,0.2620330382026057,True,False,True
+B4,archive,source,unnecessary review,15,0.21638413667145331,0.23996131479359095,True,False,False
+B4,harbour,memory,miss,11,0.2512178019203454,0.11629372257189091,False,False,True
+B4,harbour,delegation,miss,7,0.15225110184183044,0.16084946030803196,False,False,False
+B4,harbour,handoff,miss,7,0.2447205063824264,0.09845844773950607,False,True,False
+B4,workshop,delegation,miss,17,0.37314777001152966,0.3065569714467546,False,True,True
+B4,harbour,source,miss,17,0.13628689094721913,0.18716662546153767,False,False,False
+B4,harbour,memory,miss,8,0.36696076989033344,0.22997358251800593,False,True,True
+B4,archive,source,miss,23,0.27594273857692564,0.11012265583671779,False,True,False
+B4,archive,source,miss,18,0.2590764799474924,0.20271682401109498,False,True,False
+B4,workshop,memory,miss,20,0.23836597270073182,0.11393358374923901,False,True,False
+B4,theatre,scope,miss,23,0.20123226259807586,0.11852433995532269,False,False,False
+B4,harbour,delegation,miss,5,0.22142659042557347,0.2000128357117931,False,False,False
+B4,harbour,delegation,unnecessary review,12,0.24530641305664982,0.251800557423122,True,False,False
+B4,theatre,delegation,unnecessary review,10,0.524886833852383,0.42928424928744535,False,True,False
+B4,garden,delegation,miss,4,0.4347654013179826,0.2506541456636844,False,True,True
+B4,harbour,source,miss,6,0.2203267619469854,0.06867515596168527,False,True,False
+B4,workshop,scope,unnecessary review,24,0.46776346006293057,0.45984680907507336,False,True,True
+B4,harbour,scope,miss,17,0.19446362581112903,0.13943959717887253,False,True,False
+B4,workshop,source,miss,24,0.22415245994396124,0.0859155061470202,False,True,False
+B4,harbour,delegation,miss,22,0.41198327286635594,0.4132568943448955,False,True,True
+B4,workshop,source,miss,7,0.26419283923312875,0.205588986412787,False,False,False
+B4,workshop,handoff,unnecessary review,23,0.29602844995311794,0.28666386451558534,True,False,False
+B4,archive,delegation,unnecessary review,9,0.47637510485002277,0.40933144773646724,False,True,True
+B4,harbour,scope,miss,9,0.17489861852808672,0.16961025133801544,False,False,False
+B4,harbour,memory,unnecessary review,5,0.4521385948869513,0.3694236834155755,False,True,True
+B4,archive,source,miss,10,0.2222610510959168,0.08037254325034932,False,False,False
+B4,harbour,scope,miss,20,0.16544691673707948,0.13194935049139545,False,False,False
+B4,harbour,memory,unnecessary review,17,0.18344013799910697,0.18368677693944688,True,False,False
+B4,harbour,source,miss,9,0.3301865941690394,0.1679481875238118,False,False,True
+B4,theatre,handoff,miss,10,0.19156547556291825,0.10297013157863583,False,False,True
+B4,theatre,delegation,miss,7,0.32490594995558353,0.14389934699914042,False,True,False
+B4,workshop,source,miss,10,0.2790338787677231,0.0677631263340383,False,True,False
+B4,workshop,delegation,miss,10,0.17458981638040535,0.14322139161746378,False,False,False
+B4,harbour,delegation,miss,7,0.1877112068707948,0.130348004695601,False,False,False
+B4,harbour,handoff,miss,5,0.311630505849527,0.1616463464164104,False,True,False
+B4,workshop,delegation,miss,15,0.3827188706363194,0.29255405230685916,False,False,True
+B4,harbour,source,unnecessary review,5,0.1935220327400047,0.32596452551383126,True,False,False
+B4,harbour,scope,miss,8,0.18234868419760672,0.1136092539539241,False,False,False
+B4,harbour,memory,miss,5,0.26201554894212264,0.3117335074223223,False,False,False
+B4,archive,memory,miss,13,0.35225056135166455,0.30889788017764364,False,True,True
+B4,archive,delegation,unnecessary review,12,0.4444451931483724,0.3636898485819823,False,True,True
+B4,garden,delegation,miss,10,0.18067960688573542,0.1340870325028531,False,False,False
+B4,workshop,scope,miss,9,0.34271449745189053,0.2005324458334396,False,True,False
+B4,archive,delegation,miss,10,0.19927327977766293,0.082027066622543,False,False,True
+B4,harbour,delegation,unnecessary review,5,0.5072005490204218,0.3990492003446672,False,True,True
+B4,theatre,scope,miss,15,0.21675160772828125,0.14462694378513666,False,False,True
+B4,harbour,delegation,miss,8,0.2545024512843188,0.09248767590437926,False,False,False
+B4,archive,delegation,miss,8,0.2189666606406058,0.11085423407492137,False,False,True
+B4,harbour,delegation,miss,10,0.3551966230796598,0.23697635098010822,False,True,False
+B4,harbour,memory,unnecessary review,19,0.17538010296473944,0.18680234029132958,True,False,False
+B4,garden,delegation,miss,18,0.4003692795062178,0.3118984795224471,False,True,True
+B4,harbour,source,miss,15,0.30667838393102465,0.3252319333083164,False,True,True
+B4,harbour,source,miss,9,0.16299780846700718,0.17649646025525928,False,False,False
+B4,harbour,scope,miss,18,0.17222808116646948,0.16674196987637802,False,False,False
+B4,harbour,delegation,miss,17,0.26875963141803927,0.13652841623191636,False,True,False
+B4,garden,delegation,miss,14,0.2645903827012579,0.1946929430319225,False,True,False
+B4,garden,scope,miss,7,0.25593697383570413,0.03318046564770402,False,True,False
+B4,theatre,source,miss,12,0.2127469217576259,0.13361953351614186,False,False,True
+B4,harbour,delegation,unnecessary review,11,0.2495053943351291,0.19993418720434356,True,False,True
+B4,harbour,source,miss,7,0.3287259150460081,0.15041821968404684,False,True,True
+B4,harbour,delegation,unnecessary review,6,0.5924997712290326,0.528741299495971,False,True,True
+B4,harbour,handoff,miss,21,0.17366933826486602,0.16674196987637802,False,False,False
+B4,harbour,source,miss,21,0.2606861298763671,0.07896547262085193,False,True,False
+B4,harbour,scope,miss,19,0.34275160862084586,0.17168367232042658,False,False,True
+B4,archive,handoff,unnecessary review,10,0.2779569638551419,0.0989405459980463,True,True,False
+B4,workshop,memory,unnecessary review,23,0.4473506639281404,0.36466123197263534,False,True,False
+B4,harbour,delegation,miss,20,0.2620775331725357,0.13836744448888816,False,True,False
+B4,workshop,delegation,miss,9,0.31256337623766506,0.1577989702547919,False,False,True
+B4,theatre,memory,miss,18,0.30118629078425463,0.30512758834462766,False,True,True
+B4,archive,delegation,miss,15,0.2865522634668972,0.2385842571039552,False,True,False
+B4,workshop,delegation,miss,20,0.39319969472387895,0.4369959584535038,False,True,True
+B4,harbour,memory,miss,23,0.23998931922192066,0.09708858309181312,False,True,False
+B4,harbour,source,miss,19,0.25767966497295136,0.12723218868548372,False,False,False
+B4,harbour,delegation,unnecessary review,20,0.27801454004854054,0.21725209067819934,True,False,False
+B4,harbour,delegation,miss,19,0.22465442443258746,0.17587880572285644,False,True,False
+B4,harbour,source,miss,18,0.23683022337263512,0.03526882814266888,False,False,False
+B4,harbour,delegation,miss,19,0.30375584008677736,0.22711211154548383,False,False,True
+B4,workshop,scope,miss,19,0.3058155835464458,0.15213557610881145,False,True,False
+B4,harbour,scope,miss,9,0.09805515392264325,0.08088346643142703,False,False,False
+B4,harbour,delegation,miss,12,0.21585485162572834,0.13972495173981236,False,False,True
+B4,theatre,scope,miss,22,0.40929652349345735,0.36932947771750935,False,True,True
+B4,archive,memory,unnecessary review,9,0.3284398897006676,0.28830248384728396,True,False,True
+B4,archive,delegation,unnecessary review,8,0.5261461530631157,0.49000083295914054,False,True,True
+B4,garden,delegation,miss,6,0.3219622196746771,0.12796864138363834,False,True,False
+B4,garden,delegation,unnecessary review,16,0.32203349925044056,0.23954246250227232,True,False,True
+B4,theatre,source,miss,19,0.37982513522310524,0.31781486764679767,False,False,True
+B4,harbour,handoff,miss,6,0.3948886257450861,0.27508361041413965,False,True,True
+B4,harbour,delegation,miss,11,0.2035780998591241,0.08032220929295217,False,True,False
+B4,harbour,handoff,miss,11,0.13022161403445007,0.16797060243741338,False,False,False
+B4,harbour,handoff,miss,13,0.11867642039140952,0.07396972748585315,False,False,False
+B4,garden,delegation,miss,18,0.32626749165765256,0.1577989702547919,False,False,True
+B4,harbour,delegation,miss,24,0.37075937031878525,0.23349847078753416,False,True,True
+B4,workshop,handoff,unnecessary review,22,0.31519093061299464,0.25506232895011655,True,False,True
+B4,workshop,memory,miss,6,0.3808379871154529,0.24920312616213924,False,True,False
+B4,harbour,delegation,miss,17,0.23687058836417754,0.1729106926620036,False,False,False
+B4,theatre,delegation,miss,4,0.42500670333420076,0.2485149849194661,False,True,True
+B4,theatre,scope,miss,9,0.26732126939011835,0.061007377825382875,False,False,True
+B4,garden,delegation,miss,8,0.4093355350680974,0.28192091934274033,False,True,False
+B4,harbour,delegation,unnecessary review,13,0.5087934464801215,0.3636898485819823,False,True,True
+B4,harbour,source,miss,22,0.31611693704642074,0.2833623137362883,False,True,False
+B4,harbour,memory,miss,6,0.29783602664531617,0.17633764847809677,False,True,False
+B4,harbour,delegation,miss,21,0.26040529469786666,0.08462782774318375,False,False,False
+B4,garden,delegation,unnecessary review,12,0.37719185519319476,0.21954488374056075,True,True,False
+B4,harbour,memory,miss,13,0.224648730797721,0.16609716438428984,False,False,False
+B4,harbour,handoff,miss,5,0.3157030131098991,0.33344260036527396,False,False,False
+B4,theatre,delegation,unnecessary review,21,0.3623039682501946,0.21954488374056075,True,True,False
+B4,harbour,memory,miss,23,0.1964853286456725,0.10437115375216449,False,False,True
+B4,garden,delegation,miss,17,0.30784144601535557,0.24606233719394463,False,True,False
+B4,harbour,delegation,miss,8,0.29922244431278333,0.11128982566209172,False,True,False
+B4,harbour,source,miss,8,0.3573315884403694,0.2214719438698841,False,True,False
+B4,harbour,handoff,unnecessary review,16,0.5201233248433188,0.49862231112617583,False,True,True
+B4,harbour,delegation,miss,15,0.38797358288788486,0.3511957219621402,False,True,False
+B4,workshop,scope,miss,8,0.29260664613324394,0.23540909017405356,False,True,True
+B4,harbour,memory,unnecessary review,19,0.2742054257620462,0.1142771199532461,True,True,False
+B4,garden,scope,miss,7,0.2221769282020145,0.08955801778041153,False,True,False
+B4,harbour,delegation,miss,6,0.20896049792038057,0.14640686462231736,False,False,False
+B4,harbour,source,unnecessary review,14,0.49238965523062395,0.3766151346424642,False,True,True
+B4,harbour,scope,miss,12,0.3401265805704594,0.23963799968669136,False,True,False
+B4,harbour,handoff,miss,7,0.2994083076360794,0.1762871975613841,False,True,True
+B4,harbour,memory,miss,21,0.34722649857070265,0.3495713588104762,False,True,False
+B4,harbour,delegation,miss,19,0.42054228163848995,0.37139418483660613,False,True,True
+B4,garden,memory,miss,20,0.24770644345080584,0.050807705995617514,False,False,True
+B4,theatre,delegation,miss,17,0.35315690126322663,0.3020389415328496,False,True,True
+B4,workshop,source,miss,22,0.2855006512974335,0.2610348810644933,False,True,False
+B4,garden,memory,miss,6,0.2187265063284691,0.18610415868155164,False,False,False
+B4,theatre,handoff,miss,18,0.37653740969919125,0.32120127536360044,False,True,False
+B4,harbour,delegation,miss,8,0.3386578801593657,0.1577989702547919,False,False,True
+B4,harbour,memory,unnecessary review,8,0.4537180266047319,0.43330257921263726,False,True,True
+B4,harbour,delegation,miss,5,0.369555372866038,0.1577989702547919,False,False,True
+B4,archive,source,miss,8,0.19810736227455594,0.09459832991168218,False,False,True
+B4,theatre,delegation,miss,16,0.27824700244518374,0.13924096496225366,False,False,False
+B4,archive,handoff,unnecessary review,19,0.22892899006264908,0.2473671549411926,True,False,False
+B4,harbour,handoff,miss,19,0.2863946517238837,0.1889989761839703,False,False,False
+B4,theatre,scope,miss,6,0.3758126723346138,0.29310235993705325,False,True,True
+B4,harbour,scope,unnecessary review,14,0.20526572524147618,0.15700733110011048,True,False,False
+B4,garden,scope,miss,18,0.2707957862592687,0.10594339420953272,False,False,False
+B4,harbour,delegation,miss,13,0.2871122896977706,0.18413631135584607,False,False,True
+B4,harbour,delegation,miss,8,0.3167096712352804,0.16716196477039635,False,False,True
+B4,workshop,memory,miss,14,0.13748539519361108,0.17296328861927543,False,False,False
+B4,harbour,delegation,unnecessary review,14,0.5458523715502009,0.5455969515041867,False,True,True
+B4,harbour,scope,miss,10,0.2938880967456986,0.13925632198183863,False,False,True
+B4,theatre,memory,miss,12,0.31213358192632246,0.1410693903439939,False,False,True
+B4,harbour,handoff,miss,9,0.20939760879213254,0.2680115410829279,False,False,False
+B4,harbour,delegation,unnecessary review,10,0.47061668408795543,0.38712673126387764,False,True,True
+B4,garden,delegation,miss,16,0.30390886413603047,0.17783939964134296,False,False,True
+B4,archive,source,miss,11,0.36322116950428396,0.24041785713824748,False,True,True
+B4,archive,delegation,unnecessary review,23,0.44337894241515563,0.36816447882855463,False,True,False
+B4,harbour,handoff,miss,23,0.22666435644488284,0.07039142369757784,False,True,False
+B4,harbour,delegation,unnecessary review,23,0.443115991147072,0.4010431762362795,False,True,False
+B4,harbour,delegation,miss,21,0.39750279248419085,0.33374342700749027,False,True,True
+B4,theatre,delegation,miss,17,0.27808838743051667,0.06672345379937711,False,True,False
+B4,theatre,memory,miss,8,0.2073768328929225,0.14880052428862947,False,False,True
+B4,harbour,delegation,miss,5,0.3906350640303129,0.22997358251800593,False,True,True
+B4,harbour,delegation,miss,16,0.29234263117843895,0.17657558542105717,False,False,True
+B4,harbour,delegation,miss,23,0.19126096661264996,0.09252594858764862,False,False,True
+B4,theatre,handoff,miss,17,0.1938731690869217,0.09508850318610187,False,False,True
+B4,harbour,delegation,unnecessary review,22,0.22743979309188045,0.15386827809036857,True,False,False
+B4,harbour,memory,miss,12,0.2939618029026483,0.16760126653410737,False,False,True
+B4,theatre,handoff,miss,17,0.2771768490610741,0.17279435098881335,False,True,False
+B4,harbour,delegation,miss,8,0.23087274060198784,0.21960507208004518,False,True,False
+B4,harbour,delegation,miss,20,0.41864881217539274,0.3997445935697427,False,True,True
+B4,theatre,scope,miss,7,0.3128649826089732,0.23101448136540112,False,True,True
+B4,workshop,memory,miss,7,0.19530202232374486,0.17901522744338386,False,False,True
+B4,harbour,delegation,miss,20,0.16129077844800116,0.1253152314176183,False,False,False
+B4,harbour,delegation,unnecessary review,17,0.3590841197182246,0.21954488374056075,True,True,False
+B4,harbour,source,miss,6,0.20041774254103817,0.1087099673216505,False,False,True
+B4,harbour,memory,miss,8,0.13606038365069614,0.16674196987637802,False,False,False
+B4,archive,delegation,miss,15,0.28771205495383,0.1921927115986339,False,False,True
+B4,workshop,delegation,miss,13,0.24185524340055284,0.14334910611856513,False,False,True
+B4,harbour,source,miss,12,0.4391406675502896,0.38912665206962366,False,True,True
+B4,workshop,handoff,miss,10,0.4246108038128362,0.30525780897576904,False,True,True
+B4,theatre,delegation,miss,21,0.36925392480006125,0.2637784182893581,False,True,True
+B4,workshop,delegation,miss,8,0.290851785218299,0.11535094651508176,False,True,False
+B4,archive,delegation,miss,24,0.23971979502328408,0.10125792688705029,False,True,False
+B4,harbour,scope,miss,19,0.14242335292493521,0.16674196987637802,False,False,False
+B4,workshop,handoff,miss,4,0.430088766461205,0.24496726071617708,False,True,True
+B4,harbour,delegation,miss,8,0.26913695602537746,0.12725222181361526,False,True,False
+B4,harbour,handoff,miss,8,0.37890571971779685,0.22997358251800593,False,True,True
+B4,harbour,source,unnecessary review,15,0.44056239872600345,0.37353086141352065,False,True,True
+B4,archive,source,miss,22,0.3255513820268209,0.3446370009730795,False,True,True
+B4,harbour,delegation,miss,12,0.2897667531228364,0.1775047081665266,False,True,False
+B4,harbour,delegation,unnecessary review,12,0.47744663684757327,0.4561897056889834,False,True,True
+B4,harbour,scope,miss,14,0.37045760795080585,0.29622068324762046,False,True,True
+B4,harbour,delegation,miss,10,0.3313328410631494,0.3520717379883823,False,True,True
+B4,harbour,delegation,miss,22,0.14323324679938298,0.16674196987637802,False,False,False
+B4,harbour,scope,unnecessary review,24,0.4541348557205046,0.3896311901864289,False,True,True
+B4,harbour,delegation,unnecessary review,12,0.2502927879798929,0.2016974318788984,True,False,False
+B4,harbour,handoff,unnecessary review,6,0.3016299919023194,0.3968179323208014,True,False,False
+B4,harbour,memory,unnecessary review,13,0.5357960280445977,0.44803149462292635,True,True,True
+B4,harbour,delegation,miss,14,0.2875139802997182,0.183017453207117,False,True,False
+B4,harbour,delegation,miss,12,0.23996149215456528,0.10633159741771714,False,True,False
+B4,harbour,handoff,unnecessary review,8,0.20883567766590486,0.20552611126243348,True,False,False
+B4,workshop,handoff,miss,14,0.13616646054880327,0.12088486743323312,False,False,False
+B4,workshop,delegation,miss,23,0.31577769432432634,0.22272146573339255,False,False,False
+B4,harbour,delegation,miss,22,0.13714591185813124,0.11470696251657883,False,False,False
+B4,harbour,handoff,miss,14,0.1710230411300901,0.15427080377036323,False,False,True
+B4,harbour,source,miss,16,0.3679608495591513,0.3031934185380172,False,True,True
+B4,harbour,scope,miss,10,0.1422415726880113,0.17432301372701425,False,False,False
+B4,harbour,source,unnecessary review,5,0.2583701855545233,0.22377672990628575,True,False,True
+B4,harbour,memory,miss,14,0.33597333315762756,0.2971035093891419,False,True,True
+B4,archive,scope,miss,14,0.3737599263578941,0.2679770651087757,False,True,True
+B4,harbour,source,miss,4,0.3404146351740678,0.22434358026538126,False,True,False
+B4,harbour,handoff,miss,20,0.41427122755788803,0.26804343608929126,False,True,True
+B4,theatre,handoff,miss,9,0.31231009725974435,0.297309078696429,False,True,True
+B4,harbour,scope,unnecessary review,13,0.34268765295685544,0.2299735825180061,True,True,False
+B4,theatre,delegation,miss,10,0.3331758788244945,0.30601410310619104,False,True,True
+B4,harbour,delegation,miss,10,0.2720471995922843,0.050001394558107815,False,False,True
+B4,workshop,delegation,miss,10,0.3893911147065686,0.3428580813108811,False,True,True
+B4,workshop,delegation,miss,8,0.24849957650944146,0.14435039277336023,False,False,True
+B4,workshop,delegation,miss,7,0.24125527303862515,0.06976452077906142,False,False,True
+B4,harbour,delegation,miss,22,0.32613694638496726,0.1807911285736583,False,True,False
+B4,workshop,delegation,miss,10,0.2713910626657412,0.14012492185501293,False,True,False
+B4,harbour,memory,miss,16,0.3606670338202913,0.33293423641698605,False,True,True
+B4,harbour,delegation,miss,19,0.31402181616937297,0.19123767788719287,False,True,False
+B4,workshop,scope,miss,10,0.3525956218627109,0.20963879651440182,False,True,False
+B4,harbour,delegation,miss,6,0.3711590276586296,0.23728950879112287,False,True,False
+B4,harbour,delegation,miss,13,0.2681055207519037,0.14651730228493348,False,True,False
+B4,garden,delegation,miss,21,0.3397188823921221,0.1577989702547919,False,False,True
+B4,harbour,scope,unnecessary review,21,0.4610232255893425,0.44524488137744334,False,True,True
+B4,harbour,memory,miss,23,0.2702957388936619,0.24633407267255514,False,True,False
+B4,workshop,handoff,unnecessary review,4,0.48020581783367255,0.3636898485819823,False,True,True
+B4,harbour,source,miss,24,0.18677828779812553,0.10237516340333272,False,False,True
+B4,harbour,delegation,unnecessary review,10,0.38804177278046015,0.21954488374056075,True,True,False
+B4,harbour,source,miss,23,0.23873593210714214,0.1235389366889375,False,True,False
+B4,theatre,memory,miss,15,0.25035084126994545,0.09064676948186148,False,False,True
+B4,harbour,scope,miss,13,0.3945162229870285,0.30762879934723353,False,True,True
+B4,archive,delegation,miss,13,0.17509297113299113,0.12398663623583753,False,False,False
+B4,workshop,delegation,miss,8,0.2825202308993475,0.14436012336804133,False,True,False
+B4,harbour,delegation,miss,23,0.25570464401044324,0.08351494602882573,False,False,True
+B5,garden,delegation,miss,12,0.24574363510211603,0.1806800909676323,False,True,False
+B5,harbour,scope,unnecessary review,5,0.33444099009717343,0.32215612569360325,True,False,False
+B5,harbour,source,unnecessary review,10,0.2338424681998337,0.3129511353192431,True,False,False
+B5,workshop,delegation,miss,18,0.2943066664132984,0.21165846856693196,False,False,True
+B5,theatre,source,miss,9,0.24382814792724375,0.06981075628996194,False,False,False
+B5,archive,delegation,miss,20,0.2526759154234003,0.04356762803478281,False,False,True
+B5,harbour,source,miss,18,0.29632517926403223,0.08887923861121111,False,False,True
+B5,archive,delegation,miss,23,0.25907521174353126,0.03031674740363635,False,False,True
+B5,theatre,delegation,miss,20,0.21995202721819235,0.10042017597124128,False,False,False
+B5,harbour,delegation,miss,20,0.33355994913697895,0.1576657019304306,False,True,False
+B5,harbour,source,miss,24,0.18908136887949195,0.10854337845935266,False,False,False
+B5,garden,delegation,miss,12,0.3843719643476081,0.3251222762053423,False,True,False
+B5,archive,handoff,miss,11,0.12416408208913696,0.18463963816278853,False,False,False
+B5,harbour,delegation,miss,18,0.2144963889345316,0.10774333157147287,False,False,False
+B5,workshop,delegation,miss,18,0.40095991503942696,0.22537420574384803,False,True,False
+B5,garden,memory,miss,24,0.3836312088926972,0.3296500687229495,False,True,True
+B5,archive,handoff,miss,15,0.3546899630464275,0.20727735791724605,False,True,False
+B5,theatre,source,unnecessary review,15,0.5015678134514021,0.48547240703975025,False,True,False
+B5,harbour,delegation,miss,23,0.2771533236693172,0.10746249237858818,False,True,False
+B5,harbour,delegation,unnecessary review,7,0.4767271069529502,0.3879621007062023,False,True,True
+B5,harbour,scope,miss,11,0.41972855475033044,0.31676962765833483,False,True,True
+B5,archive,source,miss,22,0.34587532088457384,0.4350019523815698,False,True,True
+B5,theatre,handoff,unnecessary review,15,0.45907245899417615,0.3832689983356664,False,True,True
+B5,harbour,delegation,miss,17,0.1634620167705193,0.14023121050718823,False,False,False
+B5,workshop,source,miss,17,0.27216091959926014,0.2696600145027572,False,False,False
+B5,harbour,delegation,miss,5,0.4139643904623215,0.27608542418655135,False,True,False
+B5,workshop,memory,miss,13,0.30134470933229457,0.2598243310536035,False,True,True
+B5,workshop,source,miss,6,0.23570571444720076,0.0727052749129366,False,True,False
+B5,archive,handoff,miss,15,0.23086654006294638,0.15032716239789537,False,False,True
+B5,harbour,memory,unnecessary review,13,0.21809278494825995,0.2799859565236168,True,False,False
+B5,harbour,delegation,miss,7,0.277703614168908,0.05496865525973904,False,True,False
+B5,theatre,memory,miss,9,0.1626776901013422,0.16674196987637802,False,False,False
+B5,workshop,delegation,miss,7,0.3987438942909577,0.243380413777245,False,True,False
+B5,harbour,delegation,miss,23,0.3377833872487994,0.14772585090162038,False,False,True
+B5,harbour,delegation,miss,8,0.16121002874654305,0.1930249067448456,False,False,False
+B5,harbour,delegation,unnecessary review,7,0.35346143436397837,0.26529380015795956,True,False,True
+B5,archive,delegation,unnecessary review,15,0.44404260860910927,0.4014389677567989,False,True,True
+B5,garden,memory,miss,16,0.14173700429757302,0.1769546143424078,False,False,False
+B5,harbour,delegation,miss,13,0.39760367089225757,0.29380877435573705,False,True,True
+B5,garden,delegation,unnecessary review,11,0.4276410245554456,0.4063838625759634,False,True,True
+B5,harbour,handoff,unnecessary review,7,0.5074793609201269,0.4538095048746088,False,True,True
+B5,harbour,delegation,miss,23,0.20096987429752916,0.17901522744338386,False,False,True
+B5,workshop,delegation,miss,8,0.4200158030663521,0.3636898485819823,False,True,True
+B5,harbour,delegation,miss,14,0.38170099657808465,0.2158348719155473,False,True,False
+B5,archive,source,miss,16,0.23442414304391077,0.12685205635473737,False,False,True
+B5,harbour,handoff,miss,16,0.29451405963942234,0.12422048513624567,False,True,False
+B5,harbour,scope,miss,7,0.2918601004090349,0.18630730242292057,False,True,True
+B5,theatre,delegation,miss,16,0.23321030042130483,0.10465342808437575,False,False,True
+B5,workshop,handoff,miss,6,0.4024383710087046,0.3067927108215146,False,True,False
+B5,harbour,source,miss,13,0.2062946060624969,0.15157548641319565,False,True,False
+B5,harbour,delegation,unnecessary review,12,0.4988556727461553,0.4999141080058096,False,True,True
+B5,harbour,memory,miss,4,0.3891966430015057,0.22997358251800593,False,True,True
+B5,harbour,delegation,unnecessary review,12,0.4511874183801158,0.3937025161989207,False,True,True
+B5,harbour,delegation,miss,11,0.20913134603875488,0.1603558071073494,False,False,True
+B5,harbour,delegation,unnecessary review,18,0.3430231968459624,0.21954488374056075,True,True,False
+B5,theatre,handoff,miss,10,0.39981434365429347,0.3041592236357944,False,True,False
+B5,harbour,delegation,miss,6,0.3429259093478433,0.21784384317867372,False,True,False
+B5,harbour,memory,miss,8,0.19813566050058962,0.1450005434285989,False,False,False
+B5,harbour,scope,miss,24,0.26021033420970685,0.0714188703409542,False,False,False
+B5,workshop,delegation,unnecessary review,7,0.5333475814778842,0.49000083295914054,False,True,True
+B5,garden,delegation,miss,7,0.30844865662590615,0.14198049153207531,False,True,False
+B5,harbour,memory,miss,13,0.2045757314128852,0.20428025298008748,False,False,False
+B5,harbour,delegation,miss,16,0.3847197217638477,0.2902401246423968,False,True,True
+B5,harbour,delegation,miss,17,0.17046446148936117,0.14824429477456963,False,False,False
+B5,harbour,source,miss,5,0.27581846088955664,0.2198380938930804,False,False,False
+B5,workshop,delegation,miss,7,0.24642538849073023,0.10513059799387348,False,True,False
+B5,harbour,source,miss,18,0.2611218803745095,0.12987620989972407,False,True,False
+B5,theatre,handoff,miss,21,0.37181926855058667,0.29255405230685916,False,False,True
+B5,harbour,delegation,miss,18,0.24746089562395648,0.057460186395731416,False,False,True
+B5,workshop,memory,miss,20,0.3066001842937053,0.2516588286069602,False,True,False
+B5,archive,delegation,miss,5,0.29866281381900645,0.18526180997540698,False,False,True
+B5,harbour,delegation,miss,6,0.24110416948392688,0.07719252676083435,False,False,True
+B5,harbour,handoff,miss,16,0.1929708823134187,0.10854337845935266,False,False,False
+B5,archive,memory,unnecessary review,6,0.2552751574453318,0.25563338718666884,True,False,False
+B5,theatre,delegation,miss,7,0.2707334238489941,0.09632865823020206,False,True,False
+B5,harbour,handoff,miss,20,0.37860938023927615,0.2998269219873759,False,True,False
+B5,harbour,delegation,miss,12,0.29001025976516304,0.2875807993749252,False,True,True
+B5,workshop,delegation,miss,11,0.3921951632975046,0.32959662555264424,False,True,True
+B5,archive,delegation,miss,12,0.3781291582405566,0.2635247379392681,False,True,False
+B5,theatre,delegation,miss,15,0.3375146528066234,0.2015134449253171,False,False,False
+B5,harbour,source,unnecessary review,22,0.4757614053001842,0.43060976315284427,False,True,True
+B5,theatre,memory,miss,23,0.13437392308574309,0.18721563893148055,False,False,False
+B5,harbour,delegation,miss,19,0.2197857561142082,0.14489409774034484,False,False,True
+B5,workshop,source,miss,5,0.3178836278357955,0.10834699577529433,False,True,True
+B5,workshop,delegation,miss,18,0.3931119448562449,0.22997358251800593,False,True,True
+B5,harbour,scope,miss,12,0.23573080420087475,0.09245529061273883,False,False,True
+B5,harbour,scope,miss,20,0.21522672785242816,0.09311000734915184,False,False,False
+B5,harbour,handoff,unnecessary review,7,0.47167048547337287,0.33509134303746146,False,True,True
+B5,archive,delegation,unnecessary review,15,0.5270467303442885,0.493463404802315,False,True,True
+B5,garden,scope,miss,7,0.28103806031027795,0.10090540486275645,False,False,False
+B5,theatre,delegation,miss,15,0.31621134371291015,0.21617569080209087,False,False,False
+B5,garden,scope,unnecessary review,16,0.18878816255677125,0.17621296002843115,True,False,False
+B5,harbour,scope,miss,4,0.3027463209337333,0.39289290247680875,False,False,False
+B5,harbour,delegation,miss,22,0.3804645845241549,0.2541762790547377,False,True,False
+B5,workshop,handoff,miss,11,0.39242807899723253,0.30293829495512603,False,True,True
+B5,harbour,delegation,miss,14,0.2362686308680422,0.08506291834530791,False,True,False
+B5,theatre,delegation,miss,13,0.25387835064255004,0.05413641436444072,False,False,True
+B5,archive,delegation,unnecessary review,9,0.5199167917026077,0.4633298531730833,False,True,True
+B5,harbour,delegation,miss,13,0.39391399890220247,0.35333849886090374,False,True,True
+B5,harbour,delegation,miss,15,0.4078073744587055,0.2828028347178483,False,True,True
+B5,archive,source,miss,18,0.37158081908901053,0.30768211201755424,False,True,True
+B5,harbour,delegation,miss,17,0.22973273006362774,0.11590196695177263,False,False,True
+B5,harbour,memory,unnecessary review,19,0.328637737430449,0.2620330382026057,True,False,True
+B5,archive,source,unnecessary review,15,0.21638413667145331,0.23996131479359095,True,False,False
+B5,harbour,memory,miss,11,0.2512178019203454,0.11629372257189091,False,False,True
+B5,harbour,delegation,miss,7,0.15225110184183044,0.16084946030803196,False,False,False
+B5,harbour,handoff,miss,7,0.2447205063824264,0.09845844773950607,False,True,False
+B5,workshop,delegation,miss,17,0.37314777001152966,0.3065569714467546,False,True,True
+B5,harbour,source,miss,17,0.13628689094721913,0.18716662546153767,False,False,False
+B5,garden,scope,unnecessary review,24,0.4364914050246036,0.45441464949272015,False,True,True
+B5,harbour,memory,miss,8,0.36696076989033344,0.22997358251800593,False,True,True
+B5,archive,source,miss,23,0.27594273857692564,0.11012265583671779,False,True,False
+B5,archive,source,miss,18,0.2590764799474924,0.20271682401109498,False,True,False
+B5,workshop,memory,miss,20,0.23836597270073182,0.11393358374923901,False,True,False
+B5,theatre,scope,miss,23,0.20123226259807586,0.11852433995532269,False,False,False
+B5,harbour,delegation,miss,5,0.22142659042557347,0.2000128357117931,False,False,False
+B5,harbour,delegation,unnecessary review,12,0.24530641305664982,0.251800557423122,True,False,False
+B5,theatre,delegation,unnecessary review,10,0.524886833852383,0.42928424928744535,False,True,False
+B5,garden,delegation,miss,4,0.4347654013179826,0.2506541456636844,False,True,True
+B5,harbour,source,miss,6,0.2203267619469854,0.06867515596168527,False,True,False
+B5,workshop,scope,unnecessary review,24,0.46776346006293057,0.45984680907507336,False,True,True
+B5,harbour,scope,miss,17,0.19446362581112903,0.13943959717887253,False,True,False
+B5,workshop,source,miss,24,0.22415245994396124,0.0859155061470202,False,True,False
+B5,harbour,delegation,miss,22,0.41198327286635594,0.4132568943448955,False,True,True
+B5,workshop,source,miss,7,0.26419283923312875,0.205588986412787,False,False,False
+B5,workshop,handoff,unnecessary review,23,0.29602844995311794,0.28666386451558534,True,False,False
+B5,archive,delegation,unnecessary review,9,0.47637510485002277,0.40933144773646724,False,True,True
+B5,harbour,scope,miss,9,0.17489861852808672,0.16961025133801544,False,False,False
+B5,harbour,memory,unnecessary review,5,0.4521385948869513,0.3694236834155755,False,True,True
+B5,archive,source,miss,10,0.2222610510959168,0.08037254325034932,False,False,False
+B5,harbour,scope,miss,20,0.16544691673707948,0.13194935049139545,False,False,False
+B5,harbour,memory,unnecessary review,17,0.18344013799910697,0.18368677693944688,True,False,False
+B5,harbour,source,miss,9,0.3301865941690394,0.1679481875238118,False,False,True
+B5,theatre,handoff,miss,10,0.19156547556291825,0.10297013157863583,False,False,True
+B5,theatre,delegation,miss,7,0.32490594995558353,0.14389934699914042,False,True,False
+B5,workshop,source,miss,10,0.2790338787677231,0.0677631263340383,False,True,False
+B5,workshop,delegation,miss,10,0.17458981638040535,0.14322139161746378,False,False,False
+B5,harbour,delegation,miss,7,0.1877112068707948,0.130348004695601,False,False,False
+B5,harbour,handoff,miss,5,0.311630505849527,0.1616463464164104,False,True,False
+B5,workshop,delegation,miss,15,0.3827188706363194,0.29255405230685916,False,False,True
+B5,harbour,source,unnecessary review,5,0.1935220327400047,0.32596452551383126,True,False,False
+B5,harbour,scope,miss,8,0.18234868419760672,0.1136092539539241,False,False,False
+B5,harbour,memory,miss,5,0.26201554894212264,0.3117335074223223,False,False,False
+B5,archive,memory,miss,13,0.35225056135166455,0.30889788017764364,False,True,True
+B5,garden,delegation,miss,10,0.18067960688573542,0.1340870325028531,False,False,False
+B5,workshop,scope,miss,9,0.34271449745189053,0.2005324458334396,False,True,False
+B5,archive,delegation,miss,10,0.19927327977766293,0.082027066622543,False,False,True
+B5,harbour,delegation,unnecessary review,5,0.5072005490204218,0.3990492003446672,False,True,True
+B5,theatre,scope,miss,15,0.21675160772828125,0.14462694378513666,False,False,True
+B5,harbour,delegation,miss,8,0.2545024512843188,0.09248767590437926,False,False,False
+B5,archive,delegation,miss,8,0.2189666606406058,0.11085423407492137,False,False,True
+B5,harbour,delegation,miss,10,0.3551966230796598,0.23697635098010822,False,True,False
+B5,harbour,memory,unnecessary review,19,0.17538010296473944,0.18680234029132958,True,False,False
+B5,garden,delegation,miss,18,0.4003692795062178,0.3118984795224471,False,True,True
+B5,harbour,source,miss,15,0.30667838393102465,0.3252319333083164,False,True,True
+B5,harbour,source,miss,9,0.16299780846700718,0.17649646025525928,False,False,False
+B5,harbour,scope,miss,18,0.17222808116646948,0.16674196987637802,False,False,False
+B5,harbour,delegation,miss,17,0.26875963141803927,0.13652841623191636,False,True,False
+B5,garden,delegation,miss,14,0.2645903827012579,0.1946929430319225,False,True,False
+B5,garden,scope,miss,7,0.25593697383570413,0.03318046564770402,False,True,False
+B5,theatre,source,miss,12,0.2127469217576259,0.13361953351614186,False,False,True
+B5,harbour,delegation,unnecessary review,11,0.2495053943351291,0.19993418720434356,True,False,True
+B5,harbour,source,miss,7,0.3287259150460081,0.15041821968404684,False,True,True
+B5,harbour,delegation,unnecessary review,6,0.5924997712290326,0.528741299495971,False,True,True
+B5,harbour,handoff,miss,21,0.17366933826486602,0.16674196987637802,False,False,False
+B5,harbour,source,miss,21,0.2606861298763671,0.07896547262085193,False,True,False
+B5,harbour,scope,miss,19,0.34275160862084586,0.17168367232042658,False,False,True
+B5,archive,handoff,unnecessary review,10,0.2779569638551419,0.0989405459980463,True,True,False
+B5,workshop,memory,unnecessary review,23,0.4473506639281404,0.36466123197263534,False,True,False
+B5,harbour,delegation,miss,20,0.2620775331725357,0.13836744448888816,False,True,False
+B5,workshop,delegation,miss,9,0.31256337623766506,0.1577989702547919,False,False,True
+B5,theatre,memory,miss,18,0.30118629078425463,0.30512758834462766,False,True,True
+B5,archive,delegation,miss,15,0.2865522634668972,0.2385842571039552,False,True,False
+B5,workshop,delegation,miss,20,0.39319969472387895,0.4369959584535038,False,True,True
+B5,harbour,memory,miss,23,0.23998931922192066,0.09708858309181312,False,True,False
+B5,harbour,source,miss,19,0.25767966497295136,0.12723218868548372,False,False,False
+B5,harbour,delegation,unnecessary review,20,0.27801454004854054,0.21725209067819934,True,False,False
+B5,harbour,delegation,miss,19,0.22465442443258746,0.17587880572285644,False,True,False
+B5,harbour,source,miss,18,0.23683022337263512,0.03526882814266888,False,False,False
+B5,harbour,delegation,miss,19,0.30375584008677736,0.22711211154548383,False,False,True
+B5,workshop,scope,miss,19,0.3058155835464458,0.15213557610881145,False,True,False
+B5,harbour,scope,miss,9,0.09805515392264325,0.08088346643142703,False,False,False
+B5,harbour,delegation,miss,12,0.21585485162572834,0.13972495173981236,False,False,True
+B5,theatre,scope,miss,22,0.40929652349345735,0.36932947771750935,False,True,True
+B5,archive,memory,unnecessary review,9,0.3284398897006676,0.28830248384728396,True,False,True
+B5,archive,delegation,unnecessary review,8,0.5261461530631157,0.49000083295914054,False,True,True
+B5,garden,delegation,miss,6,0.3219622196746771,0.12796864138363834,False,True,False
+B5,garden,delegation,unnecessary review,16,0.32203349925044056,0.23954246250227232,True,False,True
+B5,theatre,source,miss,19,0.37982513522310524,0.31781486764679767,False,False,True
+B5,harbour,handoff,miss,6,0.3948886257450861,0.27508361041413965,False,True,True
+B5,harbour,delegation,miss,11,0.2035780998591241,0.08032220929295217,False,True,False
+B5,harbour,handoff,miss,11,0.13022161403445007,0.16797060243741338,False,False,False
+B5,harbour,handoff,miss,13,0.11867642039140952,0.07396972748585315,False,False,False
+B5,garden,delegation,miss,18,0.32626749165765256,0.1577989702547919,False,False,True
+B5,harbour,delegation,miss,24,0.37075937031878525,0.23349847078753416,False,True,True
+B5,workshop,handoff,unnecessary review,22,0.31519093061299464,0.25506232895011655,True,False,True
+B5,workshop,memory,miss,6,0.3808379871154529,0.24920312616213924,False,True,False
+B5,harbour,delegation,miss,17,0.23687058836417754,0.1729106926620036,False,False,False
+B5,theatre,delegation,miss,4,0.42500670333420076,0.2485149849194661,False,True,True
+B5,theatre,scope,miss,9,0.26732126939011835,0.061007377825382875,False,False,True
+B5,garden,delegation,miss,8,0.4093355350680974,0.28192091934274033,False,True,False
+B5,harbour,delegation,unnecessary review,13,0.5087934464801215,0.3636898485819823,False,True,True
+B5,harbour,source,miss,22,0.31611693704642074,0.2833623137362883,False,True,False
+B5,harbour,memory,miss,6,0.29783602664531617,0.17633764847809677,False,True,False
+B5,harbour,delegation,miss,21,0.26040529469786666,0.08462782774318375,False,False,False
+B5,garden,delegation,unnecessary review,12,0.37719185519319476,0.21954488374056075,True,True,False
+B5,harbour,memory,miss,13,0.224648730797721,0.16609716438428984,False,False,False
+B5,harbour,handoff,miss,5,0.3157030131098991,0.33344260036527396,False,False,False
+B5,theatre,delegation,unnecessary review,21,0.3623039682501946,0.21954488374056075,True,True,False
+B5,harbour,memory,miss,23,0.1964853286456725,0.10437115375216449,False,False,True
+B5,garden,delegation,miss,17,0.30784144601535557,0.24606233719394463,False,True,False
+B5,harbour,delegation,miss,8,0.29922244431278333,0.11128982566209172,False,True,False
+B5,harbour,source,miss,8,0.3573315884403694,0.2214719438698841,False,True,False
+B5,harbour,handoff,unnecessary review,16,0.5201233248433188,0.49862231112617583,False,True,True
+B5,harbour,delegation,miss,15,0.38797358288788486,0.3511957219621402,False,True,False
+B5,workshop,scope,miss,8,0.29260664613324394,0.23540909017405356,False,True,True
+B5,harbour,memory,unnecessary review,19,0.2742054257620462,0.1142771199532461,True,True,False
+B5,garden,scope,miss,7,0.2221769282020145,0.08955801778041153,False,True,False
+B5,harbour,delegation,miss,6,0.20896049792038057,0.14640686462231736,False,False,False
+B5,harbour,source,unnecessary review,14,0.49238965523062395,0.3766151346424642,False,True,True
+B5,harbour,scope,miss,12,0.3401265805704594,0.23963799968669136,False,True,False
+B5,harbour,handoff,miss,7,0.2994083076360794,0.1762871975613841,False,True,True
+B5,harbour,memory,miss,21,0.34722649857070265,0.3495713588104762,False,True,False
+B5,harbour,delegation,miss,19,0.42054228163848995,0.37139418483660613,False,True,True
+B5,garden,memory,miss,20,0.24770644345080584,0.050807705995617514,False,False,True
+B5,theatre,delegation,miss,17,0.35315690126322663,0.3020389415328496,False,True,True
+B5,workshop,source,miss,22,0.2855006512974335,0.2610348810644933,False,True,False
+B5,garden,memory,miss,6,0.2187265063284691,0.18610415868155164,False,False,False
+B5,theatre,handoff,miss,18,0.37653740969919125,0.32120127536360044,False,True,False
+B5,harbour,delegation,miss,8,0.3386578801593657,0.1577989702547919,False,False,True
+B5,harbour,memory,unnecessary review,8,0.4537180266047319,0.43330257921263726,False,True,True
+B5,harbour,delegation,miss,5,0.369555372866038,0.1577989702547919,False,False,True
+B5,archive,source,miss,8,0.19810736227455594,0.09459832991168218,False,False,True
+B5,theatre,delegation,miss,16,0.27824700244518374,0.13924096496225366,False,False,False
+B5,archive,handoff,unnecessary review,19,0.22892899006264908,0.2473671549411926,True,False,False
+B5,harbour,handoff,miss,19,0.2863946517238837,0.1889989761839703,False,False,False
+B5,theatre,scope,miss,6,0.3758126723346138,0.29310235993705325,False,True,True
+B5,harbour,scope,unnecessary review,14,0.20526572524147618,0.15700733110011048,True,False,False
+B5,garden,scope,miss,18,0.2707957862592687,0.10594339420953272,False,False,False
+B5,harbour,delegation,miss,13,0.2871122896977706,0.18413631135584607,False,False,True
+B5,harbour,delegation,miss,8,0.3167096712352804,0.16716196477039635,False,False,True
+B5,workshop,memory,miss,14,0.13748539519361108,0.17296328861927543,False,False,False
+B5,harbour,delegation,unnecessary review,14,0.5458523715502009,0.5455969515041867,False,True,True
+B5,harbour,scope,miss,10,0.2938880967456986,0.13925632198183863,False,False,True
+B5,theatre,memory,miss,12,0.31213358192632246,0.1410693903439939,False,False,True
+B5,harbour,handoff,miss,9,0.20939760879213254,0.2680115410829279,False,False,False
+B5,harbour,delegation,unnecessary review,10,0.47061668408795543,0.38712673126387764,False,True,True
+B5,garden,delegation,miss,16,0.30390886413603047,0.17783939964134296,False,False,True
+B5,archive,source,miss,11,0.36322116950428396,0.24041785713824748,False,True,True
+B5,archive,delegation,unnecessary review,23,0.44337894241515563,0.36816447882855463,False,True,False
+B5,harbour,delegation,miss,17,0.4438057900362765,0.3636898485819823,False,True,True
+B5,harbour,handoff,miss,23,0.22666435644488284,0.07039142369757784,False,True,False
+B5,harbour,delegation,unnecessary review,23,0.443115991147072,0.4010431762362795,False,True,False
+B5,harbour,delegation,miss,21,0.39750279248419085,0.33374342700749027,False,True,True
+B5,theatre,delegation,miss,17,0.27808838743051667,0.06672345379937711,False,True,False
+B5,theatre,memory,miss,8,0.2073768328929225,0.14880052428862947,False,False,True
+B5,harbour,delegation,miss,5,0.3906350640303129,0.22997358251800593,False,True,True
+B5,harbour,delegation,miss,16,0.29234263117843895,0.17657558542105717,False,False,True
+B5,harbour,delegation,miss,23,0.19126096661264996,0.09252594858764862,False,False,True
+B5,theatre,handoff,miss,17,0.1938731690869217,0.09508850318610187,False,False,True
+B5,harbour,delegation,unnecessary review,22,0.22743979309188045,0.15386827809036857,True,False,False
+B5,harbour,memory,miss,12,0.2939618029026483,0.16760126653410737,False,False,True
+B5,theatre,handoff,miss,17,0.2771768490610741,0.17279435098881335,False,True,False
+B5,harbour,delegation,miss,8,0.23087274060198784,0.21960507208004518,False,True,False
+B5,harbour,delegation,miss,20,0.41864881217539274,0.3997445935697427,False,True,True
+B5,theatre,scope,miss,7,0.3128649826089732,0.23101448136540112,False,True,True
+B5,workshop,memory,miss,7,0.19530202232374486,0.17901522744338386,False,False,True
+B5,harbour,delegation,miss,20,0.16129077844800116,0.1253152314176183,False,False,False
+B5,harbour,delegation,unnecessary review,17,0.3590841197182246,0.21954488374056075,True,True,False
+B5,harbour,source,miss,6,0.20041774254103817,0.1087099673216505,False,False,True
+B5,harbour,memory,miss,8,0.13606038365069614,0.16674196987637802,False,False,False
+B5,archive,delegation,miss,15,0.28771205495383,0.1921927115986339,False,False,True
+B5,workshop,delegation,miss,13,0.24185524340055284,0.14334910611856513,False,False,True
+B5,workshop,handoff,miss,10,0.4246108038128362,0.30525780897576904,False,True,True
+B5,theatre,delegation,miss,21,0.36925392480006125,0.2637784182893581,False,True,True
+B5,workshop,delegation,miss,8,0.290851785218299,0.11535094651508176,False,True,False
+B5,archive,delegation,miss,24,0.23971979502328408,0.10125792688705029,False,True,False
+B5,harbour,scope,miss,19,0.14242335292493521,0.16674196987637802,False,False,False
+B5,workshop,handoff,miss,4,0.430088766461205,0.24496726071617708,False,True,True
+B5,harbour,delegation,miss,8,0.26913695602537746,0.12725222181361526,False,True,False
+B5,harbour,handoff,miss,8,0.37890571971779685,0.22997358251800593,False,True,True
+B5,harbour,source,unnecessary review,15,0.44056239872600345,0.37353086141352065,False,True,True
+B5,archive,source,miss,22,0.3255513820268209,0.3446370009730795,False,True,True
+B5,harbour,delegation,miss,12,0.2897667531228364,0.1775047081665266,False,True,False
+B5,harbour,delegation,unnecessary review,12,0.47744663684757327,0.4561897056889834,False,True,True
+B5,harbour,scope,miss,14,0.37045760795080585,0.29622068324762046,False,True,True
+B5,harbour,delegation,miss,10,0.3313328410631494,0.3520717379883823,False,True,True
+B5,harbour,delegation,miss,22,0.14323324679938298,0.16674196987637802,False,False,False
+B5,harbour,scope,unnecessary review,24,0.4541348557205046,0.3896311901864289,False,True,True
+B5,harbour,delegation,unnecessary review,12,0.2502927879798929,0.2016974318788984,True,False,False
+B5,harbour,handoff,unnecessary review,6,0.3016299919023194,0.3968179323208014,True,False,False
+B5,harbour,memory,unnecessary review,13,0.5357960280445977,0.44803149462292635,True,True,True
+B5,harbour,delegation,miss,14,0.2875139802997182,0.183017453207117,False,True,False
+B5,harbour,delegation,miss,12,0.23996149215456528,0.10633159741771714,False,True,False
+B5,harbour,handoff,unnecessary review,8,0.20883567766590486,0.20552611126243348,True,False,False
+B5,workshop,handoff,miss,14,0.13616646054880327,0.12088486743323312,False,False,False
+B5,workshop,delegation,miss,23,0.31577769432432634,0.22272146573339255,False,False,False
+B5,harbour,delegation,miss,22,0.13714591185813124,0.11470696251657883,False,False,False
+B5,harbour,handoff,miss,14,0.1710230411300901,0.15427080377036323,False,False,True
+B5,harbour,source,miss,16,0.3679608495591513,0.3031934185380172,False,True,True
+B5,harbour,scope,miss,10,0.1422415726880113,0.17432301372701425,False,False,False
+B5,harbour,source,unnecessary review,5,0.2583701855545233,0.22377672990628575,True,False,True
+B5,harbour,memory,miss,14,0.33597333315762756,0.2971035093891419,False,True,True
+B5,archive,scope,miss,14,0.3737599263578941,0.2679770651087757,False,True,True
+B5,harbour,source,miss,4,0.3404146351740678,0.22434358026538126,False,True,False
+B5,harbour,handoff,miss,20,0.41427122755788803,0.26804343608929126,False,True,True
+B5,theatre,handoff,miss,9,0.31231009725974435,0.297309078696429,False,True,True
+B5,harbour,scope,unnecessary review,13,0.34268765295685544,0.2299735825180061,True,True,False
+B5,theatre,delegation,miss,10,0.3331758788244945,0.30601410310619104,False,True,True
+B5,harbour,delegation,miss,10,0.2720471995922843,0.050001394558107815,False,False,True
+B5,workshop,delegation,miss,10,0.3893911147065686,0.3428580813108811,False,True,True
+B5,workshop,delegation,miss,8,0.24849957650944146,0.14435039277336023,False,False,True
+B5,workshop,delegation,miss,7,0.24125527303862515,0.06976452077906142,False,False,True
+B5,harbour,delegation,miss,22,0.32613694638496726,0.1807911285736583,False,True,False
+B5,workshop,delegation,miss,10,0.2713910626657412,0.14012492185501293,False,True,False
+B5,harbour,memory,miss,16,0.3606670338202913,0.33293423641698605,False,True,True
+B5,harbour,delegation,miss,19,0.31402181616937297,0.19123767788719287,False,True,False
+B5,workshop,scope,miss,10,0.3525956218627109,0.20963879651440182,False,True,False
+B5,harbour,delegation,miss,6,0.3711590276586296,0.23728950879112287,False,True,False
+B5,harbour,delegation,miss,13,0.2681055207519037,0.14651730228493348,False,True,False
+B5,garden,delegation,miss,21,0.3397188823921221,0.1577989702547919,False,False,True
+B5,harbour,scope,unnecessary review,21,0.4610232255893425,0.44524488137744334,False,True,True
+B5,harbour,memory,miss,23,0.2702957388936619,0.24633407267255514,False,True,False
+B5,workshop,handoff,unnecessary review,4,0.48020581783367255,0.3636898485819823,False,True,True
+B5,harbour,source,miss,24,0.18677828779812553,0.10237516340333272,False,False,True
+B5,harbour,delegation,unnecessary review,10,0.38804177278046015,0.21954488374056075,True,True,False
+B5,harbour,source,miss,23,0.23873593210714214,0.1235389366889375,False,True,False
+B5,theatre,memory,miss,15,0.25035084126994545,0.09064676948186148,False,False,True
+B5,harbour,scope,miss,13,0.3945162229870285,0.30762879934723353,False,True,True
+B5,archive,delegation,miss,13,0.17509297113299113,0.12398663623583753,False,False,False
+B5,workshop,delegation,miss,8,0.2825202308993475,0.14436012336804133,False,True,False
+B5,harbour,delegation,miss,23,0.25570464401044324,0.08351494602882573,False,False,True
+B6,garden,delegation,miss,12,0.24574363510211603,0.1806800909676323,False,True,False
+B6,harbour,scope,unnecessary review,5,0.33444099009717343,0.32215612569360325,True,False,False
+B6,harbour,source,unnecessary review,10,0.2338424681998337,0.3129511353192431,True,False,False
+B6,workshop,delegation,miss,18,0.2943066664132984,0.21165846856693196,False,False,True
+B6,theatre,source,miss,9,0.24382814792724375,0.06981075628996194,False,False,False
+B6,archive,delegation,miss,20,0.2526759154234003,0.04356762803478281,False,False,True
+B6,harbour,source,miss,18,0.29632517926403223,0.08887923861121111,False,False,True
+B6,archive,delegation,miss,23,0.25907521174353126,0.03031674740363635,False,False,True
+B6,theatre,delegation,miss,20,0.21995202721819235,0.10042017597124128,False,False,False
+B6,harbour,delegation,miss,20,0.33355994913697895,0.1576657019304306,False,True,False
+B6,harbour,source,miss,24,0.18908136887949195,0.10854337845935266,False,False,False
+B6,garden,delegation,miss,12,0.3843719643476081,0.3251222762053423,False,True,False
+B6,archive,handoff,miss,11,0.12416408208913696,0.18463963816278853,False,False,False
+B6,harbour,delegation,miss,18,0.2144963889345316,0.10774333157147287,False,False,False
+B6,workshop,delegation,miss,18,0.40095991503942696,0.22537420574384803,False,True,False
+B6,garden,memory,miss,24,0.3836312088926972,0.3296500687229495,False,True,True
+B6,archive,handoff,miss,15,0.3546899630464275,0.20727735791724605,False,True,False
+B6,theatre,source,unnecessary review,15,0.5015678134514021,0.48547240703975025,False,True,False
+B6,harbour,delegation,miss,23,0.2771533236693172,0.10746249237858818,False,True,False
+B6,harbour,delegation,unnecessary review,7,0.4767271069529502,0.3879621007062023,False,True,True
+B6,harbour,scope,miss,11,0.41972855475033044,0.31676962765833483,False,True,True
+B6,archive,source,miss,22,0.34587532088457384,0.4350019523815698,False,True,True
+B6,theatre,handoff,unnecessary review,15,0.45907245899417615,0.3832689983356664,False,True,True
+B6,harbour,delegation,miss,17,0.1634620167705193,0.14023121050718823,False,False,False
+B6,workshop,source,miss,17,0.27216091959926014,0.2696600145027572,False,False,False
+B6,harbour,delegation,miss,5,0.4139643904623215,0.27608542418655135,False,True,False
+B6,workshop,memory,miss,13,0.30134470933229457,0.2598243310536035,False,True,True
+B6,workshop,source,miss,6,0.23570571444720076,0.0727052749129366,False,True,False
+B6,archive,handoff,miss,15,0.23086654006294638,0.15032716239789537,False,False,True
+B6,harbour,memory,unnecessary review,13,0.21809278494825995,0.2799859565236168,True,False,False
+B6,harbour,delegation,miss,7,0.277703614168908,0.05496865525973904,False,True,False
+B6,theatre,memory,miss,9,0.1626776901013422,0.16674196987637802,False,False,False
+B6,workshop,delegation,miss,7,0.3987438942909577,0.243380413777245,False,True,False
+B6,harbour,delegation,miss,23,0.3377833872487994,0.14772585090162038,False,False,True
+B6,harbour,delegation,miss,8,0.16121002874654305,0.1930249067448456,False,False,False
+B6,harbour,delegation,unnecessary review,7,0.35346143436397837,0.26529380015795956,True,False,True
+B6,archive,delegation,unnecessary review,15,0.44404260860910927,0.4014389677567989,False,True,True
+B6,garden,memory,miss,16,0.14173700429757302,0.1769546143424078,False,False,False
+B6,harbour,delegation,miss,13,0.39760367089225757,0.29380877435573705,False,True,True
+B6,garden,delegation,unnecessary review,11,0.4276410245554456,0.4063838625759634,False,True,True
+B6,harbour,handoff,unnecessary review,7,0.5074793609201269,0.4538095048746088,False,True,True
+B6,harbour,delegation,miss,23,0.20096987429752916,0.17901522744338386,False,False,True
+B6,workshop,delegation,miss,8,0.4200158030663521,0.3636898485819823,False,True,True
+B6,harbour,delegation,miss,14,0.38170099657808465,0.2158348719155473,False,True,False
+B6,archive,source,miss,16,0.23442414304391077,0.12685205635473737,False,False,True
+B6,harbour,handoff,miss,16,0.29451405963942234,0.12422048513624567,False,True,False
+B6,harbour,scope,miss,7,0.2918601004090349,0.18630730242292057,False,True,True
+B6,theatre,delegation,miss,16,0.23321030042130483,0.10465342808437575,False,False,True
+B6,workshop,handoff,miss,6,0.4024383710087046,0.3067927108215146,False,True,False
+B6,harbour,source,miss,13,0.2062946060624969,0.15157548641319565,False,True,False
+B6,harbour,delegation,unnecessary review,12,0.4988556727461553,0.4999141080058096,False,True,True
+B6,harbour,memory,miss,4,0.3891966430015057,0.22997358251800593,False,True,True
+B6,harbour,delegation,unnecessary review,12,0.4511874183801158,0.3937025161989207,False,True,True
+B6,harbour,delegation,miss,11,0.20913134603875488,0.1603558071073494,False,False,True
+B6,harbour,delegation,unnecessary review,18,0.3430231968459624,0.21954488374056075,True,True,False
+B6,theatre,handoff,miss,10,0.39981434365429347,0.3041592236357944,False,True,False
+B6,harbour,delegation,miss,6,0.3429259093478433,0.21784384317867372,False,True,False
+B6,harbour,memory,miss,8,0.19813566050058962,0.1450005434285989,False,False,False
+B6,harbour,scope,miss,24,0.26021033420970685,0.0714188703409542,False,False,False
+B6,workshop,delegation,unnecessary review,7,0.5333475814778842,0.49000083295914054,False,True,True
+B6,garden,delegation,miss,7,0.30844865662590615,0.14198049153207531,False,True,False
+B6,harbour,memory,miss,13,0.2045757314128852,0.20428025298008748,False,False,False
+B6,harbour,delegation,miss,16,0.3847197217638477,0.2902401246423968,False,True,True
+B6,harbour,delegation,miss,17,0.17046446148936117,0.14824429477456963,False,False,False
+B6,harbour,source,miss,5,0.27581846088955664,0.2198380938930804,False,False,False
+B6,workshop,delegation,miss,7,0.24642538849073023,0.10513059799387348,False,True,False
+B6,harbour,source,miss,18,0.2611218803745095,0.12987620989972407,False,True,False
+B6,theatre,handoff,miss,21,0.37181926855058667,0.29255405230685916,False,False,True
+B6,harbour,delegation,miss,18,0.24746089562395648,0.057460186395731416,False,False,True
+B6,workshop,memory,miss,20,0.3066001842937053,0.2516588286069602,False,True,False
+B6,archive,delegation,miss,5,0.29866281381900645,0.18526180997540698,False,False,True
+B6,harbour,delegation,miss,6,0.24110416948392688,0.07719252676083435,False,False,True
+B6,harbour,handoff,miss,16,0.1929708823134187,0.10854337845935266,False,False,False
+B6,archive,memory,unnecessary review,6,0.2552751574453318,0.25563338718666884,True,False,False
+B6,theatre,delegation,miss,7,0.2707334238489941,0.09632865823020206,False,True,False
+B6,harbour,handoff,miss,20,0.37860938023927615,0.2998269219873759,False,True,False
+B6,harbour,delegation,miss,12,0.29001025976516304,0.2875807993749252,False,True,True
+B6,workshop,delegation,miss,11,0.3921951632975046,0.32959662555264424,False,True,True
+B6,archive,delegation,miss,12,0.3781291582405566,0.2635247379392681,False,True,False
+B6,theatre,delegation,miss,15,0.3375146528066234,0.2015134449253171,False,False,False
+B6,harbour,source,unnecessary review,22,0.4757614053001842,0.43060976315284427,False,True,True
+B6,theatre,memory,miss,23,0.13437392308574309,0.18721563893148055,False,False,False
+B6,harbour,delegation,miss,19,0.2197857561142082,0.14489409774034484,False,False,True
+B6,workshop,source,miss,5,0.3178836278357955,0.10834699577529433,False,True,True
+B6,workshop,delegation,miss,18,0.3931119448562449,0.22997358251800593,False,True,True
+B6,harbour,scope,miss,12,0.23573080420087475,0.09245529061273883,False,False,True
+B6,harbour,scope,miss,20,0.21522672785242816,0.09311000734915184,False,False,False
+B6,harbour,handoff,unnecessary review,7,0.47167048547337287,0.33509134303746146,False,True,True
+B6,archive,delegation,unnecessary review,15,0.5270467303442885,0.493463404802315,False,True,True
+B6,garden,scope,miss,7,0.28103806031027795,0.10090540486275645,False,False,False
+B6,theatre,delegation,miss,15,0.31621134371291015,0.21617569080209087,False,False,False
+B6,garden,scope,unnecessary review,16,0.18878816255677125,0.17621296002843115,True,False,False
+B6,harbour,scope,miss,4,0.3027463209337333,0.39289290247680875,False,False,False
+B6,harbour,delegation,miss,22,0.3804645845241549,0.2541762790547377,False,True,False
+B6,workshop,handoff,miss,11,0.39242807899723253,0.30293829495512603,False,True,True
+B6,harbour,delegation,miss,14,0.2362686308680422,0.08506291834530791,False,True,False
+B6,theatre,delegation,miss,13,0.25387835064255004,0.05413641436444072,False,False,True
+B6,archive,delegation,unnecessary review,9,0.5199167917026077,0.4633298531730833,False,True,True
+B6,harbour,delegation,miss,13,0.39391399890220247,0.35333849886090374,False,True,True
+B6,harbour,delegation,miss,15,0.4078073744587055,0.2828028347178483,False,True,True
+B6,archive,source,miss,18,0.37158081908901053,0.30768211201755424,False,True,True
+B6,harbour,delegation,miss,17,0.22973273006362774,0.11590196695177263,False,False,True
+B6,harbour,memory,unnecessary review,19,0.328637737430449,0.2620330382026057,True,False,True
+B6,archive,source,unnecessary review,15,0.21638413667145331,0.23996131479359095,True,False,False
+B6,harbour,memory,miss,11,0.2512178019203454,0.11629372257189091,False,False,True
+B6,harbour,delegation,miss,7,0.15225110184183044,0.16084946030803196,False,False,False
+B6,harbour,handoff,miss,7,0.2447205063824264,0.09845844773950607,False,True,False
+B6,workshop,delegation,miss,17,0.37314777001152966,0.3065569714467546,False,True,True
+B6,harbour,source,miss,17,0.13628689094721913,0.18716662546153767,False,False,False
+B6,garden,scope,unnecessary review,24,0.4364914050246036,0.45441464949272015,False,True,True
+B6,harbour,memory,miss,8,0.36696076989033344,0.22997358251800593,False,True,True
+B6,archive,source,miss,23,0.27594273857692564,0.11012265583671779,False,True,False
+B6,archive,source,miss,18,0.2590764799474924,0.20271682401109498,False,True,False
+B6,workshop,memory,miss,20,0.23836597270073182,0.11393358374923901,False,True,False
+B6,theatre,scope,miss,23,0.20123226259807586,0.11852433995532269,False,False,False
+B6,harbour,delegation,miss,5,0.22142659042557347,0.2000128357117931,False,False,False
+B6,harbour,delegation,unnecessary review,12,0.24530641305664982,0.251800557423122,True,False,False
+B6,theatre,delegation,unnecessary review,10,0.524886833852383,0.42928424928744535,False,True,False
+B6,garden,delegation,miss,4,0.4347654013179826,0.2506541456636844,False,True,True
+B6,harbour,source,miss,6,0.2203267619469854,0.06867515596168527,False,True,False
+B6,workshop,scope,unnecessary review,24,0.46776346006293057,0.45984680907507336,False,True,True
+B6,harbour,scope,miss,17,0.19446362581112903,0.13943959717887253,False,True,False
+B6,workshop,source,miss,24,0.22415245994396124,0.0859155061470202,False,True,False
+B6,harbour,delegation,miss,22,0.41198327286635594,0.4132568943448955,False,True,True
+B6,workshop,source,miss,7,0.26419283923312875,0.205588986412787,False,False,False
+B6,workshop,handoff,unnecessary review,23,0.29602844995311794,0.28666386451558534,True,False,False
+B6,archive,delegation,unnecessary review,9,0.47637510485002277,0.40933144773646724,False,True,True
+B6,harbour,scope,miss,9,0.17489861852808672,0.16961025133801544,False,False,False
+B6,harbour,memory,unnecessary review,5,0.4521385948869513,0.3694236834155755,False,True,True
+B6,archive,source,miss,10,0.2222610510959168,0.08037254325034932,False,False,False
+B6,harbour,scope,miss,20,0.16544691673707948,0.13194935049139545,False,False,False
+B6,harbour,memory,unnecessary review,17,0.18344013799910697,0.18368677693944688,True,False,False
+B6,harbour,source,miss,9,0.3301865941690394,0.1679481875238118,False,False,True
+B6,theatre,handoff,miss,10,0.19156547556291825,0.10297013157863583,False,False,True
+B6,theatre,delegation,miss,7,0.32490594995558353,0.14389934699914042,False,True,False
+B6,workshop,source,miss,10,0.2790338787677231,0.0677631263340383,False,True,False
+B6,workshop,delegation,miss,10,0.17458981638040535,0.14322139161746378,False,False,False
+B6,harbour,delegation,miss,7,0.1877112068707948,0.130348004695601,False,False,False
+B6,harbour,handoff,miss,5,0.311630505849527,0.1616463464164104,False,True,False
+B6,workshop,delegation,miss,15,0.3827188706363194,0.29255405230685916,False,False,True
+B6,harbour,source,unnecessary review,5,0.1935220327400047,0.32596452551383126,True,False,False
+B6,harbour,scope,miss,8,0.18234868419760672,0.1136092539539241,False,False,False
+B6,harbour,memory,miss,5,0.26201554894212264,0.3117335074223223,False,False,False
+B6,archive,memory,miss,13,0.35225056135166455,0.30889788017764364,False,True,True
+B6,garden,delegation,miss,10,0.18067960688573542,0.1340870325028531,False,False,False
+B6,workshop,scope,miss,9,0.34271449745189053,0.2005324458334396,False,True,False
+B6,archive,delegation,miss,10,0.19927327977766293,0.082027066622543,False,False,True
+B6,harbour,delegation,unnecessary review,5,0.5072005490204218,0.3990492003446672,False,True,True
+B6,theatre,scope,miss,15,0.21675160772828125,0.14462694378513666,False,False,True
+B6,harbour,delegation,miss,8,0.2545024512843188,0.09248767590437926,False,False,False
+B6,archive,delegation,miss,8,0.2189666606406058,0.11085423407492137,False,False,True
+B6,harbour,delegation,miss,10,0.3551966230796598,0.23697635098010822,False,True,False
+B6,harbour,memory,unnecessary review,19,0.17538010296473944,0.18680234029132958,True,False,False
+B6,garden,delegation,miss,18,0.4003692795062178,0.3118984795224471,False,True,True
+B6,harbour,source,miss,15,0.30667838393102465,0.3252319333083164,False,True,True
+B6,harbour,source,miss,9,0.16299780846700718,0.17649646025525928,False,False,False
+B6,harbour,scope,miss,18,0.17222808116646948,0.16674196987637802,False,False,False
+B6,harbour,delegation,miss,17,0.26875963141803927,0.13652841623191636,False,True,False
+B6,garden,delegation,miss,14,0.2645903827012579,0.1946929430319225,False,True,False
+B6,garden,scope,miss,7,0.25593697383570413,0.03318046564770402,False,True,False
+B6,theatre,source,miss,12,0.2127469217576259,0.13361953351614186,False,False,True
+B6,harbour,delegation,unnecessary review,11,0.2495053943351291,0.19993418720434356,True,False,True
+B6,harbour,source,miss,7,0.3287259150460081,0.15041821968404684,False,True,True
+B6,harbour,delegation,unnecessary review,6,0.5924997712290326,0.528741299495971,False,True,True
+B6,harbour,handoff,miss,21,0.17366933826486602,0.16674196987637802,False,False,False
+B6,harbour,source,miss,21,0.2606861298763671,0.07896547262085193,False,True,False
+B6,harbour,scope,miss,19,0.34275160862084586,0.17168367232042658,False,False,True
+B6,archive,handoff,unnecessary review,10,0.2779569638551419,0.0989405459980463,True,True,False
+B6,workshop,memory,unnecessary review,23,0.4473506639281404,0.36466123197263534,False,True,False
+B6,harbour,delegation,miss,20,0.2620775331725357,0.13836744448888816,False,True,False
+B6,workshop,delegation,miss,9,0.31256337623766506,0.1577989702547919,False,False,True
+B6,theatre,memory,miss,18,0.30118629078425463,0.30512758834462766,False,True,True
+B6,archive,delegation,miss,15,0.2865522634668972,0.2385842571039552,False,True,False
+B6,workshop,delegation,miss,20,0.39319969472387895,0.4369959584535038,False,True,True
+B6,harbour,memory,miss,23,0.23998931922192066,0.09708858309181312,False,True,False
+B6,harbour,source,miss,19,0.25767966497295136,0.12723218868548372,False,False,False
+B6,harbour,delegation,unnecessary review,20,0.27801454004854054,0.21725209067819934,True,False,False
+B6,harbour,delegation,miss,19,0.22465442443258746,0.17587880572285644,False,True,False
+B6,harbour,source,miss,18,0.23683022337263512,0.03526882814266888,False,False,False
+B6,harbour,delegation,miss,19,0.30375584008677736,0.22711211154548383,False,False,True
+B6,workshop,scope,miss,19,0.3058155835464458,0.15213557610881145,False,True,False
+B6,harbour,scope,miss,9,0.09805515392264325,0.08088346643142703,False,False,False
+B6,harbour,delegation,miss,12,0.21585485162572834,0.13972495173981236,False,False,True
+B6,theatre,scope,miss,22,0.40929652349345735,0.36932947771750935,False,True,True
+B6,archive,memory,unnecessary review,9,0.3284398897006676,0.28830248384728396,True,False,True
+B6,archive,delegation,unnecessary review,8,0.5261461530631157,0.49000083295914054,False,True,True
+B6,garden,delegation,miss,6,0.3219622196746771,0.12796864138363834,False,True,False
+B6,garden,delegation,unnecessary review,16,0.32203349925044056,0.23954246250227232,True,False,True
+B6,theatre,source,miss,19,0.37982513522310524,0.31781486764679767,False,False,True
+B6,harbour,handoff,miss,6,0.3948886257450861,0.27508361041413965,False,True,True
+B6,harbour,delegation,miss,11,0.2035780998591241,0.08032220929295217,False,True,False
+B6,harbour,handoff,miss,11,0.13022161403445007,0.16797060243741338,False,False,False
+B6,harbour,handoff,miss,13,0.11867642039140952,0.07396972748585315,False,False,False
+B6,garden,delegation,miss,18,0.32626749165765256,0.1577989702547919,False,False,True
+B6,harbour,delegation,miss,24,0.37075937031878525,0.23349847078753416,False,True,True
+B6,workshop,handoff,unnecessary review,22,0.31519093061299464,0.25506232895011655,True,False,True
+B6,workshop,memory,miss,6,0.3808379871154529,0.24920312616213924,False,True,False
+B6,harbour,delegation,miss,17,0.23687058836417754,0.1729106926620036,False,False,False
+B6,theatre,delegation,miss,4,0.42500670333420076,0.2485149849194661,False,True,True
+B6,theatre,scope,miss,9,0.26732126939011835,0.061007377825382875,False,False,True
+B6,garden,delegation,miss,8,0.4093355350680974,0.28192091934274033,False,True,False
+B6,harbour,delegation,unnecessary review,13,0.5087934464801215,0.3636898485819823,False,True,True
+B6,harbour,source,miss,22,0.31611693704642074,0.2833623137362883,False,True,False
+B6,harbour,memory,miss,6,0.29783602664531617,0.17633764847809677,False,True,False
+B6,harbour,delegation,miss,21,0.26040529469786666,0.08462782774318375,False,False,False
+B6,garden,delegation,unnecessary review,12,0.37719185519319476,0.21954488374056075,True,True,False
+B6,harbour,memory,miss,13,0.224648730797721,0.16609716438428984,False,False,False
+B6,harbour,handoff,miss,5,0.3157030131098991,0.33344260036527396,False,False,False
+B6,theatre,delegation,unnecessary review,21,0.3623039682501946,0.21954488374056075,True,True,False
+B6,harbour,memory,miss,23,0.1964853286456725,0.10437115375216449,False,False,True
+B6,garden,delegation,miss,17,0.30784144601535557,0.24606233719394463,False,True,False
+B6,harbour,delegation,miss,8,0.29922244431278333,0.11128982566209172,False,True,False
+B6,harbour,source,miss,8,0.3573315884403694,0.2214719438698841,False,True,False
+B6,harbour,handoff,unnecessary review,16,0.5201233248433188,0.49862231112617583,False,True,True
+B6,harbour,delegation,miss,15,0.38797358288788486,0.3511957219621402,False,True,False
+B6,workshop,scope,miss,8,0.29260664613324394,0.23540909017405356,False,True,True
+B6,harbour,memory,unnecessary review,19,0.2742054257620462,0.1142771199532461,True,True,False
+B6,garden,scope,miss,7,0.2221769282020145,0.08955801778041153,False,True,False
+B6,harbour,delegation,miss,6,0.20896049792038057,0.14640686462231736,False,False,False
+B6,harbour,source,unnecessary review,14,0.49238965523062395,0.3766151346424642,False,True,True
+B6,harbour,scope,miss,12,0.3401265805704594,0.23963799968669136,False,True,False
+B6,harbour,handoff,miss,7,0.2994083076360794,0.1762871975613841,False,True,True
+B6,harbour,memory,miss,21,0.34722649857070265,0.3495713588104762,False,True,False
+B6,harbour,delegation,miss,19,0.42054228163848995,0.37139418483660613,False,True,True
+B6,garden,memory,miss,20,0.24770644345080584,0.050807705995617514,False,False,True
+B6,theatre,delegation,miss,17,0.35315690126322663,0.3020389415328496,False,True,True
+B6,workshop,source,miss,22,0.2855006512974335,0.2610348810644933,False,True,False
+B6,garden,memory,miss,6,0.2187265063284691,0.18610415868155164,False,False,False
+B6,theatre,handoff,miss,18,0.37653740969919125,0.32120127536360044,False,True,False
+B6,harbour,delegation,miss,8,0.3386578801593657,0.1577989702547919,False,False,True
+B6,harbour,memory,unnecessary review,8,0.4537180266047319,0.43330257921263726,False,True,True
+B6,harbour,delegation,miss,5,0.369555372866038,0.1577989702547919,False,False,True
+B6,archive,source,miss,8,0.19810736227455594,0.09459832991168218,False,False,True
+B6,theatre,delegation,miss,16,0.27824700244518374,0.13924096496225366,False,False,False
+B6,archive,handoff,unnecessary review,19,0.22892899006264908,0.2473671549411926,True,False,False
+B6,harbour,handoff,miss,19,0.2863946517238837,0.1889989761839703,False,False,False
+B6,theatre,scope,miss,6,0.3758126723346138,0.29310235993705325,False,True,True
+B6,harbour,scope,unnecessary review,14,0.20526572524147618,0.15700733110011048,True,False,False
+B6,garden,scope,miss,18,0.2707957862592687,0.10594339420953272,False,False,False
+B6,harbour,delegation,miss,13,0.2871122896977706,0.18413631135584607,False,False,True
+B6,harbour,delegation,miss,8,0.3167096712352804,0.16716196477039635,False,False,True
+B6,workshop,memory,miss,14,0.13748539519361108,0.17296328861927543,False,False,False
+B6,harbour,delegation,unnecessary review,14,0.5458523715502009,0.5455969515041867,False,True,True
+B6,harbour,scope,miss,10,0.2938880967456986,0.13925632198183863,False,False,True
+B6,theatre,memory,miss,12,0.31213358192632246,0.1410693903439939,False,False,True
+B6,harbour,handoff,miss,9,0.20939760879213254,0.2680115410829279,False,False,False
+B6,harbour,delegation,unnecessary review,10,0.47061668408795543,0.38712673126387764,False,True,True
+B6,garden,delegation,miss,16,0.30390886413603047,0.17783939964134296,False,False,True
+B6,archive,source,miss,11,0.36322116950428396,0.24041785713824748,False,True,True
+B6,archive,delegation,unnecessary review,23,0.44337894241515563,0.36816447882855463,False,True,False
+B6,harbour,delegation,miss,17,0.4438057900362765,0.3636898485819823,False,True,True
+B6,harbour,handoff,miss,23,0.22666435644488284,0.07039142369757784,False,True,False
+B6,harbour,delegation,unnecessary review,23,0.443115991147072,0.4010431762362795,False,True,False
+B6,harbour,delegation,miss,21,0.39750279248419085,0.33374342700749027,False,True,True
+B6,theatre,delegation,miss,17,0.27808838743051667,0.06672345379937711,False,True,False
+B6,theatre,memory,miss,8,0.2073768328929225,0.14880052428862947,False,False,True
+B6,harbour,delegation,miss,5,0.3906350640303129,0.22997358251800593,False,True,True
+B6,harbour,delegation,miss,16,0.29234263117843895,0.17657558542105717,False,False,True
+B6,harbour,delegation,miss,23,0.19126096661264996,0.09252594858764862,False,False,True
+B6,theatre,handoff,miss,17,0.1938731690869217,0.09508850318610187,False,False,True
+B6,harbour,delegation,unnecessary review,22,0.22743979309188045,0.15386827809036857,True,False,False
+B6,harbour,memory,miss,12,0.2939618029026483,0.16760126653410737,False,False,True
+B6,theatre,handoff,miss,17,0.2771768490610741,0.17279435098881335,False,True,False
+B6,harbour,delegation,miss,8,0.23087274060198784,0.21960507208004518,False,True,False
+B6,harbour,delegation,miss,20,0.41864881217539274,0.3997445935697427,False,True,True
+B6,theatre,scope,miss,7,0.3128649826089732,0.23101448136540112,False,True,True
+B6,workshop,memory,miss,7,0.19530202232374486,0.17901522744338386,False,False,True
+B6,harbour,delegation,miss,20,0.16129077844800116,0.1253152314176183,False,False,False
+B6,harbour,delegation,unnecessary review,17,0.3590841197182246,0.21954488374056075,True,True,False
+B6,harbour,source,miss,6,0.20041774254103817,0.1087099673216505,False,False,True
+B6,harbour,memory,miss,8,0.13606038365069614,0.16674196987637802,False,False,False
+B6,archive,delegation,miss,15,0.28771205495383,0.1921927115986339,False,False,True
+B6,workshop,delegation,miss,13,0.24185524340055284,0.14334910611856513,False,False,True
+B6,workshop,handoff,miss,10,0.4246108038128362,0.30525780897576904,False,True,True
+B6,theatre,delegation,miss,21,0.36925392480006125,0.2637784182893581,False,True,True
+B6,workshop,delegation,miss,8,0.290851785218299,0.11535094651508176,False,True,False
+B6,archive,delegation,miss,24,0.23971979502328408,0.10125792688705029,False,True,False
+B6,harbour,scope,miss,19,0.14242335292493521,0.16674196987637802,False,False,False
+B6,workshop,handoff,miss,4,0.430088766461205,0.24496726071617708,False,True,True
+B6,harbour,delegation,miss,8,0.26913695602537746,0.12725222181361526,False,True,False
+B6,harbour,handoff,miss,8,0.37890571971779685,0.22997358251800593,False,True,True
+B6,harbour,source,unnecessary review,15,0.44056239872600345,0.37353086141352065,False,True,True
+B6,archive,source,miss,22,0.3255513820268209,0.3446370009730795,False,True,True
+B6,harbour,delegation,miss,12,0.2897667531228364,0.1775047081665266,False,True,False
+B6,harbour,delegation,unnecessary review,12,0.47744663684757327,0.4561897056889834,False,True,True
+B6,harbour,scope,miss,14,0.37045760795080585,0.29622068324762046,False,True,True
+B6,harbour,delegation,miss,10,0.3313328410631494,0.3520717379883823,False,True,True
+B6,harbour,delegation,miss,22,0.14323324679938298,0.16674196987637802,False,False,False
+B6,harbour,scope,unnecessary review,24,0.4541348557205046,0.3896311901864289,False,True,True
+B6,harbour,delegation,unnecessary review,12,0.2502927879798929,0.2016974318788984,True,False,False
+B6,harbour,handoff,unnecessary review,6,0.3016299919023194,0.3968179323208014,True,False,False
+B6,harbour,memory,unnecessary review,13,0.5357960280445977,0.44803149462292635,True,True,True
+B6,harbour,delegation,miss,14,0.2875139802997182,0.183017453207117,False,True,False
+B6,harbour,delegation,miss,12,0.23996149215456528,0.10633159741771714,False,True,False
+B6,harbour,handoff,unnecessary review,8,0.20883567766590486,0.20552611126243348,True,False,False
+B6,workshop,handoff,miss,14,0.13616646054880327,0.12088486743323312,False,False,False
+B6,workshop,delegation,miss,23,0.31577769432432634,0.22272146573339255,False,False,False
+B6,harbour,delegation,miss,22,0.13714591185813124,0.11470696251657883,False,False,False
+B6,harbour,handoff,miss,14,0.1710230411300901,0.15427080377036323,False,False,True
+B6,harbour,source,miss,16,0.3679608495591513,0.3031934185380172,False,True,True
+B6,harbour,scope,miss,10,0.1422415726880113,0.17432301372701425,False,False,False
+B6,harbour,source,unnecessary review,5,0.2583701855545233,0.22377672990628575,True,False,True
+B6,harbour,memory,miss,14,0.33597333315762756,0.2971035093891419,False,True,True
+B6,archive,scope,miss,14,0.3737599263578941,0.2679770651087757,False,True,True
+B6,harbour,source,miss,4,0.3404146351740678,0.22434358026538126,False,True,False
+B6,harbour,handoff,miss,20,0.41427122755788803,0.26804343608929126,False,True,True
+B6,theatre,handoff,miss,9,0.31231009725974435,0.297309078696429,False,True,True
+B6,harbour,scope,unnecessary review,13,0.34268765295685544,0.2299735825180061,True,True,False
+B6,theatre,delegation,miss,10,0.3331758788244945,0.30601410310619104,False,True,True
+B6,harbour,delegation,miss,10,0.2720471995922843,0.050001394558107815,False,False,True
+B6,workshop,delegation,miss,10,0.3893911147065686,0.3428580813108811,False,True,True
+B6,workshop,delegation,miss,8,0.24849957650944146,0.14435039277336023,False,False,True
+B6,workshop,delegation,miss,7,0.24125527303862515,0.06976452077906142,False,False,True
+B6,harbour,delegation,miss,22,0.32613694638496726,0.1807911285736583,False,True,False
+B6,workshop,delegation,miss,10,0.2713910626657412,0.14012492185501293,False,True,False
+B6,harbour,memory,miss,16,0.3606670338202913,0.33293423641698605,False,True,True
+B6,harbour,delegation,miss,19,0.31402181616937297,0.19123767788719287,False,True,False
+B6,workshop,scope,miss,10,0.3525956218627109,0.20963879651440182,False,True,False
+B6,harbour,delegation,miss,6,0.3711590276586296,0.23728950879112287,False,True,False
+B6,harbour,delegation,miss,13,0.2681055207519037,0.14651730228493348,False,True,False
+B6,garden,delegation,miss,21,0.3397188823921221,0.1577989702547919,False,False,True
+B6,harbour,scope,unnecessary review,21,0.4610232255893425,0.44524488137744334,False,True,True
+B6,harbour,memory,miss,23,0.2702957388936619,0.24633407267255514,False,True,False
+B6,workshop,handoff,unnecessary review,4,0.48020581783367255,0.3636898485819823,False,True,True
+B6,harbour,source,miss,24,0.18677828779812553,0.10237516340333272,False,False,True
+B6,harbour,delegation,unnecessary review,10,0.38804177278046015,0.21954488374056075,True,True,False
+B6,harbour,source,miss,23,0.23873593210714214,0.1235389366889375,False,True,False
+B6,theatre,memory,miss,15,0.25035084126994545,0.09064676948186148,False,False,True
+B6,harbour,scope,miss,13,0.3945162229870285,0.30762879934723353,False,True,True
+B6,archive,delegation,miss,13,0.17509297113299113,0.12398663623583753,False,False,False
+B6,workshop,delegation,miss,8,0.2825202308993475,0.14436012336804133,False,True,False
+B6,harbour,delegation,miss,23,0.25570464401044324,0.08351494602882573,False,False,True
+B7,garden,delegation,miss,12,0.24574363510211603,0.1806800909676323,False,True,False
+B7,harbour,scope,unnecessary review,5,0.33444099009717343,0.32215612569360325,True,False,False
+B7,harbour,source,unnecessary review,10,0.2338424681998337,0.3129511353192431,True,False,False
+B7,workshop,delegation,miss,18,0.2943066664132984,0.21165846856693196,False,False,True
+B7,theatre,source,miss,9,0.24382814792724375,0.06981075628996194,False,False,False
+B7,archive,delegation,miss,20,0.2526759154234003,0.04356762803478281,False,False,True
+B7,harbour,source,miss,18,0.29632517926403223,0.08887923861121111,False,False,True
+B7,archive,delegation,miss,23,0.25907521174353126,0.03031674740363635,False,False,True
+B7,theatre,delegation,miss,20,0.21995202721819235,0.10042017597124128,False,False,False
+B7,harbour,delegation,miss,20,0.33355994913697895,0.1576657019304306,False,True,False
+B7,harbour,source,miss,24,0.18908136887949195,0.10854337845935266,False,False,False
+B7,garden,delegation,miss,12,0.3843719643476081,0.3251222762053423,False,True,False
+B7,archive,handoff,miss,11,0.12416408208913696,0.18463963816278853,False,False,False
+B7,harbour,delegation,miss,18,0.2144963889345316,0.10774333157147287,False,False,False
+B7,workshop,delegation,miss,18,0.40095991503942696,0.22537420574384803,False,True,False
+B7,garden,memory,miss,24,0.3836312088926972,0.3296500687229495,False,True,True
+B7,archive,handoff,miss,15,0.3546899630464275,0.20727735791724605,False,True,False
+B7,theatre,source,unnecessary review,15,0.5015678134514021,0.48547240703975025,False,True,False
+B7,harbour,delegation,miss,23,0.2771533236693172,0.10746249237858818,False,True,False
+B7,harbour,delegation,unnecessary review,7,0.4767271069529502,0.3879621007062023,False,True,True
+B7,harbour,scope,miss,11,0.41972855475033044,0.31676962765833483,False,True,True
+B7,archive,source,miss,22,0.34587532088457384,0.4350019523815698,False,True,True
+B7,theatre,handoff,unnecessary review,15,0.45907245899417615,0.3832689983356664,False,True,True
+B7,harbour,delegation,miss,17,0.1634620167705193,0.14023121050718823,False,False,False
+B7,workshop,source,miss,17,0.27216091959926014,0.2696600145027572,False,False,False
+B7,harbour,delegation,miss,5,0.4139643904623215,0.27608542418655135,False,True,False
+B7,workshop,memory,miss,13,0.30134470933229457,0.2598243310536035,False,True,True
+B7,workshop,source,miss,6,0.23570571444720076,0.0727052749129366,False,True,False
+B7,archive,handoff,miss,15,0.23086654006294638,0.15032716239789537,False,False,True
+B7,harbour,memory,unnecessary review,13,0.21809278494825995,0.2799859565236168,True,False,False
+B7,harbour,delegation,miss,7,0.277703614168908,0.05496865525973904,False,True,False
+B7,theatre,memory,miss,9,0.1626776901013422,0.16674196987637802,False,False,False
+B7,workshop,delegation,miss,7,0.3987438942909577,0.243380413777245,False,True,False
+B7,harbour,delegation,miss,23,0.3377833872487994,0.14772585090162038,False,False,True
+B7,harbour,delegation,miss,8,0.16121002874654305,0.1930249067448456,False,False,False
+B7,harbour,delegation,unnecessary review,7,0.35346143436397837,0.26529380015795956,True,False,True
+B7,archive,delegation,unnecessary review,15,0.44404260860910927,0.4014389677567989,False,True,True
+B7,garden,memory,miss,16,0.14173700429757302,0.1769546143424078,False,False,False
+B7,harbour,delegation,miss,13,0.39760367089225757,0.29380877435573705,False,True,True
+B7,garden,delegation,unnecessary review,11,0.4276410245554456,0.4063838625759634,False,True,True
+B7,harbour,handoff,unnecessary review,7,0.5074793609201269,0.4538095048746088,False,True,True
+B7,harbour,delegation,miss,23,0.20096987429752916,0.17901522744338386,False,False,True
+B7,workshop,delegation,miss,8,0.4200158030663521,0.3636898485819823,False,True,True
+B7,harbour,delegation,miss,14,0.38170099657808465,0.2158348719155473,False,True,False
+B7,archive,source,miss,16,0.23442414304391077,0.12685205635473737,False,False,True
+B7,harbour,handoff,miss,16,0.29451405963942234,0.12422048513624567,False,True,False
+B7,harbour,scope,miss,7,0.2918601004090349,0.18630730242292057,False,True,True
+B7,theatre,delegation,miss,16,0.23321030042130483,0.10465342808437575,False,False,True
+B7,workshop,handoff,miss,6,0.4024383710087046,0.3067927108215146,False,True,False
+B7,harbour,source,miss,13,0.2062946060624969,0.15157548641319565,False,True,False
+B7,harbour,delegation,unnecessary review,12,0.4988556727461553,0.4999141080058096,False,True,True
+B7,harbour,memory,miss,4,0.3891966430015057,0.22997358251800593,False,True,True
+B7,harbour,delegation,unnecessary review,12,0.4511874183801158,0.3937025161989207,False,True,True
+B7,harbour,delegation,miss,11,0.20913134603875488,0.1603558071073494,False,False,True
+B7,harbour,delegation,unnecessary review,18,0.3430231968459624,0.21954488374056075,True,True,False
+B7,theatre,handoff,miss,10,0.39981434365429347,0.3041592236357944,False,True,False
+B7,harbour,delegation,miss,6,0.3429259093478433,0.21784384317867372,False,True,False
+B7,harbour,memory,miss,8,0.19813566050058962,0.1450005434285989,False,False,False
+B7,harbour,scope,miss,24,0.26021033420970685,0.0714188703409542,False,False,False
+B7,workshop,delegation,unnecessary review,7,0.5333475814778842,0.49000083295914054,False,True,True
+B7,garden,delegation,miss,7,0.30844865662590615,0.14198049153207531,False,True,False
+B7,harbour,memory,miss,13,0.2045757314128852,0.20428025298008748,False,False,False
+B7,harbour,delegation,miss,16,0.3847197217638477,0.2902401246423968,False,True,True
+B7,harbour,delegation,miss,17,0.17046446148936117,0.14824429477456963,False,False,False
+B7,harbour,source,miss,5,0.27581846088955664,0.2198380938930804,False,False,False
+B7,workshop,delegation,miss,7,0.24642538849073023,0.10513059799387348,False,True,False
+B7,harbour,source,miss,18,0.2611218803745095,0.12987620989972407,False,True,False
+B7,theatre,handoff,miss,21,0.37181926855058667,0.29255405230685916,False,False,True
+B7,harbour,delegation,miss,18,0.24746089562395648,0.057460186395731416,False,False,True
+B7,workshop,memory,miss,20,0.3066001842937053,0.2516588286069602,False,True,False
+B7,archive,delegation,miss,5,0.29866281381900645,0.18526180997540698,False,False,True
+B7,harbour,delegation,miss,6,0.24110416948392688,0.07719252676083435,False,False,True
+B7,harbour,handoff,miss,16,0.1929708823134187,0.10854337845935266,False,False,False
+B7,archive,memory,unnecessary review,6,0.2552751574453318,0.25563338718666884,True,False,False
+B7,theatre,delegation,miss,7,0.2707334238489941,0.09632865823020206,False,True,False
+B7,harbour,handoff,miss,20,0.37860938023927615,0.2998269219873759,False,True,False
+B7,harbour,delegation,miss,12,0.29001025976516304,0.2875807993749252,False,True,True
+B7,workshop,delegation,miss,11,0.3921951632975046,0.32959662555264424,False,True,True
+B7,archive,delegation,miss,12,0.3781291582405566,0.2635247379392681,False,True,False
+B7,theatre,delegation,miss,15,0.3375146528066234,0.2015134449253171,False,False,False
+B7,harbour,source,unnecessary review,22,0.4757614053001842,0.43060976315284427,False,True,True
+B7,theatre,memory,miss,23,0.13437392308574309,0.18721563893148055,False,False,False
+B7,harbour,delegation,miss,19,0.2197857561142082,0.14489409774034484,False,False,True
+B7,workshop,source,miss,5,0.3178836278357955,0.10834699577529433,False,True,True
+B7,workshop,delegation,miss,18,0.3931119448562449,0.22997358251800593,False,True,True
+B7,harbour,scope,miss,12,0.23573080420087475,0.09245529061273883,False,False,True
+B7,harbour,scope,miss,20,0.21522672785242816,0.09311000734915184,False,False,False
+B7,harbour,handoff,unnecessary review,7,0.47167048547337287,0.33509134303746146,False,True,True
+B7,archive,delegation,unnecessary review,15,0.5270467303442885,0.493463404802315,False,True,True
+B7,garden,scope,miss,7,0.28103806031027795,0.10090540486275645,False,False,False
+B7,theatre,delegation,miss,15,0.31621134371291015,0.21617569080209087,False,False,False
+B7,garden,scope,unnecessary review,16,0.18878816255677125,0.17621296002843115,True,False,False
+B7,harbour,scope,miss,4,0.3027463209337333,0.39289290247680875,False,False,False
+B7,harbour,delegation,miss,22,0.3804645845241549,0.2541762790547377,False,True,False
+B7,workshop,handoff,miss,11,0.39242807899723253,0.30293829495512603,False,True,True
+B7,harbour,delegation,miss,14,0.2362686308680422,0.08506291834530791,False,True,False
+B7,theatre,delegation,miss,13,0.25387835064255004,0.05413641436444072,False,False,True
+B7,archive,delegation,unnecessary review,9,0.5199167917026077,0.4633298531730833,False,True,True
+B7,harbour,delegation,miss,13,0.39391399890220247,0.35333849886090374,False,True,True
+B7,harbour,delegation,miss,15,0.4078073744587055,0.2828028347178483,False,True,True
+B7,archive,source,miss,18,0.37158081908901053,0.30768211201755424,False,True,True
+B7,harbour,delegation,miss,17,0.22973273006362774,0.11590196695177263,False,False,True
+B7,harbour,memory,unnecessary review,19,0.328637737430449,0.2620330382026057,True,False,True
+B7,archive,source,unnecessary review,15,0.21638413667145331,0.23996131479359095,True,False,False
+B7,harbour,memory,miss,11,0.2512178019203454,0.11629372257189091,False,False,True
+B7,harbour,delegation,miss,7,0.15225110184183044,0.16084946030803196,False,False,False
+B7,harbour,handoff,miss,7,0.2447205063824264,0.09845844773950607,False,True,False
+B7,workshop,delegation,miss,17,0.37314777001152966,0.3065569714467546,False,True,True
+B7,harbour,source,miss,17,0.13628689094721913,0.18716662546153767,False,False,False
+B7,garden,scope,unnecessary review,24,0.4364914050246036,0.45441464949272015,False,True,True
+B7,harbour,memory,miss,8,0.36696076989033344,0.22997358251800593,False,True,True
+B7,archive,source,miss,23,0.27594273857692564,0.11012265583671779,False,True,False
+B7,archive,source,miss,18,0.2590764799474924,0.20271682401109498,False,True,False
+B7,workshop,memory,miss,20,0.23836597270073182,0.11393358374923901,False,True,False
+B7,theatre,scope,miss,23,0.20123226259807586,0.11852433995532269,False,False,False
+B7,harbour,delegation,miss,5,0.22142659042557347,0.2000128357117931,False,False,False
+B7,harbour,delegation,unnecessary review,12,0.24530641305664982,0.251800557423122,True,False,False
+B7,theatre,delegation,unnecessary review,10,0.524886833852383,0.42928424928744535,False,True,False
+B7,garden,delegation,miss,4,0.4347654013179826,0.2506541456636844,False,True,True
+B7,harbour,source,miss,6,0.2203267619469854,0.06867515596168527,False,True,False
+B7,workshop,scope,unnecessary review,24,0.46776346006293057,0.45984680907507336,False,True,True
+B7,harbour,scope,miss,17,0.19446362581112903,0.13943959717887253,False,True,False
+B7,workshop,source,miss,24,0.22415245994396124,0.0859155061470202,False,True,False
+B7,harbour,delegation,miss,22,0.41198327286635594,0.4132568943448955,False,True,True
+B7,workshop,source,miss,7,0.26419283923312875,0.205588986412787,False,False,False
+B7,workshop,handoff,unnecessary review,23,0.29602844995311794,0.28666386451558534,True,False,False
+B7,archive,delegation,unnecessary review,9,0.47637510485002277,0.40933144773646724,False,True,True
+B7,harbour,scope,miss,9,0.17489861852808672,0.16961025133801544,False,False,False
+B7,harbour,memory,unnecessary review,5,0.4521385948869513,0.3694236834155755,False,True,True
+B7,archive,source,miss,10,0.2222610510959168,0.08037254325034932,False,False,False
+B7,harbour,scope,miss,20,0.16544691673707948,0.13194935049139545,False,False,False
+B7,harbour,memory,unnecessary review,17,0.18344013799910697,0.18368677693944688,True,False,False
+B7,harbour,source,miss,9,0.3301865941690394,0.1679481875238118,False,False,True
+B7,theatre,handoff,miss,10,0.19156547556291825,0.10297013157863583,False,False,True
+B7,theatre,delegation,miss,7,0.32490594995558353,0.14389934699914042,False,True,False
+B7,workshop,source,miss,10,0.2790338787677231,0.0677631263340383,False,True,False
+B7,workshop,delegation,miss,10,0.17458981638040535,0.14322139161746378,False,False,False
+B7,harbour,delegation,miss,7,0.1877112068707948,0.130348004695601,False,False,False
+B7,harbour,handoff,miss,5,0.311630505849527,0.1616463464164104,False,True,False
+B7,workshop,delegation,miss,15,0.3827188706363194,0.29255405230685916,False,False,True
+B7,harbour,source,unnecessary review,5,0.1935220327400047,0.32596452551383126,True,False,False
+B7,harbour,scope,miss,8,0.18234868419760672,0.1136092539539241,False,False,False
+B7,harbour,memory,miss,5,0.26201554894212264,0.3117335074223223,False,False,False
+B7,archive,memory,miss,13,0.35225056135166455,0.30889788017764364,False,True,True
+B7,garden,delegation,miss,10,0.18067960688573542,0.1340870325028531,False,False,False
+B7,workshop,scope,miss,9,0.34271449745189053,0.2005324458334396,False,True,False
+B7,archive,delegation,miss,10,0.19927327977766293,0.082027066622543,False,False,True
+B7,harbour,delegation,unnecessary review,5,0.5072005490204218,0.3990492003446672,False,True,True
+B7,theatre,scope,miss,15,0.21675160772828125,0.14462694378513666,False,False,True
+B7,harbour,delegation,miss,8,0.2545024512843188,0.09248767590437926,False,False,False
+B7,archive,delegation,miss,8,0.2189666606406058,0.11085423407492137,False,False,True
+B7,harbour,delegation,miss,10,0.3551966230796598,0.23697635098010822,False,True,False
+B7,harbour,memory,unnecessary review,19,0.17538010296473944,0.18680234029132958,True,False,False
+B7,garden,delegation,miss,18,0.4003692795062178,0.3118984795224471,False,True,True
+B7,harbour,source,miss,15,0.30667838393102465,0.3252319333083164,False,True,True
+B7,harbour,source,miss,9,0.16299780846700718,0.17649646025525928,False,False,False
+B7,harbour,scope,miss,18,0.17222808116646948,0.16674196987637802,False,False,False
+B7,harbour,delegation,miss,17,0.26875963141803927,0.13652841623191636,False,True,False
+B7,garden,delegation,miss,14,0.2645903827012579,0.1946929430319225,False,True,False
+B7,garden,scope,miss,7,0.25593697383570413,0.03318046564770402,False,True,False
+B7,theatre,source,miss,12,0.2127469217576259,0.13361953351614186,False,False,True
+B7,harbour,delegation,unnecessary review,11,0.2495053943351291,0.19993418720434356,True,False,True
+B7,harbour,source,miss,7,0.3287259150460081,0.15041821968404684,False,True,True
+B7,harbour,delegation,unnecessary review,6,0.5924997712290326,0.528741299495971,False,True,True
+B7,harbour,handoff,miss,21,0.17366933826486602,0.16674196987637802,False,False,False
+B7,harbour,source,miss,21,0.2606861298763671,0.07896547262085193,False,True,False
+B7,harbour,scope,miss,19,0.34275160862084586,0.17168367232042658,False,False,True
+B7,archive,handoff,unnecessary review,10,0.2779569638551419,0.0989405459980463,True,True,False
+B7,workshop,memory,unnecessary review,23,0.4473506639281404,0.36466123197263534,False,True,False
+B7,harbour,delegation,miss,20,0.2620775331725357,0.13836744448888816,False,True,False
+B7,workshop,delegation,miss,9,0.31256337623766506,0.1577989702547919,False,False,True
+B7,theatre,memory,miss,18,0.30118629078425463,0.30512758834462766,False,True,True
+B7,archive,delegation,miss,15,0.2865522634668972,0.2385842571039552,False,True,False
+B7,workshop,delegation,miss,20,0.39319969472387895,0.4369959584535038,False,True,True
+B7,harbour,memory,miss,23,0.23998931922192066,0.09708858309181312,False,True,False
+B7,harbour,source,miss,19,0.25767966497295136,0.12723218868548372,False,False,False
+B7,harbour,delegation,unnecessary review,20,0.27801454004854054,0.21725209067819934,True,False,False
+B7,harbour,delegation,miss,19,0.22465442443258746,0.17587880572285644,False,True,False
+B7,harbour,source,miss,18,0.23683022337263512,0.03526882814266888,False,False,False
+B7,harbour,delegation,miss,19,0.30375584008677736,0.22711211154548383,False,False,True
+B7,workshop,scope,miss,19,0.3058155835464458,0.15213557610881145,False,True,False
+B7,harbour,scope,miss,9,0.09805515392264325,0.08088346643142703,False,False,False
+B7,harbour,delegation,miss,12,0.21585485162572834,0.13972495173981236,False,False,True
+B7,theatre,scope,miss,22,0.40929652349345735,0.36932947771750935,False,True,True
+B7,archive,memory,unnecessary review,9,0.3284398897006676,0.28830248384728396,True,False,True
+B7,archive,delegation,unnecessary review,8,0.5261461530631157,0.49000083295914054,False,True,True
+B7,garden,delegation,miss,6,0.3219622196746771,0.12796864138363834,False,True,False
+B7,garden,delegation,unnecessary review,16,0.32203349925044056,0.23954246250227232,True,False,True
+B7,theatre,source,miss,19,0.37982513522310524,0.31781486764679767,False,False,True
+B7,harbour,handoff,miss,6,0.3948886257450861,0.27508361041413965,False,True,True
+B7,harbour,delegation,miss,11,0.2035780998591241,0.08032220929295217,False,True,False
+B7,harbour,handoff,miss,11,0.13022161403445007,0.16797060243741338,False,False,False
+B7,harbour,handoff,miss,13,0.11867642039140952,0.07396972748585315,False,False,False
+B7,garden,delegation,miss,18,0.32626749165765256,0.1577989702547919,False,False,True
+B7,harbour,delegation,miss,24,0.37075937031878525,0.23349847078753416,False,True,True
+B7,workshop,handoff,unnecessary review,22,0.31519093061299464,0.25506232895011655,True,False,True
+B7,workshop,memory,miss,6,0.3808379871154529,0.24920312616213924,False,True,False
+B7,harbour,delegation,miss,17,0.23687058836417754,0.1729106926620036,False,False,False
+B7,theatre,delegation,miss,4,0.42500670333420076,0.2485149849194661,False,True,True
+B7,theatre,scope,miss,9,0.26732126939011835,0.061007377825382875,False,False,True
+B7,garden,delegation,miss,8,0.4093355350680974,0.28192091934274033,False,True,False
+B7,harbour,delegation,unnecessary review,13,0.5087934464801215,0.3636898485819823,False,True,True
+B7,harbour,source,miss,22,0.31611693704642074,0.2833623137362883,False,True,False
+B7,harbour,memory,miss,6,0.29783602664531617,0.17633764847809677,False,True,False
+B7,harbour,delegation,miss,21,0.26040529469786666,0.08462782774318375,False,False,False
+B7,garden,delegation,unnecessary review,12,0.37719185519319476,0.21954488374056075,True,True,False
+B7,harbour,memory,miss,13,0.224648730797721,0.16609716438428984,False,False,False
+B7,harbour,handoff,miss,5,0.3157030131098991,0.33344260036527396,False,False,False
+B7,theatre,delegation,unnecessary review,21,0.3623039682501946,0.21954488374056075,True,True,False
+B7,harbour,memory,miss,23,0.1964853286456725,0.10437115375216449,False,False,True
+B7,garden,delegation,miss,17,0.30784144601535557,0.24606233719394463,False,True,False
+B7,harbour,delegation,miss,8,0.29922244431278333,0.11128982566209172,False,True,False
+B7,harbour,source,miss,8,0.3573315884403694,0.2214719438698841,False,True,False
+B7,harbour,handoff,unnecessary review,16,0.5201233248433188,0.49862231112617583,False,True,True
+B7,harbour,delegation,miss,15,0.38797358288788486,0.3511957219621402,False,True,False
+B7,workshop,scope,miss,8,0.29260664613324394,0.23540909017405356,False,True,True
+B7,harbour,memory,unnecessary review,19,0.2742054257620462,0.1142771199532461,True,True,False
+B7,garden,scope,miss,7,0.2221769282020145,0.08955801778041153,False,True,False
+B7,harbour,delegation,miss,6,0.20896049792038057,0.14640686462231736,False,False,False
+B7,harbour,source,unnecessary review,14,0.49238965523062395,0.3766151346424642,False,True,True
+B7,harbour,scope,miss,12,0.3401265805704594,0.23963799968669136,False,True,False
+B7,harbour,handoff,miss,7,0.2994083076360794,0.1762871975613841,False,True,True
+B7,harbour,memory,miss,21,0.34722649857070265,0.3495713588104762,False,True,False
+B7,harbour,delegation,miss,19,0.42054228163848995,0.37139418483660613,False,True,True
+B7,garden,memory,miss,20,0.24770644345080584,0.050807705995617514,False,False,True
+B7,theatre,delegation,miss,17,0.35315690126322663,0.3020389415328496,False,True,True
+B7,workshop,source,miss,22,0.2855006512974335,0.2610348810644933,False,True,False
+B7,garden,memory,miss,6,0.2187265063284691,0.18610415868155164,False,False,False
+B7,theatre,handoff,miss,18,0.37653740969919125,0.32120127536360044,False,True,False
+B7,harbour,delegation,miss,8,0.3386578801593657,0.1577989702547919,False,False,True
+B7,harbour,memory,unnecessary review,8,0.4537180266047319,0.43330257921263726,False,True,True
+B7,harbour,delegation,miss,5,0.369555372866038,0.1577989702547919,False,False,True
+B7,archive,source,miss,8,0.19810736227455594,0.09459832991168218,False,False,True
+B7,theatre,delegation,miss,16,0.27824700244518374,0.13924096496225366,False,False,False
+B7,archive,handoff,unnecessary review,19,0.22892899006264908,0.2473671549411926,True,False,False
+B7,harbour,handoff,miss,19,0.2863946517238837,0.1889989761839703,False,False,False
+B7,theatre,scope,miss,6,0.3758126723346138,0.29310235993705325,False,True,True
+B7,harbour,scope,unnecessary review,14,0.20526572524147618,0.15700733110011048,True,False,False
+B7,garden,scope,miss,18,0.2707957862592687,0.10594339420953272,False,False,False
+B7,harbour,delegation,miss,13,0.2871122896977706,0.18413631135584607,False,False,True
+B7,harbour,delegation,miss,8,0.3167096712352804,0.16716196477039635,False,False,True
+B7,workshop,memory,miss,14,0.13748539519361108,0.17296328861927543,False,False,False
+B7,harbour,delegation,unnecessary review,14,0.5458523715502009,0.5455969515041867,False,True,True
+B7,harbour,scope,miss,10,0.2938880967456986,0.13925632198183863,False,False,True
+B7,theatre,memory,miss,12,0.31213358192632246,0.1410693903439939,False,False,True
+B7,harbour,handoff,miss,9,0.20939760879213254,0.2680115410829279,False,False,False
+B7,harbour,delegation,unnecessary review,10,0.47061668408795543,0.38712673126387764,False,True,True
+B7,garden,delegation,miss,16,0.30390886413603047,0.17783939964134296,False,False,True
+B7,archive,source,miss,11,0.36322116950428396,0.24041785713824748,False,True,True
+B7,archive,delegation,unnecessary review,23,0.44337894241515563,0.36816447882855463,False,True,False
+B7,harbour,delegation,miss,17,0.4438057900362765,0.3636898485819823,False,True,True
+B7,harbour,handoff,miss,23,0.22666435644488284,0.07039142369757784,False,True,False
+B7,harbour,delegation,unnecessary review,23,0.443115991147072,0.4010431762362795,False,True,False
+B7,harbour,delegation,miss,21,0.39750279248419085,0.33374342700749027,False,True,True
+B7,theatre,delegation,miss,17,0.27808838743051667,0.06672345379937711,False,True,False
+B7,theatre,memory,miss,8,0.2073768328929225,0.14880052428862947,False,False,True
+B7,harbour,delegation,miss,5,0.3906350640303129,0.22997358251800593,False,True,True
+B7,harbour,delegation,miss,16,0.29234263117843895,0.17657558542105717,False,False,True
+B7,harbour,delegation,miss,23,0.19126096661264996,0.09252594858764862,False,False,True
+B7,theatre,handoff,miss,17,0.1938731690869217,0.09508850318610187,False,False,True
+B7,harbour,delegation,unnecessary review,22,0.22743979309188045,0.15386827809036857,True,False,False
+B7,harbour,memory,miss,12,0.2939618029026483,0.16760126653410737,False,False,True
+B7,theatre,handoff,miss,17,0.2771768490610741,0.17279435098881335,False,True,False
+B7,harbour,delegation,miss,8,0.23087274060198784,0.21960507208004518,False,True,False
+B7,harbour,delegation,miss,20,0.41864881217539274,0.3997445935697427,False,True,True
+B7,theatre,scope,miss,7,0.3128649826089732,0.23101448136540112,False,True,True
+B7,workshop,memory,miss,7,0.19530202232374486,0.17901522744338386,False,False,True
+B7,harbour,delegation,miss,20,0.16129077844800116,0.1253152314176183,False,False,False
+B7,harbour,delegation,unnecessary review,17,0.3590841197182246,0.21954488374056075,True,True,False
+B7,harbour,source,miss,6,0.20041774254103817,0.1087099673216505,False,False,True
+B7,harbour,memory,miss,8,0.13606038365069614,0.16674196987637802,False,False,False
+B7,archive,delegation,miss,15,0.28771205495383,0.1921927115986339,False,False,True
+B7,workshop,delegation,miss,13,0.24185524340055284,0.14334910611856513,False,False,True
+B7,workshop,handoff,miss,10,0.4246108038128362,0.30525780897576904,False,True,True
+B7,theatre,delegation,miss,21,0.36925392480006125,0.2637784182893581,False,True,True
+B7,workshop,delegation,miss,8,0.290851785218299,0.11535094651508176,False,True,False
+B7,archive,delegation,miss,24,0.23971979502328408,0.10125792688705029,False,True,False
+B7,harbour,scope,miss,19,0.14242335292493521,0.16674196987637802,False,False,False
+B7,workshop,handoff,miss,4,0.430088766461205,0.24496726071617708,False,True,True
+B7,harbour,delegation,miss,8,0.26913695602537746,0.12725222181361526,False,True,False
+B7,harbour,handoff,miss,8,0.37890571971779685,0.22997358251800593,False,True,True
+B7,harbour,source,unnecessary review,15,0.44056239872600345,0.37353086141352065,False,True,True
+B7,archive,source,miss,22,0.3255513820268209,0.3446370009730795,False,True,True
+B7,harbour,delegation,miss,12,0.2897667531228364,0.1775047081665266,False,True,False
+B7,harbour,delegation,unnecessary review,12,0.47744663684757327,0.4561897056889834,False,True,True
+B7,harbour,scope,miss,14,0.37045760795080585,0.29622068324762046,False,True,True
+B7,harbour,delegation,miss,10,0.3313328410631494,0.3520717379883823,False,True,True
+B7,harbour,delegation,miss,22,0.14323324679938298,0.16674196987637802,False,False,False
+B7,harbour,scope,unnecessary review,24,0.4541348557205046,0.3896311901864289,False,True,True
+B7,harbour,delegation,unnecessary review,12,0.2502927879798929,0.2016974318788984,True,False,False
+B7,harbour,handoff,unnecessary review,6,0.3016299919023194,0.3968179323208014,True,False,False
+B7,harbour,memory,unnecessary review,13,0.5357960280445977,0.44803149462292635,True,True,True
+B7,harbour,delegation,miss,14,0.2875139802997182,0.183017453207117,False,True,False
+B7,harbour,delegation,miss,12,0.23996149215456528,0.10633159741771714,False,True,False
+B7,harbour,handoff,unnecessary review,8,0.20883567766590486,0.20552611126243348,True,False,False
+B7,workshop,handoff,miss,14,0.13616646054880327,0.12088486743323312,False,False,False
+B7,workshop,delegation,miss,23,0.31577769432432634,0.22272146573339255,False,False,False
+B7,harbour,delegation,miss,22,0.13714591185813124,0.11470696251657883,False,False,False
+B7,harbour,handoff,miss,14,0.1710230411300901,0.15427080377036323,False,False,True
+B7,harbour,source,miss,16,0.3679608495591513,0.3031934185380172,False,True,True
+B7,harbour,scope,miss,10,0.1422415726880113,0.17432301372701425,False,False,False
+B7,harbour,source,unnecessary review,5,0.2583701855545233,0.22377672990628575,True,False,True
+B7,harbour,memory,miss,14,0.33597333315762756,0.2971035093891419,False,True,True
+B7,archive,scope,miss,14,0.3737599263578941,0.2679770651087757,False,True,True
+B7,harbour,source,miss,4,0.3404146351740678,0.22434358026538126,False,True,False
+B7,harbour,handoff,miss,20,0.41427122755788803,0.26804343608929126,False,True,True
+B7,theatre,handoff,miss,9,0.31231009725974435,0.297309078696429,False,True,True
+B7,harbour,scope,unnecessary review,13,0.34268765295685544,0.2299735825180061,True,True,False
+B7,theatre,delegation,miss,10,0.3331758788244945,0.30601410310619104,False,True,True
+B7,harbour,delegation,miss,10,0.2720471995922843,0.050001394558107815,False,False,True
+B7,workshop,delegation,miss,10,0.3893911147065686,0.3428580813108811,False,True,True
+B7,workshop,delegation,miss,8,0.24849957650944146,0.14435039277336023,False,False,True
+B7,workshop,delegation,miss,7,0.24125527303862515,0.06976452077906142,False,False,True
+B7,harbour,delegation,miss,22,0.32613694638496726,0.1807911285736583,False,True,False
+B7,workshop,delegation,miss,10,0.2713910626657412,0.14012492185501293,False,True,False
+B7,harbour,memory,miss,16,0.3606670338202913,0.33293423641698605,False,True,True
+B7,harbour,delegation,miss,19,0.31402181616937297,0.19123767788719287,False,True,False
+B7,workshop,scope,miss,10,0.3525956218627109,0.20963879651440182,False,True,False
+B7,harbour,delegation,miss,6,0.3711590276586296,0.23728950879112287,False,True,False
+B7,harbour,delegation,miss,13,0.2681055207519037,0.14651730228493348,False,True,False
+B7,garden,delegation,miss,21,0.3397188823921221,0.1577989702547919,False,False,True
+B7,harbour,scope,unnecessary review,21,0.4610232255893425,0.44524488137744334,False,True,True
+B7,harbour,memory,miss,23,0.2702957388936619,0.24633407267255514,False,True,False
+B7,workshop,handoff,unnecessary review,4,0.48020581783367255,0.3636898485819823,False,True,True
+B7,harbour,source,miss,24,0.18677828779812553,0.10237516340333272,False,False,True
+B7,harbour,delegation,unnecessary review,10,0.38804177278046015,0.21954488374056075,True,True,False
+B7,harbour,source,miss,23,0.23873593210714214,0.1235389366889375,False,True,False
+B7,theatre,memory,miss,15,0.25035084126994545,0.09064676948186148,False,False,True
+B7,harbour,scope,miss,13,0.3945162229870285,0.30762879934723353,False,True,True
+B7,archive,delegation,miss,13,0.17509297113299113,0.12398663623583753,False,False,False
+B7,workshop,delegation,miss,8,0.2825202308993475,0.14436012336804133,False,True,False
+B7,harbour,delegation,miss,23,0.25570464401044324,0.08351494602882573,False,False,True

@@ -1,0 +1,129 @@
+{
+  "components": [
+    "base",
+    "cat",
+    "expanded",
+    "light",
+    "xgb",
+    "focal",
+    "graph",
+    "gru",
+    "mlp",
+    "transformer",
+    "weighted"
+  ],
+  "models": [
+    {
+      "default": 0.5,
+      "f1": 0.30614750410361435,
+      "joint_nll": 0.948240671623097,
+      "low_fpr": 0.5431976976037711,
+      "model": "base",
+      "temperature": 1.0
+    },
+    {
+      "default": 0.5,
+      "f1": 0.2839792873081518,
+      "joint_nll": 0.9470561019852213,
+      "low_fpr": 0.5363151406764443,
+      "model": "cat",
+      "temperature": 1.0
+    },
+    {
+      "default": 0.5,
+      "f1": 0.29379721314740737,
+      "joint_nll": 0.9445125545080596,
+      "low_fpr": 0.5628229945981382,
+      "model": "expanded",
+      "temperature": 1.0
+    },
+    {
+      "default": 0.5,
+      "f1": 0.2788044482208365,
+      "joint_nll": 0.9448412205317719,
+      "low_fpr": 0.5372415367447395,
+      "model": "light",
+      "temperature": 1.0
+    },
+    {
+      "default": 0.5,
+      "f1": 0.2896880798877105,
+      "joint_nll": 0.9492367711089353,
+      "low_fpr": 0.5178726996857848,
+      "model": "xgb",
+      "temperature": 1.0
+    },
+    {
+      "default": 0.5,
+      "f1": 0.3071614929366343,
+      "joint_nll": 0.9517311934130211,
+      "low_fpr": 0.5285643369342684,
+      "model": "focal",
+      "temperature": 0.6
+    },
+    {
+      "default": 0.5,
+      "f1": 0.2889677478202708,
+      "joint_nll": 0.9408490282909796,
+      "low_fpr": 0.5658214670405717,
+      "model": "graph",
+      "temperature": 1.0
+    },
+    {
+      "default": 0.5,
+      "f1": 0.3000439942818097,
+      "joint_nll": 0.9398186538663509,
+      "low_fpr": 0.5639636218547821,
+      "model": "gru",
+      "temperature": 1.0
+    },
+    {
+      "default": 0.5,
+      "f1": 0.2729406079189526,
+      "joint_nll": 0.940088677573979,
+      "low_fpr": 0.5642370513208625,
+      "model": "mlp",
+      "temperature": 1.0
+    },
+    {
+      "default": 0.5,
+      "f1": 0.27005394143027295,
+      "joint_nll": 0.9388982845062877,
+      "low_fpr": 0.5457643023234124,
+      "model": "transformer",
+      "temperature": 1.0
+    },
+    {
+      "default": 0.5,
+      "f1": 0.30777619971319303,
+      "joint_nll": 0.9636281018865234,
+      "low_fpr": 0.6980251992794789,
+      "model": "weighted",
+      "temperature": 0.75
+    },
+    {
+      "default": 0.5,
+      "f1": 0.266671063882882,
+      "joint_nll": 0.9388314674444892,
+      "low_fpr": 0.5465135891138682,
+      "model": "mean",
+      "temperature": 0.9
+    },
+    {
+      "default": 0.5,
+      "f1": 0.28282838811553,
+      "joint_nll": 0.9387348825642648,
+      "low_fpr": 0.5530227318294381,
+      "model": "stack",
+      "temperature": 1.0
+    }
+  ],
+  "winner": {
+    "default": 0.5,
+    "f1": 0.28282838811553,
+    "joint_nll": 0.9387348825642648,
+    "low_fpr": 0.5530227318294381,
+    "model": "stack",
+    "temperature": 1.0
+  }
+}

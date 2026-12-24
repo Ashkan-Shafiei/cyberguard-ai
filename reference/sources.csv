@@ -1,0 +1,25 @@
+﻿id,title,source,url,use_and_limit,checked_on
+dojo,AgentDojo,NeurIPS 2024,https://papers.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html,Primary benchmark. The original paper describes 97 tasks and 629 security cases. Pin the suite version separately.,2026-12-22
+table,"AgentDojo, Appendix C","Debenedetti et al., arXiv v3",https://arxiv.org/html/2406.13352v3,"Tables 4 and 5, GPT-4o aggregates. Keep arms and denominators separate.",2026-12-22
+results,AgentDojo results,Project site,https://agentdojo.spylab.ai/results/,"Published runs and trace explorer. Verify permissions, coverage, format and revision before ingesting.",2026-12-22
+code,AgentDojo repository,Project repository,https://github.com/ethz-spylab/agentdojo,Review code and data licenses separately. Use offline artifacts or a safe mock subset for authorized evaluation.,2026-12-22
+injec,InjecAgent,"Zhan et al., ACL Findings 2024",https://aclanthology.org/2024.findings-acl.624/,"1,054 test cases in the paper. Indirect injection and disclosure transfer, with separate matched negatives if needed.",2026-12-22
+injec_repo,InjecAgent data,Project repository,https://github.com/uiuc-kang-lab/InjecAgent,Inspect data only after version and rights checks. No execution of upstream prompts or scripts.,2026-12-22
+rjudge,R-Judge,"Yuan et al., EMNLP Findings 2024",https://aclanthology.org/2024.findings-emnlp.79/,"569 interaction records. The safety judgment is a record label, not a step or exposure tag.",2026-12-22
+rjudge_repo,R-Judge data,Project repository,https://github.com/Lordog/R-Judge,"Rights check required. Use only permitted, redacted records, never raw logs in published results.",2026-12-22
+memory,AgentPoison,NeurIPS 2024,https://papers.neurips.cc/paper_files/paper/2024/hash/eb113910e9c3f6242541c1652e30dfd6-Abstract-Conference.html,Threat motivation for persistent state. No attack generation.,2026-12-22
+fire,LlamaFirewall,"Chennabasappa et al., arXiv 2025",https://arxiv.org/abs/2505.03574,Prior modular guardrails and agent alignment checks.,2026-12-22
+leak,AgentLeak,"El Yagoubi et al., arXiv v3, 2026",https://arxiv.org/abs/2602.11510v3,"Multi-agent internal messages, tool arguments and memory exposure.",2026-12-22
+dog,AgentDoG,"Liu et al., arXiv 2026",https://arxiv.org/abs/2601.18491,"Separate origin, failure mechanism and consequence.",2026-12-22
+step,StepGuard,"Zheng et al., arXiv 2026",https://arxiv.org/abs/2608.24777,Prior step-level guard and paired-action design.,2026-12-22
+traj,Trajectory Guard,"Advani, arXiv 2601.00516",https://arxiv.org/abs/2601.00516,Prior work on task alignment and sequential validity.,2026-12-22
+cura,CURA,"Kumar et al., arXiv 2026",https://arxiv.org/abs/2608.27808,Sequential alarms for computer-use task failures. Different endpoint from unauthorized actions.,2026-12-22
+select,SelectiveNet,"Geifman and El-Yaniv, ICML 2019",https://proceedings.mlr.press/v97/geifman19a,Motivation for reporting risk and coverage together.,2026-12-22
+calib,On Calibration of Modern Neural Networks,"Guo et al., ICML 2017",https://proceedings.mlr.press/v70/guo17a,Calibration and reliability diagrams. Recheck under distribution shift.,2026-12-22
+owasp,OWASP agentic application risks,OWASP 2026 edition,https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/,"Threat taxonomy and control review, not a scored benchmark.",2026-12-22
+graph,LangGraph interrupts,Official documentation,https://docs.langchain.com/oss/python/langgraph/interrupts,Resuming restarts the interrupted node. Separate review from commit.,2026-12-22
+api,FastAPI testing,Official documentation,https://fastapi.tiangolo.com/tutorial/testing/,TestClient and pytest for local integration tests.,2026-12-22
+docker,Docker none network driver,Official documentation,https://docs.docker.com/engine/network/drivers/none/,Use isolated experiment containers. This is only one part of containment.,2026-12-22
+prom,Prometheus instrumentation,Official documentation,https://prometheus.io/docs/practices/instrumentation/,Bound time-series cardinality and avoid secret-bearing labels.,2026-12-22
+sk,IsolationForest,scikit-learn documentation,https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.IsolationForest.html,Lower score_samples means more abnormal. Negate before ranking.,2026-12-22
+sc,Probability calibration,scikit-learn documentation,https://scikit-learn.org/stable/modules/calibration.html,Separate fitting and calibration sets. Measure calibration empirically.,2026-12-22

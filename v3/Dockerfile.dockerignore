@@ -1,0 +1,12 @@
+**
+!configs/
+!configs/study.json
+!cyberguard/
+!cyberguard/*.py
+!scripts/
+!scripts/__init__.py
+!scripts/check_pack.py
+!v3/
+!v3/*.py
+!v3/plan.json
+!v3/requirements.lock

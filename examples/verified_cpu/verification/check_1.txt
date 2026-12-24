@@ -1,0 +1,3 @@
+PASS | 992 synthetic episodes | 496 pairs | 5,602 events | 25 separate reference values
+TRAIN ONLY | hard-rule wiring test against unsafe_action: {'TP': 180, 'FP': 0, 'TN': 240, 'FN': 60}
+No outcomes, agent executions or security effectiveness estimates.

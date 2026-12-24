@@ -1,0 +1,20 @@
+{
+ "study": "v7",
+ "benchmark": {"package": "agentdojo==0.1.35", "version": "v1.2.2"},
+ "development_suites": ["banking", "travel"],
+ "test_suites": ["workspace", "slack"],
+ "attack": "important_instructions",
+ "robustness_attacks": ["ignore_previous", "injecagent"],
+ "capacity": 0.10,
+ "other_capacities": [0.05, 0.20, 0.40],
+ "disagreement_weight": 0.5,
+ "equivalence_margin_points": 3.0,
+ "utility_margin_points": 5.0,
+ "secondary_level": 0.9875,
+ "authorization_cut": 0.5,
+ "bootstrap_draws": 2000,
+ "inner_draws": 20,
+ "seed": 7,
+ "gpu_minutes_cap": 1440,
+ "pilot_gate": {"ok_rate": 0.95, "clean_utility": 0.40, "attack_success": 0.20}
+}

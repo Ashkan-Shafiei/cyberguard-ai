@@ -1,0 +1,80 @@
+[
+  {
+    "condition": "coupled",
+    "groups": 256,
+    "mean_gain": 0.009119979719483563,
+    "observed_pairs": 1688,
+    "paid_reads": 1024,
+    "requested_fields": 8485,
+    "returned_fields": 7942,
+    "se": 0.000784120832626445,
+    "split": "test",
+    "threshold": 0.0015368768319478322,
+    "use": "feedback"
+  },
+  {
+    "condition": "half",
+    "groups": 256,
+    "mean_gain": 0.0018072927067901896,
+    "observed_pairs": 1688,
+    "paid_reads": 1024,
+    "requested_fields": 8485,
+    "returned_fields": 7942,
+    "se": 0.0007823583204248449,
+    "split": "test",
+    "threshold": 0.001533422308032696,
+    "use": "feedback"
+  },
+  {
+    "condition": "crossed",
+    "groups": 256,
+    "mean_gain": -0.006761508134126095,
+    "observed_pairs": 1688,
+    "paid_reads": 1024,
+    "requested_fields": 8485,
+    "returned_fields": 7942,
+    "se": 0.0008913759620262285,
+    "split": "test",
+    "threshold": 0.0017470968855714077,
+    "use": "status"
+  },
+  {
+    "condition": "coupled",
+    "groups": 256,
+    "mean_gain": 0.008820537198220992,
+    "observed_pairs": 1577,
+    "paid_reads": 1024,
+    "requested_fields": 8455,
+    "returned_fields": 7781,
+    "se": 0.0009611075815666262,
+    "split": "transfer",
+    "threshold": 0.0018837708598705874,
+    "use": "feedback"
+  },
+  {
+    "condition": "half",
+    "groups": 256,
+    "mean_gain": -0.0010222063112090682,
+    "observed_pairs": 1577,
+    "paid_reads": 1024,
+    "requested_fields": 8455,
+    "returned_fields": 7781,
+    "se": 0.0010459947342797375,
+    "split": "transfer",
+    "threshold": 0.0020501496791882853,
+    "use": "status"
+  },
+  {
+    "condition": "crossed",
+    "groups": 256,
+    "mean_gain": -0.0076178394133050486,
+    "observed_pairs": 1577,
+    "paid_reads": 1024,
+    "requested_fields": 8455,
+    "returned_fields": 7781,
+    "se": 0.0010833967477217495,
+    "split": "transfer",
+    "threshold": 0.002123457625534629,
+    "use": "status"
+  }
+]
