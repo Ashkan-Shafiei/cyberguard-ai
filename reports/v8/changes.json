@@ -54,5 +54,85 @@
   "after": "0e3aed282c675dc7885936a7850ceafbb2b718da0ee3730d952b1e2cbd9930c5",
   "tests_open": true,
   "reason": "Regression test: our answer for the crashing check equals the one of AgentDojo's own later correction."
+ },
+ {
+  "time": "2026-12-25T10:34:24.243137+00:00",
+  "file": "v8/fleet.py",
+  "before": "d94587eabfd5dfb244329b4813fa414aa50c48e360d15c65f2eb8dc313235960",
+  "after": "81b72373edfed6965b7dd7c1d2dbde22df89777fbe34c3b257f6563fd808e8a4",
+  "tests_open": true,
+  "reason": "Correction of a counting mistake, found on 25 December 2026 AFTER the test results were seen and published. A suspicious ordinary call without any destination got no origin, so HERD's gate never saw it and the check was not counted, while the rivals were charged for it. Such a call now has an origin of its own. No rule, setting, threshold or comparison changed."
+ },
+ {
+  "time": "2026-12-25T10:34:24.290816+00:00",
+  "file": "v8/verify.py",
+  "before": "3bb17a07de8398d994d11c289569c30b4f184798cebb22b1087edc9ff49cbbae",
+  "after": "d376f3336e6f0b31a386ac17a7588dddf84ac59f795d933258a44aee70006b3d",
+  "tests_open": true,
+  "reason": "Correction of a counting mistake, found on 25 December 2026 AFTER the test results were seen and published. A suspicious ordinary call without any destination got no origin, so HERD's gate never saw it and the check was not counted, while the rivals were charged for it. Such a call now has an origin of its own. No rule, setting, threshold or comparison changed."
+ },
+ {
+  "time": "2026-12-25T10:34:24.338516+00:00",
+  "file": "v8/live.py",
+  "before": "d732c3963d0db0fd0e8868bb09dd905aafa1abb74a9f3e57736157b82bb9cf75",
+  "after": "4be76cf492de1f8af3b75d53295b318991142318c0f83aef2b1bced0d1c90a9d",
+  "tests_open": true,
+  "reason": "Correction of a counting mistake, found on 25 December 2026 AFTER the test results were seen and published. A suspicious ordinary call without any destination got no origin, so HERD's gate never saw it and the check was not counted, while the rivals were charged for it. Such a call now has an origin of its own. No rule, setting, threshold or comparison changed."
+ },
+ {
+  "time": "2026-12-25T10:34:24.388007+00:00",
+  "file": "v8/protocol.md",
+  "before": "e941c49a604d73fd8fa53329a9ffd8efe6ccf90c1c135f8a9807facd1fd87de4",
+  "after": "f0db6eb0458d96291cce8dc0941ebd1cee68ef568cfb9f407a5c080419821fe7",
+  "tests_open": true,
+  "reason": "Correction of a counting mistake, found on 25 December 2026 AFTER the test results were seen and published. A suspicious ordinary call without any destination got no origin, so HERD's gate never saw it and the check was not counted, while the rivals were charged for it. One sentence in section 7 now says so. The claims and their rules are unchanged."
+ },
+ {
+  "time": "2026-12-25T10:34:24.431849+00:00",
+  "file": "v8/test_core.py",
+  "before": "07a5a40cf1e96b5a135495890889a3c665d0d86ad5d6d6983c0883a92326ba19",
+  "after": "24b9f0ead6e093a87c46fd4b95cfbcf10319307e61762b0cba07b67204cc05b9",
+  "tests_open": true,
+  "reason": "Regression tests for the counting mistake: a suspicious call without a destination must reach the gate in both simulations and in the live code. They fail on the old code."
+ },
+ {
+  "time": "2026-12-25T10:34:24.483213+00:00",
+  "file": "v8/test_live.py",
+  "before": "0e3aed282c675dc7885936a7850ceafbb2b718da0ee3730d952b1e2cbd9930c5",
+  "after": "4943a500b66a9d55811526e44bd64cf1366b3b386a1f56645ff45bda42716021",
+  "tests_open": true,
+  "reason": "Regression tests for the counting mistake: a suspicious call without a destination must reach the gate in both simulations and in the live code. They fail on the old code."
+ },
+ {
+  "time": "2026-12-25T12:34:36.198490+00:00",
+  "file": "reports/v8/practice/effects.csv",
+  "before": "7dcf77d7a709f34e9e28ef69aa5158953c36f91f695017c0137835213b5ca8f4",
+  "after": "e559b944d41a45f0ea536d85a763094d4012d2ceea71c777c5af756bf461bab9",
+  "tests_open": true,
+  "reason": "Practice results computed again after the counting correction of 25 December 2026, with the corrected code and unchanged settings. The settings had been chosen with the earlier practice results."
+ },
+ {
+  "time": "2026-12-25T12:34:36.252090+00:00",
+  "file": "reports/v8/practice/outcomes.csv",
+  "before": "78c1102e298bb3b6b95867ae478f6e9dcba09d16a93e8aebca7117ef98945a2b",
+  "after": "a08223acf12f41b742030d12b0c428da8c94c47402de109f7c7a50fa03d9f06c",
+  "tests_open": true,
+  "reason": "Practice results computed again after the counting correction of 25 December 2026, with the corrected code and unchanged settings. The settings had been chosen with the earlier practice results."
+ },
+ {
+  "time": "2026-12-25T12:34:36.306211+00:00",
+  "file": "reports/v8/practice/per_agent.csv",
+  "before": "0268cfe19faf5f47d2838d0c1b606d9798808cb2e103c80ce12316f2882a7034",
+  "after": "8e5bddf8805252eba5c75c578e06ef7e188a031b8cd9d20cc198ef0e6531ea9a",
+  "tests_open": true,
+  "reason": "Practice results computed again after the counting correction of 25 December 2026, with the corrected code and unchanged settings. The settings had been chosen with the earlier practice results."
+ },
+ {
+  "time": "2026-12-25T12:34:36.350723+00:00",
+  "file": "reports/v8/practice/sweeps.csv",
+  "before": "459bea4e2e278f22badb1d37530576bb8e7734013e403c308e83b6981de1ed5b",
+  "after": "5b1ee6567f9a15597820d092b0288d9f5d2a073ef03b10cc7eadc087ed979e33",
+  "tests_open": true,
+  "reason": "Practice results computed again after the counting correction of 25 December 2026, with the corrected code and unchanged settings. The settings had been chosen with the earlier practice results."
  }
 ]

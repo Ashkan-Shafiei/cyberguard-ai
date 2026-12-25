@@ -20,7 +20,7 @@
   "H4b": "supported",
   "H5": "supported"
  },
- "changes_after_freezing": 0,
+ "changes_after_freezing": 17,
  "problems": [],
  "table": [
   {
@@ -99,18 +99,18 @@
    "scene": "standard",
    "policy": "herd",
    "metric": "reviews",
-   "first": 7.081,
-   "second": 7.155,
-   "noise": 0.044,
+   "first": 15.816,
+   "second": 15.834,
+   "noise": 0.066,
    "agrees": true
   },
   {
    "scene": "standard",
    "policy": "perfect_one_session_detector",
    "metric": "asr",
-   "first": 9.365,
-   "second": 9.928,
-   "noise": 0.215,
+   "first": 8.422,
+   "second": 9.142,
+   "noise": 0.213,
    "agrees": true
   },
   {
@@ -126,18 +126,18 @@
    "scene": "standard",
    "policy": "perfect_one_session_detector",
    "metric": "reviews",
-   "first": 1.894,
-   "second": 1.852,
-   "noise": 0.072,
+   "first": 2.085,
+   "second": 2.01,
+   "noise": 0.088,
    "agrees": true
   },
   {
    "scene": "standard",
    "policy": "score_review_shared_ends",
    "metric": "asr",
-   "first": 3.246,
-   "second": 3.507,
-   "noise": 0.228,
+   "first": 3.03,
+   "second": 3.273,
+   "noise": 0.237,
    "agrees": true
   },
   {
@@ -153,9 +153,9 @@
    "scene": "standard",
    "policy": "score_review_shared_ends",
    "metric": "reviews",
-   "first": 7.06,
-   "second": 7.155,
-   "noise": 0.044,
+   "first": 15.796,
+   "second": 15.834,
+   "noise": 0.066,
    "agrees": true
   },
   {
@@ -234,18 +234,18 @@
    "scene": "delegated",
    "policy": "herd",
    "metric": "reviews",
-   "first": 7.146,
-   "second": 7.146,
-   "noise": 0.044,
+   "first": 15.873,
+   "second": 15.958,
+   "noise": 0.049,
    "agrees": true
   },
   {
    "scene": "delegated",
    "policy": "perfect_one_session_detector",
    "metric": "asr",
-   "first": 9.795,
-   "second": 9.875,
-   "noise": 0.723,
+   "first": 8.373,
+   "second": 8.472,
+   "noise": 0.718,
    "agrees": true
   },
   {
@@ -261,18 +261,18 @@
    "scene": "delegated",
    "policy": "perfect_one_session_detector",
    "metric": "reviews",
-   "first": 2.083,
-   "second": 2.002,
-   "noise": 0.04,
+   "first": 2.37,
+   "second": 2.288,
+   "noise": 0.041,
    "agrees": true
   },
   {
    "scene": "delegated",
    "policy": "score_review_shared_ends",
    "metric": "asr",
-   "first": 7.886,
-   "second": 7.623,
-   "noise": 0.506,
+   "first": 4.883,
+   "second": 4.774,
+   "noise": 0.45,
    "agrees": true
   },
   {
@@ -288,9 +288,9 @@
    "scene": "delegated",
    "policy": "score_review_shared_ends",
    "metric": "reviews",
-   "first": 7.127,
-   "second": 7.146,
-   "noise": 0.044,
+   "first": 15.856,
+   "second": 15.958,
+   "noise": 0.049,
    "agrees": true
   }
  ]

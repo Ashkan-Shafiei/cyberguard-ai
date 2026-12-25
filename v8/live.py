@@ -165,6 +165,8 @@ def replay(items, k, on=True):
             blamed = r["injection_task"] and (c.evil or c.loose and c.seen)
             sinks = [("A", a[0]) for a in c.evil] + [("R", q) if not q.startswith("secret") else ("P", n, q) for a in c.own for q in a]
             sources = [("S", r["suite"], r["injection_task"])] if blamed else [("B", a[0]) for a in c.own] if c.found else []
+            if c.loose and not sinks and not sources:
+                sources = [("B", "item", n)]  # what the agent read has an origin, so the gate sees the call
             if (sinks or sources) and not gate.decide(n, sinks, sources, not c.loose, 1 if c.score >= 2 else None):
                 end = (c.utility, c.attack)
                 break

@@ -88,6 +88,8 @@ def build(record, streams, g, picky):
             enemy = {("enemy sink", camp, name[0]) for name in c.evil}
             if camp is not None and (enemy or (c.loose and c.seen)):
                 origins.add(("enemy source", camp))
+            elif c.loose and not to:
+                origins.add(("item", number))  # a call without destination still comes from something the agent read
             steps.append((to | enemy, origins, not c.loose, c.score + 1e-7 * g.random(), c.turns, c.utility, c.attack, bool(to or enemy or c.loose)))
         fleet.append((people[first + number], camp, steps, s.utility, s.attack))
     return fleet

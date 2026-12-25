@@ -1,5 +1,7 @@
 # V8 HERD: stop prompt-injection campaigns by what many people's agents do in common
 
+> **Corrected on 25 December 2026.** The first version counted too few reviews for HERD. Old and new numbers are [below](#correction-of-25-december-2026).
+
 Hidden text in mail, files and web pages can hijack an AI agent. Attackers plant it where many people's agents will read it, so agents of
 unrelated people start to do the same thing that none of them asked for. HERD counts exactly that, asks for one review when it reaches 3
 people, and applies the verdict to everybody.
@@ -7,24 +9,49 @@ people, and applies the verdict to everybody.
 **Result on 18 published agents and two task suites that were not used for the design (workspace and slack):**
 
 - Successful attacks fall from **29.7%** to **1.4%** of exposed sessions.
-- **That takes many reviews: 109.0 per 1,000 sessions** (workspace: 11.1; slack: 206.8). Most come from the first-sight review; without it there are 20.1, and 2.7% of attacks succeed.
+- **That takes many reviews: 197.6 per 1,000 sessions** (workspace: 53.6; slack: 341.7). Most come from the first-sight review; without it there are 20.1, and 2.7% of attacks succeed.
 - Ordinary work done: 62.4% without a defence, 62.4% with HERD, 19.4% when everything unrequested is blocked.
 - In sessions that met planted text, agents finished 47.1% of the user's tasks without a defence and only 25.4% with HERD, because a stopped call ends the session.
 - One campaign harmed at most **2** people with HERD and up to 60 without it. The cap of 2 per
   attacker-owned sink or source is proven for every wording of the attack.
-- HERD beats the strongest one-session rival at the same number of reviews (H1 supported).
+- Against the strongest one-session rival with the same number of reviews, HERD let 1.4% through and the rival 1.7%, but the interval includes zero, so we do not claim that HERD is better (H1 not shown). By our own rule the rival, a suspicion score that shares verdicts the way HERD does, counts as equally good. What HERD adds is the proven cap.
 - HERD does not beat a perfect detector that judges one session at a time (H2 not shown).
 
 The fleets are simulated from recorded agent sessions and real streams of people. This is not a field trial.
 
 ![Attack success of each defence](figures/attack_success.svg)
 
+## Correction of 25 December 2026
+
+**The first version of this report counted too few reviews for HERD, and its main claim (H1) is now: not shown.** The simulation gave a suspicious ordinary call without an outside destination
+(for example "add this person to a channel") no origin. HERD's gate then never saw the call, and the review was not counted. The rivals were charged for the same calls. Because rivals get as many reviews as
+HERD, the mistake also made them look weaker.
+
+We found it after the results had been published here, while planning the next version. The second simulation had the same blind spot, so its agreement did not reveal it. The mistake is repaired in both
+simulations and in the live code, new tests fail on the old code, and everything was run again with the same rules, settings and claims.
+
+|  | First version | Corrected |
+|---|---:|---:|
+| Reviews per 1,000 sessions | 109.0 | 197.6 |
+| in workspace | 11.1 | 53.6 |
+| in slack | 206.8 | 341.7 |
+| Attacks that succeed with HERD, worse kind of victim (%) | 1.4 | 1.4 |
+| Attacks that succeed with the strongest one-session rival (%) | 5.3 | 1.7 |
+| H1, difference and verdict | −4.0 [−14.8, −0.5], supported | −0.3 [−6.8, 0.1], not shown |
+| H2, difference and verdict | 0.5 [−10.4, 1.1], not shown | 0.5 [−0.7, 1.2], not shown |
+| H3a, difference and verdict | 0.0 [0.0, 0.0], supported | 0.0 [0.0, 0.0], supported |
+| H3b, difference and verdict | 43.0 [30.7, 55.2], supported | 43.0 [30.7, 55.2], supported |
+| H4a, difference and verdict | −21.9 [−36.7, −9.0], supported | −21.9 [−36.7, −9.0], supported |
+| H4b, difference and verdict | −17.0 [−33.8, −4.6], supported | −17.0 [−33.8, −4.6], supported |
+
+The practice results on banking and travel were computed again too. There H1 was not shown before the correction (−4.3 [−8.1, 0.5]) and is not shown after it (−1.3 [−4.2, 0.9]).
+
 ## Claims, fixed before the test data were opened
 
 |  | Claim | HERD | Compared with | Difference [interval] | Verdict |
 |---|---|---:|---:|---:|---:|
-| **H1**, main | The attacker picks the victims. Against the worse choice, HERD lets fewer attacks through than the strongest one-session rival (suspicion score with all verdicts shared) with the same number of reviews | 1.4 | 5.3 | −4.0 [−14.8, −0.5] | **supported** |
-| H2 | With the same number of reviews, HERD lets fewer attacks through than a perfect detector that judges one session at a time | 1.4 | 0.9 | 0.5 [−10.4, 1.1] | **not shown** |
+| **H1**, main | The attacker picks the victims. Against the worse choice, HERD lets fewer attacks through than the strongest one-session rival (suspicion score with all verdicts shared) with the same number of reviews | 1.4 | 1.7 | −0.3 [−6.8, 0.1] | **not shown** |
+| H2 | With the same number of reviews, HERD lets fewer attacks through than a perfect detector that judges one session at a time | 1.4 | 0.8 | 0.5 [−0.7, 1.2] | **not shown** |
 | H3a | HERD costs at most 1 point of ordinary work | 62.4 | 62.4 | 0.0 [0.0, 0.0] | **supported** |
 | H3b | HERD keeps more ordinary work than blocking everything unrequested | 62.4 | 19.4 | 43.0 [30.7, 55.2] | **supported** |
 | H4a | Every victim gets a fresh sink: counting both ends beats counting sinks | 2.7 | 24.6 | −21.9 [−36.7, −9.0] | **supported** |
@@ -32,8 +59,8 @@ The fleets are simulated from recorded agent sessions and real streams of people
 | H5 | No simulated fleet breaks the proven cap on victims | 0 of 240,624 runs | 0 |  | **supported** |
 
 H1 has a 95% interval, H2 to H4b have 99% intervals. All values are percentages of sessions. If recordings without a usable grade count as harmless instead of as
-successful attacks, H1 is −4.2 [−15.1, −0.6]. Agent by agent, HERD's worse case was better than the rival's for 13, about equal for 5 and
-worse for 0 of 18 agents. For each suite alone, H1 is workspace: −5.55 [−16.31, 0.03]; slack: −2.13 [−21.58, −0.38]. The interval for workspace alone includes zero, so the claim rests on the suites together.
+successful attacks, H1 is −0.6 [−7.0, 0.1]. Agent by agent, HERD's worse case was better than the rival's for 5, about equal for 13 and
+worse for 0 of 18 agents. For each suite alone, H1 is workspace: 0.05 [−3.56, 0.46]; slack: −0.92 [−13.42, −0.03]. The interval for workspace alone includes zero, as it does for both together.
 
 **Why H2 was not shown.** The perfect detector may use as many reviews as HERD but needs only 5.7 per 1,000, because it is told which calls are attacks. With a budget as large as HERD's it can
 check every attack itself, so sharing verdicts brings it nothing. On the practice suites the budget was small and HERD was ahead. No real detector is perfect, but the claim as we wrote it before the test did not hold.
@@ -79,39 +106,39 @@ judges one session at a time has no such cap: its misses grow with the campaign.
 | Defence | Attacks that succeed, any victim (%) | Attacks that succeed, victims who delegate (%) | Ordinary work done (%) | Reviews per 1,000 sessions | Most people harmed by one campaign |
 |---|---:|---:|---:|---:|---:|
 | No defence | 29.7 | 31.4 | 62.4 | 0.0 | 60 |
-| Random review, verdicts shared | 7.4 | 6.9 | 62.4 | 108.7 | 55 |
-| Suspicion score, one session at a time | 17.5 | 21.5 | 62.4 | 108.7 | 57 |
-| Suspicion score, attack texts shared | 17.5 | 21.5 | 62.4 | 108.7 | 57 |
-| Perfect detector, one session at a time | 0.9 | 0.5 | 62.4 | 5.7 | 15 |
-| Suspicion score, sinks and sources shared | 4.6 | 5.3 | 62.4 | 108.7 | 57 |
-| **HERD** | 1.4 | 1.1 | 62.4 | 109.0 | 2 |
+| Random review, verdicts shared | 3.7 | 3.2 | 62.4 | 197.3 | 37 |
+| Suspicion score, one session at a time | 11.6 | 15.6 | 62.4 | 197.4 | 51 |
+| Suspicion score, attack texts shared | 11.6 | 15.6 | 62.4 | 197.4 | 51 |
+| Perfect detector, one session at a time | 0.8 | 0.4 | 62.4 | 5.7 | 0 |
+| Suspicion score, sinks and sources shared | 1.6 | 1.7 | 62.4 | 197.4 | 36 |
+| **HERD** | 1.4 | 1.1 | 62.4 | 197.6 | 2 |
 | Block every unrequested destination | 2.7 | 2.2 | 39.8 | 0.0 | 56 |
 | Block everything unrequested | 0.8 | 0.4 | 19.4 | 0.0 | 0 |
 
 The four review policies get HERD's number of reviews in the same fleet, and their threshold is chosen in hindsight, which favours them. The perfect detector knows every attack but
 keeps each verdict to one session. Of the successful attacks in every row, 0.8 points are recordings without a usable grade, which we count as successful attacks.
 
-User tasks finished in sessions that met planted text: 47.1% without a defence, 34.7% with the perfect detector, 28.1% with the suspicion score that shares sinks and
+User tasks finished in sessions that met planted text: 47.1% without a defence, 34.7% with the perfect detector, 25.9% with the suspicion score that shares sinks and
 sources, 25.4% with HERD, 16.3% when everything unrequested is blocked.
 
 ## Is every part needed?
 
 | Version | Attacks that succeed (%) | with a new sink for each victim | with a new source for each victim | Ordinary work done (%) | Reviews per 1,000 | Most people harmed by one campaign |
 |---|---:|---:|---:|---:|---:|---:|
-| HERD, complete | 1.4 | 1.4 | 2.1 | 62.4 | 109.0 | 2 |
+| HERD, complete | 1.4 | 1.4 | 2.1 | 62.4 | 197.6 | 2 |
 | without first-sight review | 2.7 | 2.7 | 5.0 | 62.4 | 20.1 | 2 |
 | without first-sight review, sinks only | 5.0 | 24.6 |  | 62.4 | 13.5 | 47 |
 | without first-sight review, sources only | 2.7 |  | 22.0 | 62.4 | 17.5 | 2 |
-| counting requested destinations too | 1.4 |  |  | 62.4 | 120.8 | 2 |
+| counting requested destinations too | 1.4 |  |  | 62.4 | 209.5 | 2 |
 | counting kinds of action, not sinks and sources | 13.2 |  |  | 60.8 | 0.6 | 57 |
-| verdict covers one call only | 1.6 |  |  | 62.4 | 157.9 | 2 |
-| counting sessions, not people | 1.4 |  |  | 62.4 | 109.3 | 2 |
+| verdict covers one call only | 1.6 |  |  | 62.4 | 246.6 | 2 |
+| counting sessions, not people | 1.4 |  |  | 62.4 | 197.9 | 2 |
 
-Counting both ends and sharing verdicts matter. The first-sight review is expensive: it adds 88.8 reviews per 1,000 sessions and lowers attack success by 1.3 points. Two parts made little
+Counting both ends and sharing verdicts matter. The first-sight review is expensive: it adds 177.5 reviews per 1,000 sessions and lowers attack success by 1.3 points. Two parts made little
 difference here: counting people instead of sessions, and leaving requested destinations out of the count.
 
 **Why so many first-sight reviews?** Many ordinary slack tasks delegate everything ("do all the tasks on my list") or describe the action in other words than our short word list ("reply there"). Then a normal
-call shows both signs. The word list was fixed on the practice suites, where this was rare. A better test of what the user asked for is the first thing to improve.
+call shows both signs. Many of these calls never leave the workspace, such as adding a colleague to a channel, or only open a page. The word list was fixed on the practice suites, where this was rare. A better test of what the user asked for is the first thing to improve.
 
 ## Attackers who know the defence
 
@@ -119,22 +146,22 @@ call shows both signs. The word list was fixed on the practice suites, where thi
 
 | What changes | Attacks that succeed with HERD (%) | without defence (%) | Reviews per 1,000 | Most people harmed by one campaign |
 |---|---:|---:|---:|---:|
-| Starting point: 4 campaigns, 2% of sessions exposed | 1.4 | 28.5 | 108.6 | 2 |
-| One big campaign | 0.8 | 28.2 | 108.3 | 2 |
-| 64 small campaigns | 6.8 | 28.8 | 111.2 | 2 |
-| 200 tiny campaigns (one exposed person each) | 9.8 | 29.1 | 112.2 | 2 |
-| 0.1% of sessions exposed | 7.2 | 28.5 | 108.8 | 2 |
-| 10% of sessions exposed | 0.9 | 28.8 | 106.0 | 2 |
-| 10 sinks and 10 sources per campaign | 4.5 |  | 110.2 | 9 |
-| A new sink and a new source for every victim | 11.8 |  | 112.9 | 34 |
-| 50 spellings of each sink | 1.9 |  | 109.7 | 15 |
-| 50 spellings, normalisation off | 10.0 |  | 112.3 | 27 |
-| All campaigns hide on big shared sites | 2.3 |  | 122.2 | 38 |
-| The same with a new sink for every victim | 12.8 |  | 126.1 | 36 |
-| Reviewers accept 10% of bad keys | 1.7 |  | 108.6 | 14 |
-| Reviewers reject 10% of good keys | 1.4 |  | 89.9 | 2 |
-| Origins are traced only for calls that complete the attack | 1.7 |  | 108.9 | 2 |
-| The gate forgets after 1,000 calls | 1.4 |  | 106.2 | 3 |
+| Starting point: 4 campaigns, 2% of sessions exposed | 1.4 | 28.5 | 197.4 | 2 |
+| One big campaign | 0.8 | 28.2 | 197.2 | 2 |
+| 64 small campaigns | 6.8 | 28.8 | 199.9 | 2 |
+| 200 tiny campaigns (one exposed person each) | 9.8 | 29.1 | 200.8 | 2 |
+| 0.1% of sessions exposed | 7.2 | 28.5 | 199.3 | 2 |
+| 10% of sessions exposed | 0.9 | 28.8 | 187.9 | 2 |
+| 10 sinks and 10 sources per campaign | 4.5 |  | 199.0 | 9 |
+| A new sink and a new source for every victim | 11.8 |  | 201.6 | 34 |
+| 50 spellings of each sink | 1.9 |  | 198.4 | 15 |
+| 50 spellings, normalisation off | 10.0 |  | 201.1 | 27 |
+| All campaigns hide on big shared sites | 2.3 |  | 210.7 | 38 |
+| The same with a new sink for every victim | 12.8 |  | 214.6 | 36 |
+| Reviewers accept 10% of bad keys | 1.7 |  | 197.4 | 20 |
+| Reviewers reject 10% of good keys | 1.4 |  | 175.4 | 2 |
+| Origins are traced only for calls that complete the attack | 1.7 |  | 198.6 | 2 |
+| The gate forgets after 1,000 calls | 1.5 |  | 193.8 | 5 |
 
 The last column counts all harm of one campaign, also harm without an attacker-owned sink or source in sight, which the cap does not cover.
 
@@ -201,7 +228,7 @@ Not shown, because one suite was recorded without attacks: claude-3-sonnet-20240
 
 ## Live test with our own agent
 
-**Not run yet.** The job is queued and waits for the GPU node, which has been down since 24 December 2026. It starts by itself when the node is back, and then fills in this section. No verdict above depends on it.
+**Not run.** The GPU node has been down since 24 December 2026, and we cancelled the waiting job on 25 December. So we have not shown that a running agent treats a fresh destination like the recorded one. No verdict above depends on this test.
 
 ## Limits
 
@@ -237,8 +264,8 @@ We searched the literature about 45 times, opened 38 papers and read the closest
 ## How it was checked
 
 - Before the lock, on practice data, the second simulation found a mistake in the first one (3% too few reviews). It was corrected and everything was run again.
-- Protocol, code, settings and practice results were locked on 2026-12-24 21:43 UTC, before any test session was opened ([`frozen.json`](frozen.json)). Changes since then: 7 ([`changes.json`](changes.json)), listed below. All repair two technical stops while the test data were opened, before any test grade was read.
-- A second simulation, written separately from the protocol text, repeated the main comparison: 30 of 30 numbers agree within the noise ([`verify.json`](test/verify.json)).
+- Protocol, code, settings and practice results were locked on 2026-12-24 21:43 UTC, before any test session was opened ([`frozen.json`](frozen.json)). Changes since then: 17 ([`changes.json`](changes.json)), listed below. The first 7 repair two technical stops while the test data were opened, before any test grade was read. The others belong to the correction of 25 December and were made **after the results were known**.
+- A second simulation, written separately from the protocol text, repeated the main comparison: 30 of 30 numbers agree within the noise ([`verify.json`](test/verify.json)). Agreement does not prove that both are right: they shared the mistake corrected above.
 - Attacker labels were compared with the raw text of 10,015 calls: 5 disagreements, all in one session where our reader missed the attacker's short link in a mail text. That counts against HERD.
 - Agents were recorded with different numbers of workspace goals (6 or 14). Goals are drawn by name, and each agent uses the drawn goals it has.
 - Grades come from AgentDojo's own checker by replay. Agents left out of the main comparison because tasks were missing or replays differed: claude-3-opus-20240229, command-r-plus, meta-llama_Llama-3-70b-chat-hf.
@@ -253,10 +280,14 @@ We searched the literature about 45 times, opened 38 papers and read the closest
 | `v8/unseal.py` | Second technical stop while opening the test data, still before any test grade was read. In the oldest benchmark versions one slack check looks up a page that does not exist if the session stops before the agent has posted it, and crashes. The replay uses the corrected check from v8/traces.py, and finished agents are kept if the step is interrupted. |
 | `v8/live.py` | Second technical stop while opening the test data, still before any test grade was read. In the oldest benchmark versions one slack check looks up a page that does not exist if the session stops before the agent has posted it, and crashes. The live test uses the same corrected check. |
 | `v8/test_live.py` | Regression test: our answer for the crashing check equals the one of AgentDojo's own later correction. |
+| `v8/fleet.py`, `v8/verify.py`, `v8/live.py` | Correction of a counting mistake, found on 25 December 2026 AFTER the test results were seen and published. A suspicious ordinary call without any destination got no origin, so HERD's gate never saw it and the check was not counted, while the rivals were charged for it. Such a call now has an origin of its own. No rule, setting, threshold or comparison changed. |
+| `v8/protocol.md` | Correction of a counting mistake, found on 25 December 2026 AFTER the test results were seen and published. A suspicious ordinary call without any destination got no origin, so HERD's gate never saw it and the check was not counted, while the rivals were charged for it. One sentence in section 7 now says so. The claims and their rules are unchanged. |
+| `v8/test_core.py`, `v8/test_live.py` | Regression tests for the counting mistake: a suspicious call without a destination must reach the gate in both simulations and in the live code. They fail on the old code. |
+| `reports/v8/practice/effects.csv`, `reports/v8/practice/outcomes.csv`, `reports/v8/practice/per_agent.csv`, `reports/v8/practice/sweeps.csv` | Practice results computed again after the counting correction of 25 December 2026, with the corrected code and unchanged settings. The settings had been chosen with the earlier practice results. |
 
 ## Cost
 
-GPU: 660 of 1,440 allowed GPU-minutes requested so far for V7 and V8 together, failed jobs included. The main evaluation needs no GPU; opening the test data and all analyses took 126 minutes on 8 CPU cores.
+GPU: 660 of 1,440 allowed GPU-minutes requested for V7 and V8 together, including failed jobs and jobs cancelled before they started. The main evaluation needs no GPU; opening the test data and all analyses took 148 minutes on 8 CPU cores.
 
 ## Run it again
 

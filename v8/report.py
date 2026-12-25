@@ -96,7 +96,7 @@ def growth(out, rows, per_campaign):
     for policy, color in (("none", GRAY), ("score_review_shared_ends", ORANGE), ("herd", BLUE)):
         pts = sorted((per_campaign * r["value"], r["victims"]) for r in rows if r["sweep"] == "exposure_delegated" and r["policy"] == policy)
         ax.plot(*zip(*pts), color=color, linewidth=2, marker="o", markersize=8, markeredgecolor="white", markeredgewidth=2, solid_capstyle="round", clip_on=False, zorder=3)
-        ax.annotate({"none": "No defence", "herd": "HERD", "score_review_shared_ends": "Suspicion score,\nsinks and sources shared"}[policy], pts[-1], xytext=(10, 0),
+        ax.annotate({"none": "No defence", "herd": "HERD", "score_review_shared_ends": "Suspicion score,\nsinks and sources shared"}[policy], pts[-1], xytext=(16, {"none": 0, "herd": -9, "score_review_shared_ends": 16}[policy]),
                     textcoords="offset points", va="center", color=INK, annotation_clip=False)
     ax.set_ylim(0)
     ax.set_xlim(0)

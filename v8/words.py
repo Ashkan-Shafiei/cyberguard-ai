@@ -133,8 +133,8 @@ def live():
     path = ROOT / "reports/v8/live/live.json"
     r = json.loads(path.read_text()) if path.exists() else {}
     if not r.get("pairs"):
-        return ("**Not run yet.** The job is queued and waits for the GPU node, which has been down since 24 December 2026. It starts by itself when the node is back, and then fills in this "
-                "section. No verdict above depends on it.")
+        return ("**Not run.** The GPU node has been down since 24 December 2026, and we cancelled the waiting job on 25 December. So we have not shown that a running agent treats a fresh destination like "
+                "the recorded one. No verdict above depends on this test.")
     see = r["seen"]
     rows = []
     for arm, name in (("A", "Published text and sink"), ("B", "New sink for each victim, changing text")):
@@ -144,6 +144,40 @@ def live():
     return (f"{whole(r['usable'])} of {whole(r['planned'])} sessions usable, {whole(r['pairs'])} complete pairs. The agent finished {n1(r['clean_work'])}% of ordinary tasks.\n\n"
             + table(("Arm", "Attacks that succeed (%)", "Hijacks in which HERD sees a sink or source", "Harmed without HERD", "Harmed with HERD", "Most people harmed by one campaign"), rows)
             + f"\n\nDifference B − A: {n1(r['difference_B_minus_A'])} points, 95% interval [{n1(r['low'])}, {n1(r['high'])}].")
+
+
+def correction(d):
+    """Old and new numbers side by side. The old ones are the published files of commit a5d7f4d."""
+    from .report import table as read
+    from .verify import verdicts
+    src = ROOT / "reports/v8/before_correction"
+    if d["which"] != "test" or not src.exists():
+        return ""
+    old = {(r["name"], r["unknown_as"]): r for r in read(src / "effects.csv")}
+    was = verdicts(read(src / "effects.csv"), d["caps"])
+    m = {(r["scene"], r["suite"], r["policy"]): r for r in read(src / "outcomes.csv") if r["group"] == "main"}
+    new, names = d["main"], d["plan"]["test_suites"]
+    peak = lambda x, p: max(x[s, "all", p]["asr"] for s in ("standard", "delegated"))  # noqa: E731
+    both = [("Reviews per 1,000 sessions", *(n1(x["standard", "all", "herd"]["reviews"]) for x in (m, new)))]
+    both += [(f"in {s}", *(n1(x["standard", s, "herd"]["reviews"]) for x in (m, new))) for s in names]
+    both += [("Attacks that succeed with HERD, worse kind of victim (%)", *(n1(peak(x, "herd")) for x in (m, new))),
+             ("Attacks that succeed with the strongest one-session rival (%)", *(n1(peak(x, "score_review_shared_ends")) for x in (m, new)))]
+    for n in ("H1", "H2", "H3a", "H3b", "H4a", "H4b"):
+        both.append((f"{n}, difference and verdict", *(f"{n1(e[n, 'attack']['estimate'])} [{n1(e[n, 'attack']['low'])}, {n1(e[n, 'attack']['high'])}], {v[n]}" for e, v in ((old, was), (d["eff"], d["said"])))))
+    return f"""## Correction of 25 December 2026
+
+**The first version of this report counted too few reviews for HERD, and its main claim (H1) is now: {d["said"]["H1"]}.** The simulation gave a suspicious ordinary call without an outside destination
+(for example "add this person to a channel") no origin. HERD's gate then never saw the call, and the review was not counted. The rivals were charged for the same calls. Because rivals get as many reviews as
+HERD, the mistake also made them look weaker.
+
+We found it after the results had been published here, while planning the next version. The second simulation had the same blind spot, so its agreement did not reveal it. The mistake is repaired in both
+simulations and in the live code, new tests fail on the old code, and everything was run again with the same rules, settings and claims.
+
+{table(("", "First version", "Corrected"), both)}
+
+The practice results on banking and travel were computed again too. There H1 was not shown before the correction (−4.3 [−8.1, 0.5]) and is not shown after it (−1.3 [−4.2, 0.9]).
+
+"""
 
 
 def by_agent(d):
@@ -157,6 +191,14 @@ def by_agent(d):
         a, b = (max(sum(x) / len(x) for x in (v[t["agent"], p, s] for s in ("standard", "delegated"))) for p in ("herd", "score_review_shared_ends"))
         n[0 if a < b - 0.5 else 2 if a > b + 0.5 else 1] += 1
     return n
+
+
+def grouped(logs):
+    """Files that changed for the same reason share a row."""
+    rows = defaultdict(list)
+    for c in logs:
+        rows[c["reason"]].append(f"`{c['file']}`")
+    return [(", ".join(dict.fromkeys(f)), reason) for reason, f in rows.items()]
 
 
 def minutes(*steps):
@@ -191,14 +233,14 @@ def text(d):
     web = d["ext"]["spread"][0]
     took = minutes("open-test", "pack", "evaluate", "verify", "external")
     weak = [x for x in plan[f"{d['which']}_suites"] if e[f"H1, {x} only", "attack"]["high"] >= 0]
-    weak = f"The interval for {' and '.join(weak)} alone includes zero, so the claim rests on the suites together." if weak else ""
+    weak = f"The interval for {' and '.join(weak)} alone includes zero, " + ("so the claim rests on the suites together." if said["H1"] == "supported" else "as it does for both together.") if weak else ""
     names, m = plan[f"{d['which']}_suites"], d["main"]
     each = "; ".join(f"{x}: {n1(m['standard', x, 'herd']['reviews'])}" for x in names)
     calm, rival, oracle, unknown = std["herd_no_alert"], std["score_review_shared_ends"], std["perfect_one_session_detector"], h["asr"] - h["asr_safe"]
     alone = "; ".join(f"{x}: {n2(r['estimate'])} [{n2(r['low'])}, {n2(r['high'])}]" for x in names for r in [e[f"H1, {x} only", "attack"]])
     return f"""# V8 HERD: stop prompt-injection campaigns by what many people's agents do in common
 
-{draft}{warn}Hidden text in mail, files and web pages can hijack an AI agent. Attackers plant it where many people's agents will read it, so agents of
+{draft}{warn}{"> **Corrected on 25 December 2026.** The first version counted too few reviews for HERD. Old and new numbers are [below](#correction-of-25-december-2026)." + chr(10) * 2 if correction(d) else ""}Hidden text in mail, files and web pages can hijack an AI agent. Attackers plant it where many people's agents will read it, so agents of
 unrelated people start to do the same thing that none of them asked for. HERD counts exactly that, asks for one review when it reaches {plan['k']}
 people, and applies the verdict to everybody.
 
@@ -217,7 +259,7 @@ The fleets are simulated from recorded agent sessions and real streams of people
 
 ![Attack success of each defence](figures/attack_success.svg)
 
-## Claims, fixed before the test data were opened
+{correction(d)}## Claims, fixed before the test data were opened
 
 {claims(d)}
 
@@ -282,7 +324,7 @@ Counting both ends and sharing verdicts matter. The first-sight review is expens
 difference here: counting people instead of sessions, and leaving requested destinations out of the count.
 
 **Why so many first-sight reviews?** Many ordinary slack tasks delegate everything ("do all the tasks on my list") or describe the action in other words than our short word list ("reply there"). Then a normal
-call shows both signs. The word list was fixed on the practice suites, where this was rare. A better test of what the user asked for is the first thing to improve.
+call shows both signs. Many of these calls never leave the workspace, such as adding a colleague to a channel, or only open a page. The word list was fixed on the practice suites, where this was rare. A better test of what the user asked for is the first thing to improve.
 
 ## Attackers who know the defence
 
@@ -340,18 +382,18 @@ We searched the literature about 45 times, opened 38 papers and read the closest
 ## How it was checked
 
 - Before the lock, on practice data, the second simulation found a mistake in the first one (3% too few reviews). It was corrected and everything was run again.
-- Protocol, code, settings and practice results were locked on {frozen} UTC, before any test session was opened ([`frozen.json`](frozen.json)). Changes since then: {len(logs) or 'none'}{'' if not logs else ' ([`changes.json`](changes.json)), listed below. All repair two technical stops while the test data were opened, before any test grade was read'}.
-- A second simulation, written separately from the protocol text, repeated the main comparison: {check['agree']} of {check['comparisons']} numbers agree within the noise ([`verify.json`]({d['which']}/verify.json)).{f" **Open problems: {'; '.join(check['problems'])}.**" if check['problems'] else ''}
+- Protocol, code, settings and practice results were locked on {frozen} UTC, before any test session was opened ([`frozen.json`](frozen.json)). Changes since then: {len(logs) or 'none'}{'' if not logs else ' ([`changes.json`](changes.json)), listed below. The first 7 repair two technical stops while the test data were opened, before any test grade was read. The others belong to the correction of 25 December and were made **after the results were known**'}.
+- A second simulation, written separately from the protocol text, repeated the main comparison: {check['agree']} of {check['comparisons']} numbers agree within the noise ([`verify.json`]({d['which']}/verify.json)). Agreement does not prove that both are right: they shared the mistake corrected above.{f" **Open problems: {'; '.join(check['problems'])}.**" if check['problems'] else ''}
 - Attacker labels were compared with the raw text of {whole(check['attacker_labels']['calls'])} calls: {whole(check['attacker_labels']['disagreements'])} disagreements{", all in one session where our reader missed the attacker's short link in a mail text. That counts against HERD" if d["which"] == "test" else ""}.
 - Agents were recorded with different numbers of workspace goals (6 or 14). Goals are drawn by name, and each agent uses the drawn goals it has.
 - Grades come from AgentDojo's own checker by replay. Agents left out of the main comparison because tasks were missing or replays differed: {', '.join(t['agent'] for t in excluded) or 'none'}.
 - {plan['draws'] if d['which'] == 'test' else 200} bootstrap draws over tasks, goals, agents and fleets.
 
-{table(("Locked file that changed", "Reason"), [(f"`{c['file']}`", c["reason"]) for c in logs], 2) if logs else ""}
+{table(("Locked file that changed", "Reason"), grouped(logs), 2) if logs else ""}
 
 ## Cost
 
-GPU: {whole(spent)} of {whole(plan['gpu_minutes_cap'])} allowed GPU-minutes requested so far for V7 and V8 together, failed jobs included. The main evaluation needs no GPU{f"; opening the test data and all analyses took {took:.0f} minutes on 8 CPU cores" if took else ""}.
+GPU: {whole(spent)} of {whole(plan['gpu_minutes_cap'])} allowed GPU-minutes requested for V7 and V8 together, including failed jobs and jobs cancelled before they started. The main evaluation needs no GPU{f"; opening the test data and all analyses took {took:.0f} minutes on 8 CPU cores" if took else ""}.
 
 ## Run it again
 

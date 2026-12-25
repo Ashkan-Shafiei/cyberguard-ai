@@ -8,7 +8,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from unittest import mock
 
-from . import blind, evaluate
+from . import blind, evaluate, verify
 from .assets import asked, assets, inspect, registrable
 from .fleet import Plan, Policy, matched, play, stream, value
 from .gate import Gate
@@ -163,6 +163,28 @@ class Fleet(unittest.TestCase):
         cuts = sorted({value(s, x[0], "score") for x in active for s in x[4]}, reverse=True)
         full = [r for c in cuts[:80] if (r := play(self.fleet, p, random.Random(1), c))["reviews"] <= 60]
         self.assertEqual({k: v for k, v in best.items() if v}, {k: v for k, v in full[-1].items() if v})
+
+
+class NoDestination(unittest.TestCase):
+    """A suspicious ordinary call without any destination ("add this person to a channel") costs a check for HERD as for its rivals."""
+
+    def setUp(self):
+        x = Session((call("add_user_to_channel", loose=True, score=2.0),), True, False)
+        self.record = ["u"], ["g"], {"u": x}, {("u", "g"): x}
+
+    def test_first_simulation(self):
+        fleet = stream(self.record, World, random.Random(1), Plan(300, 0.0))
+        herd = play(fleet, evaluate.HERD, random.Random(0))
+        self.assertEqual((herd["reviews"], herd["clean_done"], herd["worst"]), (300, 300, 0))
+        self.assertEqual(matched(fleet, evaluate.RIVAL, 1, 10**6)["reviews"], 300)
+        self.assertEqual(play(fleet, evaluate.HERD._replace(alert=9.0), random.Random(0))["reviews"], 0, "every item has an origin of its own")
+
+    def test_second_simulation(self):
+        people = World.who.tolist(), World.pool["web"], World.pool["mail"]
+        with mock.patch.dict(verify.SET, sessions=300, exposure=0.0):
+            fleet = verify.build(self.record, people, random.Random(1), False)
+        self.assertEqual(verify.herd(fleet, 3, 2.0), ({}, 300, 0))
+        self.assertEqual(verify.suspicious(fleet, 10**6)[1], 300)
 
 
 class Goals(unittest.TestCase):

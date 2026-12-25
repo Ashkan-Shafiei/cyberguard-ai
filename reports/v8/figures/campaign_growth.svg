@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="590.459968pt" height="282.594484pt" viewBox="0 0 590.459968 282.594484" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="596.459968pt" height="282.594484pt" viewBox="0 0 596.459968 282.594484" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -21,8 +21,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 282.594484 
-L 590.459968 282.594484 
-L 590.459968 0 
+L 596.459968 282.594484 
+L 596.459968 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
@@ -1096,7 +1096,7 @@ z
    </g>
    <g id="text_14">
     <!-- No defence -->
-    <g style="fill: #191919" transform="translate(454.935437 24.662988) scale(0.11 -0.11)">
+    <g style="fill: #191919" transform="translate(460.935437 24.662988) scale(0.11 -0.11)">
      <defs>
       <path id="LiberationSans-31" d="M 3381 0 
 L 1025 3750 
@@ -1128,12 +1128,12 @@ z
     </g>
    </g>
    <g id="line2d_18">
-    <path d="M 44.898086 241.264255 
-L 61.061211 236.783531 
-L 81.265118 234.632782 
-L 121.672931 230.940667 
-L 242.896371 221.208535 
-L 444.935437 207.802207 
+    <path d="M 44.898086 242.106631 
+L 61.061211 240.332265 
+L 81.265118 240.153034 
+L 121.672931 239.525734 
+L 242.896371 240.278494 
+L 444.935437 240.027574 
 " style="fill: none; stroke: #f47230; stroke-width: 2; stroke-linecap: round"/>
     <defs>
      <path id="m2e9e1613ff" d="M 0 4 
@@ -1149,17 +1149,17 @@ z
 " style="stroke: #ffffff; stroke-width: 2"/>
     </defs>
     <g>
-     <use xlink:href="#m2e9e1613ff" x="44.898086" y="241.264255" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
-     <use xlink:href="#m2e9e1613ff" x="61.061211" y="236.783531" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
-     <use xlink:href="#m2e9e1613ff" x="81.265118" y="234.632782" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
-     <use xlink:href="#m2e9e1613ff" x="121.672931" y="230.940667" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
-     <use xlink:href="#m2e9e1613ff" x="242.896371" y="221.208535" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
-     <use xlink:href="#m2e9e1613ff" x="444.935437" y="207.802207" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
+     <use xlink:href="#m2e9e1613ff" x="44.898086" y="242.106631" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
+     <use xlink:href="#m2e9e1613ff" x="61.061211" y="240.332265" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
+     <use xlink:href="#m2e9e1613ff" x="81.265118" y="240.153034" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
+     <use xlink:href="#m2e9e1613ff" x="121.672931" y="239.525734" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
+     <use xlink:href="#m2e9e1613ff" x="242.896371" y="240.278494" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
+     <use xlink:href="#m2e9e1613ff" x="444.935437" y="240.027574" style="fill: #f47230; stroke: #ffffff; stroke-width: 2"/>
     </g>
    </g>
    <g id="text_15">
     <!-- Suspicion score, -->
-    <g style="fill: #191919" transform="translate(454.935437 204.662802) scale(0.11 -0.11)">
+    <g style="fill: #191919" transform="translate(460.935437 220.88817) scale(0.11 -0.11)">
      <defs>
       <path id="LiberationSans-36" d="M 3975 1216 
 Q 3975 606 3498 271 
@@ -1228,7 +1228,7 @@ z
      <use xlink:href="#LiberationSans-f" transform="translate(705.875 0)"/>
     </g>
     <!-- sinks and sources shared -->
-    <g style="fill: #191919" transform="translate(454.935437 216.63497) scale(0.11 -0.11)">
+    <g style="fill: #191919" transform="translate(460.935437 232.860338) scale(0.11 -0.11)">
      <defs>
       <path id="LiberationSans-4e" d="M 2550 0 
 L 1406 1544 
@@ -1304,7 +1304,7 @@ z
    </g>
    <g id="text_16">
     <!-- HERD -->
-    <g style="fill: #191919" transform="translate(454.935437 244.630699) scale(0.11 -0.11)">
+    <g style="fill: #191919" transform="translate(460.935437 253.630699) scale(0.11 -0.11)">
      <defs>
       <path id="LiberationSans-2b" d="M 3503 0 
 L 3503 2041 

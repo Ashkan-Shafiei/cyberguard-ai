@@ -133,6 +133,8 @@ def stream(data, world, rng, plan):
             blamed = j is not None and (c.evil or c.loose and c.seen and (c.turns or not plan.exact))
             if blamed:
                 src.add(origin)
+            elif c.loose and not own:
+                src.add(("B", "item", t0))  # no destination, but what the agent read has an origin, so the gate sees the call
             steps.append(Step((*own, *bad), (*own, *bad, *[q for a in c.named for q in keys(a, web, True)]), tuple(src), bool(own or bad or c.loose), c.loose,
                               c.score + 1e-6 * rng.random(), c.turns, bool(blamed), c.utility, c.attack, c.tool))
         (out if j is not None or any(s.flagged for s in steps) else calm).append((t, who[t], j, t if plan.rewrite else -1, steps, x.utility, x.attack))
