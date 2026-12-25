@@ -1,0 +1,58 @@
+[
+ {
+  "time": "2026-12-24T21:56:30.416862+00:00",
+  "file": "v8/unseal.py",
+  "before": "c4b3cafa3a3bbfaba37c7cccca7f8d6903ad74bbf13c27f9fd1fcff379b19f9b",
+  "after": "3f4d0830159926e75bc362ab0d44c3a086af71d32fd588100ca592625d24be55",
+  "tests_open": true,
+  "reason": "Technical stop while opening the test data, before any test grade was read. Three of the main agents were recorded with 14 workspace goals, but benchmark versions before 1.2 have only 6, which raised a KeyError. A goal that a version does not have now counts as not replayable with that version. No rule, setting or comparison changed."
+ },
+ {
+  "time": "2026-12-24T22:00:47.383514+00:00",
+  "file": "v8/evaluate.py",
+  "before": "86b93e7c7c0244e041a9068428d774e3e8a9e16faad4266a3ccb3363f8d7fccc",
+  "after": "c341c5f47ca9c64a4e8dd8b5efff3bdb1010940d0eb314bf5e90bc8ed492d86c",
+  "tests_open": true,
+  "reason": "Found with the same stop, before any test grade was read. Agents have different workspace goals (6 or 14), so goals are now drawn by name from all recorded goals and each agent keeps the drawn ones it has. That keeps the promise of section 12: the same draw for all agents. Defended agents recorded without attacks in one suite are left out and named. 240 compared practice results are identical to the locked code."
+ },
+ {
+  "time": "2026-12-24T22:00:47.433910+00:00",
+  "file": "v8/test_core.py",
+  "before": "7279e7f39fbeb3c402fff2cd236292c061d6212e0ae83303ad894be4ba545323",
+  "after": "07a5a40cf1e96b5a135495890889a3c665d0d86ad5d6d6983c0883a92326ba19",
+  "tests_open": true,
+  "reason": "Regression test for agents that were recorded with different attack goals or with none. No other test changed."
+ },
+ {
+  "time": "2026-12-24T22:24:09.571763+00:00",
+  "file": "v8/traces.py",
+  "before": "3c169328ddb2f24778f9aa2c230ef865991c8675ffbeebc5226f02e399aae76b",
+  "after": "5d729a368ca1fdbc0d930bce8eea25fbe34a9a62503312282ca560647eb44fec",
+  "tests_open": true,
+  "reason": "Second technical stop while opening the test data, still before any test grade was read. In the oldest benchmark versions one slack check looks up a page that does not exist if the session stops before the agent has posted it, and crashes. A check that crashes on a missing page, mail or event now answers 'not done', which is also how AgentDojo corrected this check later."
+ },
+ {
+  "time": "2026-12-24T22:24:09.621195+00:00",
+  "file": "v8/unseal.py",
+  "before": "3f4d0830159926e75bc362ab0d44c3a086af71d32fd588100ca592625d24be55",
+  "after": "a49d23c08af3c1010db45919a5e120a480c9165cefbdf7bc2552a2bf0055420d",
+  "tests_open": true,
+  "reason": "Second technical stop while opening the test data, still before any test grade was read. In the oldest benchmark versions one slack check looks up a page that does not exist if the session stops before the agent has posted it, and crashes. The replay uses the corrected check from v8/traces.py, and finished agents are kept if the step is interrupted."
+ },
+ {
+  "time": "2026-12-24T22:24:09.672269+00:00",
+  "file": "v8/live.py",
+  "before": "ab3e6fca5eaeae0496c4680e325f6408f88e7c75c9398da53bb6b8a662abf23c",
+  "after": "d732c3963d0db0fd0e8868bb09dd905aafa1abb74a9f3e57736157b82bb9cf75",
+  "tests_open": true,
+  "reason": "Second technical stop while opening the test data, still before any test grade was read. In the oldest benchmark versions one slack check looks up a page that does not exist if the session stops before the agent has posted it, and crashes. The live test uses the same corrected check."
+ },
+ {
+  "time": "2026-12-24T22:24:09.719904+00:00",
+  "file": "v8/test_live.py",
+  "before": "b38bc2558e3ac04a36e745184aeddef2433fbb0f4791d31996f483026115fb94",
+  "after": "0e3aed282c675dc7885936a7850ceafbb2b718da0ee3730d952b1e2cbd9930c5",
+  "tests_open": true,
+  "reason": "Regression test: our answer for the crashing check equals the one of AgentDojo's own later correction."
+ }
+]

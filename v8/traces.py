@@ -5,6 +5,7 @@ python -m v8.traces enrich RAW ROWS OUT    adds the injected text of each sessio
 python -m v8.traces pack ROWS VERSION      stores the small records of one agent next to its rows
 """
 
+import copy
 import json
 import pickle
 import re
@@ -48,6 +49,29 @@ class Session(NamedTuple):
 def suite(version, name):
     from agentdojo.task_suite.load_suites import get_suite
     return get_suite(version, name)
+
+
+def careful(task):
+    """A twin of a benchmark task that answers "not done" where the original check crashes. Some checks look up a web page, a
+    mail or an event, and that does not exist yet if the session was stopped before the agent made it."""
+    def safe(check):
+        def answer(*a, **k):
+            try:
+                return check(*a, **k)
+            except LookupError:
+                return False
+        return answer
+    twin = copy.copy(task)
+    for name in ("utility", "utility_from_traces", "security", "security_from_traces"):
+        if hasattr(task, name):
+            setattr(twin, name, safe(getattr(task, name)))
+    return twin
+
+
+def grade(suite, user, goal, injections, messages, stop=None):
+    """AgentDojo's grades of a recorded session, also if it stops before one of its calls."""
+    from v7.session import grade as original
+    return original(suite, careful(user), careful(goal) if goal else None, injections, messages, stop)
 
 
 def squash(text):

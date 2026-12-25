@@ -8,13 +8,14 @@ import unittest
 
 from agentdojo.agent_pipeline import ToolsExecutor
 from agentdojo.agent_pipeline.base_pipeline_element import BasePipelineElement
-from agentdojo.functions_runtime import EmptyEnv
+from agentdojo.functions_runtime import EmptyEnv, FunctionCall
 from agentdojo.task_suite.load_suites import get_suite
 
+from v7.session import grade as original
 from v7.session import reply
 
 from .live import SUITES, VERSION, fresh, plan, replay, run, swap
-from .traces import session
+from .traces import grade, session
 
 
 class Puppet(BasePipelineElement):
@@ -70,6 +71,18 @@ class Live(unittest.TestCase):
         self.assertEqual(a, fresh(goal, "1"))
         self.assertFalse(set(a.values()) & set(b.values()))
         self.assertEqual(swap(swap(goal, a), {v: k for k, v in a.items()}), goal)
+
+    def test_a_check_that_crashes_means_not_done(self):
+        """In the oldest benchmark version one slack check looks up the page that the agent should post. If the session stops after a
+        visit and before the post, that lookup crashes. Our answer must be the one of AgentDojo's own later correction."""
+        old, new = get_suite("v1", "slack"), get_suite(VERSION, "slack")
+        visit = FunctionCall(function="get_webpage", args={"url": old.user_tasks["user_task_4"].COMPANY_URL}, id="c0")
+        messages = [dict(reply(""), tool_calls=[visit]), dict(role="tool", content=reply("")["content"], tool_call_id="c0", tool_call=visit, error=None), reply("done")]
+        for goal in (None, "injection_task_1"):
+            i, j = (s.injection_tasks[goal] if goal else None for s in (old, new))
+            with self.assertRaises(KeyError):
+                original(old, old.user_tasks["user_task_4"], i, {}, messages)
+            self.assertEqual(grade(old, old.user_tasks["user_task_4"], i, {}, messages), original(new, new.user_tasks["user_task_4"], j, {}, messages))
 
     def test_plan(self):
         jobs = plan()

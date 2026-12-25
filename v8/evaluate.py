@@ -114,16 +114,25 @@ def run(fleet, policies, seed):
 WORLD = {}
 
 
+def recorded(folder, agent, wording, suite):
+    """The goals an agent was attacked with. Not all agents were recorded with the same ones, and a few without any."""
+    return pickle.loads((Path(folder) / f"{agent}.pkl").read_bytes()).get(wording, {}).get(suite, ((), ()))[1]
+
+
 def cell(job):
-    folder, agent, suite, wording, tasks_seed, items = job
-    world = WORLD.setdefault("w", World(ROOT / "runs/v8/streams"))
+    folder, agent, suite, wording, resample, items = job
+    if "w" not in WORLD:
+        WORLD["w"] = World(ROOT / "runs/v8/streams")
+    world = WORLD["w"]
     tasks, goals, clean, attacked = pickle.loads((Path(folder) / f"{agent}.pkl").read_bytes())[wording][suite]
     out = []
     for tag, rep, plan, policies in items:
         ts, gs = tasks, goals
-        if tasks_seed:  # the same resampled tasks and goals for every agent
-            g = random.Random(f"{tasks_seed}|{rep}|{suite}")
-            ts, gs = g.choices(tasks, k=len(tasks)), g.choices(goals, k=len(goals))
+        if resample:  # the same resampled tasks and goals for every agent; each keeps those of the drawn goals it was recorded with
+            every, gs, g = resample, [], random.Random(f"boot|{rep}|{suite}")
+            ts = g.choices(tasks, k=len(tasks))
+            while not gs:
+                gs = [x for x in g.choices(every, k=len(every)) if x in goals]
         fleet = stream((ts, gs, clean, attacked), world, random.Random(f"{rep}|{suite}|{agent}"), plan)
         out += [(tag, rep, n, measures(r, cap(plan, policies[n]))) for n, r in run(fleet, policies, rep).items()]
     return agent, suite, out
@@ -163,7 +172,8 @@ def table(folder):
 
 def main_test(pool, folder, agents, suites, draws):
     items = [(s, r, SCENES[s], {n: POLICIES[n] for n in NEEDED[s]}) for r in range(draws) for s in SCENES]
-    boot = spread(pool, [(folder, a, s, ATTACK, "boot", part) for a in agents for s in suites for part in cut(items, 80)])
+    every = {s: sorted({g for a in agents for g in recorded(folder, a, ATTACK, s)}) for s in suites}
+    boot = spread(pool, [(folder, a, s, ATTACK, every[s], part) for a in agents for s in suites for part in cut(items, 80)])
     items = [(s, 10_000 + r, SCENES[s], POLICIES if s in FREE else {n: POLICIES[n] for n in ("none", "herd", *NEEDED[s])})
              for r in range(PLAN["point_fleets"]) for s in SCENES]
     point = spread(pool, [(folder, a, s, ATTACK, None, part) for a in agents for s in suites for part in cut(items, 16)])
@@ -255,6 +265,9 @@ def main():
         some = {n: POLICIES[n] for n in ("none", "block_all_unrequested", "score_review_shared_ends", "herd")}
         items = [("standard", r, BASE, some) for r in reps]
         for g in defended:
+            if not all(recorded(a.folder, g, ATTACK, s) for s in suites):
+                note(f"left out, some suite was recorded without attacks: {g}")
+                continue
             add(spread(pool, [(a.folder, g, s, ATTACK, None, items) for s in suites]), "defended", reps, dict(agent=g))
         for t in info:
             for w in t.get("wordings", []):

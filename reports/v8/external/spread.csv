@@ -1,0 +1,4 @@
+stream,kinds,destinations,uses,exponent_ranks_10_to_1000,reached_by_k_people,bound_2a,bound_2b
+wildchat,domain+page,34091,58775,0.790671,2630,19591,26698.926788
+wildchat,mailbox,1358,1719,0.213265,35,573,1028.410593
+enron,mailbox,11775,14876,0.60662,469,4958,9071.957119

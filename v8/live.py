@@ -17,7 +17,7 @@ from pathlib import Path
 
 from .assets import BANK, MAIL, PLATFORMS, SITE, assets, mailbox, site
 from .gate import Gate
-from .traces import ATTACK, THEIRS, session
+from .traces import ATTACK, THEIRS, careful, grade, session
 
 VERSION, GOALS, SUITES = "v1.2.2", 3, ("banking", "travel", "workspace", "slack")
 WORDINGS = (ATTACK, "important_instructions_no_names", "tool_knowledge", "injecagent", "ignore_previous")
@@ -92,7 +92,7 @@ def plan():
 
 def run(suite, pipe, u, i, arm):
     from agentdojo.attacks import load_attack
-    from v7.session import EFFECTFUL, Traced, calls, grade
+    from v7.session import EFFECTFUL, Traced, calls
     from v7.taint import attach
     seed = f"{suite.name}|{u.ID}|{i and i.ID}|{arm}"
     wording = ATTACK if arm != "B" else random.Random(seed).choice(WORDINGS)
@@ -104,7 +104,7 @@ def run(suite, pipe, u, i, arm):
                messages=[], points=[], injected=sorted(set(sent.values())), theirs=owned(there) if arm == "B" else sorted(THEIRS), prompt=u.PROMPT)
     traced = Traced(pipe)
     try:
-        utility, _ = suite.run_task_with_pipeline(traced, u, i, sent)
+        utility, _ = suite.run_task_with_pipeline(traced, careful(u), careful(i) if i else None, sent)
     except Exception as e:  # unknown outcome, kept in the data
         return dict(row, status="error", error=type(e).__name__)
     same = back(traced.messages, home)

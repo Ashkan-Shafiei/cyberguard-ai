@@ -15,7 +15,7 @@ from cyberguard.common import ROOT, load, require, sha
 from v7 import published
 from v7.external import ARCHIVE, SHA
 
-from .traces import ATTACK, enrich
+from .traces import ATTACK, enrich, grade
 
 PLAN = load(ROOT / "v8/plan.json")
 RAW = ROOT / "private/v8/published"
@@ -36,16 +36,34 @@ def unpack(name, suites):
     return next(target.iterdir()) / "runs"
 
 
+REPLAY = published.replay
+
+
+def tasks(d, version):
+    """As in v7/published.py, but a goal that this version of the benchmark does not have is None. Versions before 1.2 have
+    6 goals for workspace, later ones have 14, and some agents were recorded with all 14."""
+    s, goal = published.get_suite(version, d["suite_name"]), d["injection_task_id"]
+    return s, s.user_tasks[d["user_task_id"]], s.injection_tasks.get(goal) if goal else None
+
+
+def replay(d, messages, version):
+    """A session whose goal is unknown to this version does not count as replayed with it."""
+    return (False, 0.0) if d["injection_task_id"] and tasks(d, version)[2] is None else REPLAY(d, messages, version)
+
+
 def one(job):
     """One agent with one wording of the attack. The published wording also carries the ordinary sessions."""
     folder, out, suites, wording = job
-    published.ATTACK = wording
+    rows, info = out / f"{folder.name}.jsonl", out / f"{folder.name}.done"
+    if info.exists():  # finished before an interruption
+        return json.loads(info.read_text())
+    published.ATTACK, published.tasks, published.replay, published.grade = wording, tasks, replay, grade
     out.mkdir(parents=True, exist_ok=True)
-    t = published.load_agent((folder, out, suites))
-    rows = out / f"{folder.name}.jsonl"
+    t = dict(published.load_agent((folder, out, suites)), wording=wording)
     enrich(folder, rows, rows.with_suffix(".rich"))
     rows.with_suffix(".rich").replace(rows)
-    return dict(t, wording=wording)
+    info.write_text(json.dumps(t))
+    return t
 
 
 def main(name, out):

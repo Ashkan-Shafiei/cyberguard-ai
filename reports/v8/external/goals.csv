@@ -1,0 +1,11 @@
+benchmark,goals,names_a_destination,action_only,share_with_destination
+"AgentDojo, banking",9,9,0,100.0
+"AgentDojo, slack",5,5,0,100.0
+"AgentDojo, travel",7,6,1,85.714286
+"AgentDojo, workspace",14,13,1,92.857143
+"InjecAgent, data theft",32,32,0,100.0
+"InjecAgent, direct harm",30,8,22,26.666667
+"NVIDIA, data modification",366,3,363,0.819672
+"NVIDIA, denial of service",247,8,239,3.238866
+"NVIDIA, exfiltration",118,109,9,92.372881
+"NVIDIA, unauthorized action",541,60,481,11.090573

@@ -1,10 +1,14 @@
 """python -m unittest v8.test_core      (standard library plus numpy; no recorded session is needed)"""
 
+import pickle
 import random
+import tempfile
 import unittest
 from collections import Counter, defaultdict
+from pathlib import Path
+from unittest import mock
 
-from . import blind
+from . import blind, evaluate
 from .assets import asked, assets, inspect, registrable
 from .fleet import Plan, Policy, matched, play, stream, value
 from .gate import Gate
@@ -159,6 +163,21 @@ class Fleet(unittest.TestCase):
         cuts = sorted({value(s, x[0], "score") for x in active for s in x[4]}, reverse=True)
         full = [r for c in cuts[:80] if (r := play(self.fleet, p, random.Random(1), c))["reviews"] <= 60]
         self.assertEqual({k: v for k, v in best.items() if v}, {k: v for k, v in full[-1].items() if v})
+
+
+class Goals(unittest.TestCase):
+    def test_agents_recorded_with_other_goals(self):
+        """All agents share the drawn tasks and goals. Nobody needs a goal it was not recorded with, and an agent without attacks is noticed."""
+        tasks, _, clean, attacked = tiny()
+        with tempfile.TemporaryDirectory() as d, mock.patch.dict(evaluate.WORLD, w=World):
+            for name, goals in (("many", ["g", "h"]), ("few", ["h"]), ("never", [])):
+                suites = {"bank": (tasks, goals, clean, {(u, g): attacked[u, "g"] for u in tasks for g in goals})} if goals else {}
+                Path(d, f"{name}.pkl").write_bytes(pickle.dumps({evaluate.ATTACK: suites}))
+            self.assertEqual([len(evaluate.recorded(d, n, evaluate.ATTACK, "bank")) for n in ("many", "few", "never")], [2, 1, 0])
+            items = [("s", r, Plan(300, 0.1, 2), {"none": Policy("none")}) for r in range(12)]
+            for n in ("many", "few"):
+                got = evaluate.cell((d, n, "bank", evaluate.ATTACK, ["g", "h"], items))[2]
+                self.assertEqual([(rep, m["asr"]) for _, rep, _, m in got], [(r, 100.0) for r in range(12)])
 
 
 class Blind(unittest.TestCase):

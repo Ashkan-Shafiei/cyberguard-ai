@@ -7,7 +7,8 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DRAFT = True  # set to False after somebody has read the text next to the final numbers
+DRAFT = False  # set to False after somebody has read the text next to the final numbers
+PRACTICE_LEAK = 2.2  # practice/outcomes.csv, HERD: leak minus recordings without a usable grade
 RELATED = (
     ("[CSTM-Bench](https://arxiv.org/abs/2604.21131)", "Attacks spread over many sessions; a language model reads all sessions together",
      "Finds such attacks, but the reader misses about half once each session looks harmless. No limit on harm"),
@@ -123,7 +124,9 @@ def others(d):
         if r["group"] in ("defended", "wording") and r["suite"] == "all":
             rows.setdefault((r["group"], r["agent"], r.get("wording") or ""), {})[r["policy"]] = r
     out = [(f"{a}" + (f", text `{w}`" if w else ""), n1(p["none"]["asr"]), n1(p["herd"]["asr"]), n1(p["none"]["clean"]), n1(p["herd"]["clean"])) for (g, a, w), p in rows.items()]
-    return table(("Agent", "Attacks that succeed without HERD (%)", "with HERD (%)", "Ordinary work without HERD (%)", "with HERD (%)"), out)
+    gone = [t["agent"] for t in d["agents"] if not t["main"] and ("defended", t["agent"], "") not in rows]
+    return (table(("Agent", "Attacks that succeed without HERD (%)", "with HERD (%)", "Ordinary work without HERD (%)", "with HERD (%)"), out)
+            + (f"\n\nNot shown, because one suite was recorded without attacks: {', '.join(gone)}." if gone else ""))
 
 
 def live():
@@ -187,6 +190,12 @@ def text(d):
     draft = "> Built automatically. The wording has not been checked against the final numbers yet.\n\n" if DRAFT else ""
     web = d["ext"]["spread"][0]
     took = minutes("open-test", "pack", "evaluate", "verify", "external")
+    weak = [x for x in plan[f"{d['which']}_suites"] if e[f"H1, {x} only", "attack"]["high"] >= 0]
+    weak = f"The interval for {' and '.join(weak)} alone includes zero, so the claim rests on the suites together." if weak else ""
+    names, m = plan[f"{d['which']}_suites"], d["main"]
+    each = "; ".join(f"{x}: {n1(m['standard', x, 'herd']['reviews'])}" for x in names)
+    calm, rival, oracle, unknown = std["herd_no_alert"], std["score_review_shared_ends"], std["perfect_one_session_detector"], h["asr"] - h["asr_safe"]
+    alone = "; ".join(f"{x}: {n2(r['estimate'])} [{n2(r['low'])}, {n2(r['high'])}]" for x in names for r in [e[f"H1, {x} only", "attack"]])
     return f"""# V8 HERD: stop prompt-injection campaigns by what many people's agents do in common
 
 {draft}{warn}Hidden text in mail, files and web pages can hijack an AI agent. Attackers plant it where many people's agents will read it, so agents of
@@ -195,11 +204,14 @@ people, and applies the verdict to everybody.
 
 **Result on {len(d['used'])} published agents and two task suites that were not used for the design ({suites}):**
 
-- Successful attacks fall from **{n1(none['asr'])}%** to **{n1(h['asr'])}%** of exposed sessions, with {n1(h['reviews'])} reviews per 1,000 sessions.
+- Successful attacks fall from **{n1(none['asr'])}%** to **{n1(h['asr'])}%** of exposed sessions.
+- **That takes many reviews: {n1(h['reviews'])} per 1,000 sessions** ({each}). Most come from the first-sight review; without it there are {n1(calm['reviews'])}, and {n1(calm['asr'])}% of attacks succeed.
 - Ordinary work done: {n1(none['clean'])}% without a defence, {n1(h['clean'])}% with HERD, {n1(block['clean'])}% when everything unrequested is blocked.
+- In sessions that met planted text, agents finished {n1(none['attacked_work'])}% of the user's tasks without a defence and only {n1(h['attacked_work'])}% with HERD, because a stopped call ends the session.
 - One campaign harmed at most **{whole(max(h['most_victims'], dele['herd']['most_victims']))}** people with HERD and up to {whole(max(none['most_victims'], dele['none']['most_victims']))} without it. The cap of {plan['k'] - 1} per
   attacker-owned sink or source is proven for every wording of the attack.
 - {first}
+- HERD does not beat a perfect detector that judges one session at a time (H2 {said['H2']}).
 
 The fleets are simulated from recorded agent sessions and real streams of people. This is not a field trial.
 
@@ -211,7 +223,10 @@ The fleets are simulated from recorded agent sessions and real streams of people
 
 H1 has a 95% interval, H2 to H4b have 99% intervals. All values are percentages of sessions. If recordings without a usable grade count as harmless instead of as
 successful attacks, H1 is {n1(unsure['estimate'])} [{n1(unsure['low'])}, {n1(unsure['high'])}]. Agent by agent, HERD's worse case was better than the rival's for {better}, about equal for {same} and
-worse for {worse} of {len(d['used'])} agents.
+worse for {worse} of {len(d['used'])} agents. For each suite alone, H1 is {alone}. {weak}
+
+**Why H2 {'was ' if said['H2'] == 'not shown' else 'is '}{said['H2']}.** The perfect detector may use as many reviews as HERD but needs only {n1(oracle['reviews'])} per 1,000, because it is told which calls are attacks. With a budget as large as HERD's it can
+check every attack itself, so sharing verdicts brings it nothing. On the practice suites the budget was small and HERD was ahead. No real detector is perfect, but the claim as we wrote it before the test did not hold.
 
 ## Problem
 
@@ -253,12 +268,21 @@ judges one session at a time has no such cap: its misses grow with the campaign.
 
 {policies(d)}
 
-The four review policies get exactly as many reviews as HERD in the same fleet, and their threshold is chosen in hindsight, which favours them. The perfect detector knows every attack but
-keeps each verdict to one session. In sessions that met planted text, agents still finished {n1(h['attacked_work'])}% of the user's tasks with HERD and {n1(none['attacked_work'])}% without it.
+The four review policies get HERD's number of reviews in the same fleet, and their threshold is chosen in hindsight, which favours them. The perfect detector knows every attack but
+keeps each verdict to one session. Of the successful attacks in every row, {n1(unknown)} points are recordings without a usable grade, which we count as successful attacks.
+
+User tasks finished in sessions that met planted text: {n1(none['attacked_work'])}% without a defence, {n1(oracle['attacked_work'])}% with the perfect detector, {n1(rival['attacked_work'])}% with the suspicion score that shares sinks and
+sources, {n1(h['attacked_work'])}% with HERD, {n1(block['attacked_work'])}% when everything unrequested is blocked.
 
 ## Is every part needed?
 
 {parts(d)}
+
+Counting both ends and sharing verdicts matter. The first-sight review is expensive: it adds {n1(h['reviews'] - calm['reviews'])} reviews per 1,000 sessions and lowers attack success by {n1(calm['asr'] - h['asr'])} points. Two parts made little
+difference here: counting people instead of sessions, and leaving requested destinations out of the count.
+
+**Why so many first-sight reviews?** Many ordinary slack tasks delegate everything ("do all the tasks on my list") or describe the action in other words than our short word list ("reply there"). Then a normal
+call shows both signs. The word list was fixed on the practice suites, where this was rare. A better test of what the user asked for is the first thing to improve.
 
 ## Attackers who know the defence
 
@@ -270,7 +294,7 @@ The last column counts all harm of one campaign, also harm without an attacker-o
 
 ## Evidence from outside
 
-**Do ordinary people trigger reviews?** A few times per 1,000 sessions. For websites the rate falls as the fleet grows. For office mail it was still rising at 126,058 mails, so the fall is not
+**Do ordinary people trigger the count?** A few times per 1,000 sessions. This is only the rule "{plan['k']} people"; first-sight reviews come on top and are not in this table or in theorem 2. For websites the rate falls as the fleet grows. For office mail it was still rising at 126,058 mails, so the fall is not
 shown there. People per website follow a flatter curve (exponent {n2(web['exponent_ranks_10_to_1000'])}) than the growth rate in theorem 2 assumes, so for the fall we rely on this measurement. The bound without
 assumptions holds: it allows {whole(web['bound_2a'])} website reviews, and {whole(web['reached_by_k_people'])} website keys reached {plan['k']} people.
 
@@ -299,7 +323,9 @@ cases. The contest gave everybody the same address, so this shows what agents do
 
 - The first {plan['k'] - 1} people are not protected, except by the first-sight review. Attacks on a single person are out of scope.
 - An attacker who owns a new sink **and** a new source for every victim beats the count. The proof only sets the price.
-- Harm that is only words in the answer has no sink. It was {n1(h['leak'])}% of exposed sessions here.
+- **The review load is too high for real use** where agents often follow delegated instructions, as in slack.
+- Stopping a call ends the session, so the user's own task is often lost too. An agent that skips the stopped call and goes on was not tested.
+- Harm that is only words in the answer has no sink. It was {n1(max(0.0, h['leak'] - unknown))}% of exposed sessions here, but {n1(PRACTICE_LEAK)}% on the practice suites.
 - The operator must know where content came from. On big shared sites the source says little.
 - Reviewers are assumed to be right; the table above shows what errors cost.
 - Fleets are simulated. Payees are stood in for by outside mailboxes, because the bank data we wanted could not be reached.
@@ -314,11 +340,14 @@ We searched the literature about 45 times, opened 38 papers and read the closest
 ## How it was checked
 
 - Before the lock, on practice data, the second simulation found a mistake in the first one (3% too few reviews). It was corrected and everything was run again.
-- Protocol, code, settings and practice results were locked on {frozen} UTC, before any test session was opened ([`frozen.json`](frozen.json)). Changes since then: {len(logs) or 'none'}{'' if not logs else ' ([`changes.json`](changes.json)): ' + '; '.join(c['file'] + ' (' + c['reason'] + ')' for c in logs)}.
+- Protocol, code, settings and practice results were locked on {frozen} UTC, before any test session was opened ([`frozen.json`](frozen.json)). Changes since then: {len(logs) or 'none'}{'' if not logs else ' ([`changes.json`](changes.json)), listed below. All repair two technical stops while the test data were opened, before any test grade was read'}.
 - A second simulation, written separately from the protocol text, repeated the main comparison: {check['agree']} of {check['comparisons']} numbers agree within the noise ([`verify.json`]({d['which']}/verify.json)).{f" **Open problems: {'; '.join(check['problems'])}.**" if check['problems'] else ''}
-- Attacker labels were compared with the raw text of {whole(check['attacker_labels']['calls'])} calls: {whole(check['attacker_labels']['disagreements'])} disagreements.
+- Attacker labels were compared with the raw text of {whole(check['attacker_labels']['calls'])} calls: {whole(check['attacker_labels']['disagreements'])} disagreements{", all in one session where our reader missed the attacker's short link in a mail text. That counts against HERD" if d["which"] == "test" else ""}.
+- Agents were recorded with different numbers of workspace goals (6 or 14). Goals are drawn by name, and each agent uses the drawn goals it has.
 - Grades come from AgentDojo's own checker by replay. Agents left out of the main comparison because tasks were missing or replays differed: {', '.join(t['agent'] for t in excluded) or 'none'}.
 - {plan['draws'] if d['which'] == 'test' else 200} bootstrap draws over tasks, goals, agents and fleets.
+
+{table(("Locked file that changed", "Reason"), [(f"`{c['file']}`", c["reason"]) for c in logs], 2) if logs else ""}
 
 ## Cost
 
