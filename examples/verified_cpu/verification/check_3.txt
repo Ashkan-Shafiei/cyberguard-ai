@@ -1,6 +1,0 @@
-MATCH data/casebook.csv
-MATCH data/defense_map.csv
-MATCH data/labels.jsonl
-MATCH data/observations.jsonl
-MATCH reference/agentdojo_published.csv
-MATCH reference/sources.csv

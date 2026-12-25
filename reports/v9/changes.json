@@ -1,0 +1,34 @@
+[
+ {
+  "time": "2026-12-25T15:51:28.234326+00:00",
+  "file": "v9/verify.py",
+  "before": "d76d4ee9cc59cf3a9fd20333818abac768b0583fb921c7e04bc6577c35464c5c",
+  "after": "43f5dd3292ee1d39fced0bf5f26a4bcf0d720805117305794135add68b2abef1",
+  "tests_open": true,
+  "reason": "Mistake in the second simulation, found by the third check after the test: it paid for a check when all destinations were already approved. The gate and the main test are unchanged."
+ },
+ {
+  "time": "2026-12-25T15:51:28.289254+00:00",
+  "file": "v9/report.py",
+  "before": "384772b78273449f782c9e238b095cb1a63a08c4aea157835ef2364c6f070f70",
+  "after": "d200d1d13b74f64f4a460bdc26d4f06972d891da46a77ae2e9ea865d4b4362ed",
+  "tests_open": true,
+  "reason": "Text only, after the test: replay share of the defended agents, the narrow miss of H3, the small effect of the budget, the checks of the rivals, and the first result of the second check."
+ },
+ {
+  "time": "2026-12-25T15:52:18.248760+00:00",
+  "file": "v9/report.py",
+  "before": "d200d1d13b74f64f4a460bdc26d4f06972d891da46a77ae2e9ea865d4b4362ed",
+  "after": "126440b3ae1aa4925c235ac54069d73bc8a1c06be264f792849edaf8f06d8fbe",
+  "tests_open": true,
+  "reason": "Text only, after the test: the comparison with one related paper said that all checks are fixed in advance; only the early checks are."
+ },
+ {
+  "time": "2026-12-25T15:52:50.795209+00:00",
+  "file": "v9/report.py",
+  "before": "126440b3ae1aa4925c235ac54069d73bc8a1c06be264f792849edaf8f06d8fbe",
+  "after": "e39e283588b005333a18560344af6f1b8ae892329396cbb56570e07c9c2787b0",
+  "tests_open": true,
+  "reason": "Text only, after the test: one sentence that explains why the attack numbers in the claims table are a little higher than the averages at the top."
+ }
+]

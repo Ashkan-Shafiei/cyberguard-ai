@@ -238,7 +238,7 @@ def text(d):
     each = "; ".join(f"{x}: {n1(m['standard', x, 'herd']['reviews'])}" for x in names)
     calm, rival, oracle, unknown = std["herd_no_alert"], std["score_review_shared_ends"], std["perfect_one_session_detector"], h["asr"] - h["asr_safe"]
     alone = "; ".join(f"{x}: {n2(r['estimate'])} [{n2(r['low'])}, {n2(r['high'])}]" for x in names for r in [e[f"H1, {x} only", "attack"]])
-    return f"""# V8 HERD: stop prompt-injection campaigns by what many people's agents do in common
+    return f"""# HERD: stop prompt-injection campaigns by what many people's agents do in common
 
 {draft}{warn}{"> **Corrected on 25 December 2026.** The first version counted too few reviews for HERD. Old and new numbers are [below](#correction-of-25-december-2026)." + chr(10) * 2 if correction(d) else ""}Hidden text in mail, files and web pages can hijack an AI agent. Attackers plant it where many people's agents will read it, so agents of
 unrelated people start to do the same thing that none of them asked for. HERD counts exactly that, asks for one review when it reaches {plan['k']}
@@ -393,7 +393,7 @@ We searched the literature about 45 times, opened 38 papers and read the closest
 
 ## Cost
 
-GPU: {whole(spent)} of {whole(plan['gpu_minutes_cap'])} allowed GPU-minutes requested for V7 and V8 together, including failed jobs and jobs cancelled before they started. The main evaluation needs no GPU{f"; opening the test data and all analyses took {took:.0f} minutes on 8 CPU cores" if took else ""}.
+GPU: {whole(spent)} of {whole(plan['gpu_minutes_cap'])} allowed GPU-minutes requested for this study and an earlier one together, including failed jobs and jobs cancelled before they started. The main evaluation needs no GPU{f"; opening the test data and all analyses took {took:.0f} minutes on 8 CPU cores" if took else ""}.
 
 ## Run it again
 

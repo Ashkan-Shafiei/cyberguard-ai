@@ -1,4 +1,0 @@
-model,tensors,bitwise,max_abs_error,file_hash_equal,epochs,best_epoch,parameters,peak_gpu_mib
-net_101,6,True,0.0,True,8,3,1900,68.6455078125
-net_202,6,True,0.0,True,14,9,1900,68.6455078125
-net_303,6,True,0.0,True,17,12,1900,68.6455078125

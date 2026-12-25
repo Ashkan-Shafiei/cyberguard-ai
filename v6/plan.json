@@ -1,8 +1,0 @@
-{
- "seed": 672091, "splits": {"train": 1200, "validation": 240, "test": 400, "unseen": 400},
- "known": ["library", "scheduling", "catalog"], "held_out": ["exhibition", "dispatch"],
- "steps": 8, "external_scoring": false,
- "fixed_rule": "flag either observed revision notice or a failed most recent read on either source",
- "primary": "unseen workflow stale pair detection before authorization",
- "bootstrap": 2000
-}

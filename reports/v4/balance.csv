@@ -1,7 +1,0 @@
-split,condition,permutation_exact,common_first,independent_receipts,feedback_vs_status_changed,masked_fraction
-test,coupled,True,True,983040,0.578857421875,0
-test,half,True,True,983040,0.576171875,0.502294921875
-test,crossed,True,True,983040,0.583251953125,1
-transfer,coupled,True,True,368640,0.6028645833333334,0
-transfer,half,True,True,368640,0.6041666666666666,0.49811197916666666
-transfer,crossed,True,True,368640,0.6087239583333334,1

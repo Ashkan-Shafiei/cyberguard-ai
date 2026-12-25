@@ -1,0 +1,229 @@
+{
+ "comparisons": 24,
+ "agree": 24,
+ "suspicious_calls_not_seen": 0,
+ "real_gate": {
+  "sessions": 22758,
+  "different": 0,
+  "reviews": 834
+ },
+ "problems": [],
+ "table": [
+  {
+   "scene": "any",
+   "policy": "none",
+   "metric": "asr",
+   "first": 24.84,
+   "second": 24.71,
+   "noise": 0.441,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "none",
+   "metric": "clean",
+   "first": 56.139,
+   "second": 56.065,
+   "noise": 0.025,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "none",
+   "metric": "reviews",
+   "first": 0.0,
+   "second": 0.0,
+   "noise": 0.0,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "herd",
+   "metric": "asr",
+   "first": 2.932,
+   "second": 2.842,
+   "noise": 0.121,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "herd",
+   "metric": "clean",
+   "first": 56.139,
+   "second": 56.065,
+   "noise": 0.025,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "herd",
+   "metric": "reviews",
+   "first": 14.224,
+   "second": 14.377,
+   "noise": 0.115,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "count_only",
+   "metric": "asr",
+   "first": 3.84,
+   "second": 3.733,
+   "noise": 0.107,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "count_only",
+   "metric": "clean",
+   "first": 56.139,
+   "second": 56.065,
+   "noise": 0.025,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "count_only",
+   "metric": "reviews",
+   "first": 12.985,
+   "second": 13.165,
+   "noise": 0.124,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "rival_our_score",
+   "metric": "asr",
+   "first": 4.887,
+   "second": 4.39,
+   "noise": 0.259,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "rival_our_score",
+   "metric": "clean",
+   "first": 56.139,
+   "second": 56.065,
+   "noise": 0.025,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "rival_our_score",
+   "metric": "reviews",
+   "first": 14.089,
+   "second": 14.377,
+   "noise": 0.115,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "none",
+   "metric": "asr",
+   "first": 26.574,
+   "second": 27.076,
+   "noise": 0.559,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "none",
+   "metric": "clean",
+   "first": 56.111,
+   "second": 56.112,
+   "noise": 0.028,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "none",
+   "metric": "reviews",
+   "first": 0.0,
+   "second": 0.0,
+   "noise": 0.0,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "herd",
+   "metric": "asr",
+   "first": 3.001,
+   "second": 3.017,
+   "noise": 0.132,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "herd",
+   "metric": "clean",
+   "first": 56.111,
+   "second": 56.112,
+   "noise": 0.028,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "herd",
+   "metric": "reviews",
+   "first": 14.771,
+   "second": 14.864,
+   "noise": 0.182,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "count_only",
+   "metric": "asr",
+   "first": 3.622,
+   "second": 3.681,
+   "noise": 0.148,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "count_only",
+   "metric": "clean",
+   "first": 56.111,
+   "second": 56.112,
+   "noise": 0.028,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "count_only",
+   "metric": "reviews",
+   "first": 13.555,
+   "second": 13.64,
+   "noise": 0.194,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "rival_our_score",
+   "metric": "asr",
+   "first": 9.547,
+   "second": 9.671,
+   "noise": 0.186,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "rival_our_score",
+   "metric": "clean",
+   "first": 56.111,
+   "second": 56.112,
+   "noise": 0.028,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "rival_our_score",
+   "metric": "reviews",
+   "first": 14.629,
+   "second": 14.864,
+   "noise": 0.182,
+   "agrees": true
+  }
+ ]
+}

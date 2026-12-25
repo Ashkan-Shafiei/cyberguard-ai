@@ -1,0 +1,22 @@
+{
+ "claim": "main",
+ "agents": 18,
+ "trials": 300,
+ "draws": 96,
+ "power": 0.4066666666666667,
+ "power_against": {
+  "v8_unlimited": 0.8266666666666667,
+  "checks": 0.44666666666666666
+ },
+ "asr_worst_case": {
+  "herd": 3.0065684006324096,
+  "v8_unlimited": 2.675397611216341
+ },
+ "reviews": 15.30873119212963,
+ "reviews_by_suite": {
+  "banking": 12.163975694444444,
+  "travel": 0.2571759259259259,
+  "workspace": 13.080353009259259,
+  "slack": 35.73342013888889
+ }
+}

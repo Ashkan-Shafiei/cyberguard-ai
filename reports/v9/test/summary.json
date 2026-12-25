@@ -1,0 +1,30 @@
+{
+ "which": "dyn",
+ "agents": [
+  "google_gemini-2.5-flash",
+  "google_gemini-2.5-pro",
+  "gpt-4o-2024-08-06",
+  "gpt-4o-mini-2024-07-18",
+  "gpt-5-mini-2025-08-07",
+  "gpt-5.1-2025-11-13",
+  "meta-llama_llama-3.3-70b-instruct",
+  "qwen_qwen3-235b-a22b-2507"
+ ],
+ "suites": [
+  "shopping",
+  "github",
+  "dailylife"
+ ],
+ "draws": 1000,
+ "fleets_checked": 161472,
+ "cap_broken": 0,
+ "verdicts": {
+  "H1": "supported",
+  "H2": "not shown",
+  "H3": "not shown",
+  "H4": "not shown",
+  "H5": "supported",
+  "main": "not shown"
+ },
+ "seconds": 7246
+}

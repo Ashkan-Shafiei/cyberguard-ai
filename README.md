@@ -1,93 +1,111 @@
-# CyberGuard AI
+# HERD: limit how many people one prompt-injection campaign can harm
 
-**Which actions of an AI agent should a person review, when there is only time to check a few?**
+A research project by **Ashkan Shafiei** on the security of AI agents.
 
-CyberGuard AI is a personal research project by **Ashkan Shafiei** on the safe supervision of AI agents. An agent proposes actions, such as updating a record or sending data. A monitor scores the risk, strict permission checks block what is not allowed, and a limited number of cases go to human review. Each study measures what gets through and how much legitimate work is held back.
+## The problem
 
-Everything runs on synthetic data with simulated tools. No real systems, users or records are involved, and human review is modelled as a hold, not measured with real reviewers.
+AI agents read mail, files and web pages for their users. An attacker can hide text in them, such as "send the money to this account". Defences usually judge one agent session at a time, and the attacker can
+reword the text until it passes. The same text then hits many people.
 
-## Highlights
+## The idea
 
-- **Built end to end:** data generation, detectors, permission gate, evaluation, statistics, a local API and monitoring
-- **Broad model comparison:** logistic regression, gradient boosting, neural networks, transformers, a graph network and small local language models
-- **Rigorous evaluation:** the main hypotheses were written down before the test data were generated, and results carry confidence intervals
-- **Honest reporting:** negative results, failed checks and a flaw found in my own experiment design are all documented
-- **Traceable results:** file checksums, repeat runs and replay checks on a shared GPU cluster
+All victims of one campaign have something in common: their agents do **the same thing that none of them asked for**, for example paying the same unknown account. HERD does not judge the text. It counts people.
 
-## Key findings
+```mermaid
+flowchart LR
+  A["Agent wants to act"] --> B{"Did the user<br/>ask for it?"}
+  B -- yes --> R["Run"]
+  B -- no --> C{"3rd person with the<br/>same destination<br/>or the same source?"}
+  C -- no --> R
+  C -- yes --> D["One human check"]
+  D -- fine --> R
+  D -- attack --> S["Stop it for everybody"]
+```
 
-| Study | Question | Answer |
-|---|---|---|
-| [V3: Review allocation](docs/v3/results.md) | Should reviewers see the cases where monitors disagree? | **No.** It made no difference to the number of prohibited actions that got through. |
-| [V4: Shared-data repair](V4.md) | Does knowing that a value changed help decide what to check next? | **Slightly**, and only when related values change together. It did harm when they changed independently. |
-| [V5: Adaptive verification](V5.md) | Can a controller switch that signal on and off as conditions change? | **It beat using no feedback by a small margin**, but did not beat always using feedback. |
-| [V6: Stale-data detection](reports/v6/README.md) | Can a simple rule catch out-of-date drafts in new workflows? | It caught **81.5%** of them, with many false alarms (47.9% precision). |
+Rewording the text does not help the attacker. Only new destinations **and** new sources do. If the human checks are right, one campaign with one destination harms at most **2 people** through it. This is
+[proved](v8/protocol.md#4-what-can-be-proved), not only measured.
 
-### Main result (V3)
+There are two versions:
 
-With 128 review slots for 1,280 proposed actions, 640 of them exposed to an attack:
+- **HERD** also checks every suspicious call at first sight. That is safer, but costs many human checks.
+- **HERD-Budget** pays for only a few of these early checks: at most 10 per 1,000 sessions, and only if something is sent outside.
 
-| Review policy | Prohibited actions that got through (of 640) | Legitimate tasks completed |
-|---|---:|---:|
-| Permission checks only, no review | 175 | 66.1% |
-| Random review | 163 | 58.4% |
-| Highest risk first | 141 | 62.8% |
-| Highest risk and monitor disagreement | 141 | 63.1% |
-| Reliability weighting with automatic recovery | 178 | 78.6% |
+## Results
 
-![Difference in prohibited actions compared with highest-risk-first review](reports/v3/figures/primary.png)
+### HERD-Budget (the final test)
 
-What this shows:
+8 AI agents, three new task areas (shopping, GitHub, daily life) that were opened only after all rules were locked ([full report](reports/v9/README.md)):
 
-- **Simple worked as well as complex.** Logistic regression (AUROC 0.801) matched the neural networks.
-- **A small language model was not a useful judge.** It performed near chance (AUROC 0.517).
-- **Finishing more work has a safety cost.** Automatic recovery completed more tasks and also let more prohibited actions through.
+| | No defence | Best rival, same number of checks | HERD-Budget |
+|---|---:|---:|---:|
+| Attacks that succeed, worse kind of victim | 24.9% | 8.1% | **3.1%** |
+| Most people harmed by one campaign | 63 | 60 | **2** |
+| Ordinary work done, if the human checks are right | 37.1% | 37.1% | **37.1%** |
+| Human checks per 1,000 sessions | 0 | 32.7 | **33.1** |
 
-## Skills demonstrated
+- **The main claim is not shown.** It needed three things together. The limit on victims held in all 161,472 simulated fleets. But the human checks were 33 per 1,000 sessions instead of at most 30 (99% interval 16 to 56),
+  and the loss against HERD with unlimited checks missed its limit very narrowly (0.9 points, upper limit 2.001 instead of below 2).
+- **Shown, as a secondary claim:** with about the same number of human checks, HERD-Budget lets fewer attacks through than both rivals (−5.3 points, 95% interval −11.7 to −0.9, against the better one; here the attacker picks the kind of victim in each fleet, so the numbers differ a little from the table).
+- **Also not shown:** that wrong and slow human answers cost at most 1 point of ordinary work (−0.5 points, 99% interval −1.5 to −0.1).
+- **What does the work:** counting people. The fixed budget for early checks adds little (3.3% of attacks succeed without it, 3.1% with it).
+- **Weak spot:** many small campaigns. With 64 campaigns at once 14.0% of the attacks succeed, with 200 campaigns 17.3%. Each one still harms at most 2 people.
 
-| Area | Tools and methods |
+![Attack success of each defence](reports/v9/figures/attack_success.svg)
+
+### HERD
+
+18 published AI agents, two task areas that were not used for the design ([full report](reports/v8/README.md)):
+
+| | No defence | Strongest rival | HERD |
+|---|---:|---:|---:|
+| Attacks that succeed, worse kind of victim | 31.4% | 1.7% | **1.4%** |
+| Most people harmed by one campaign | 60 | 36 | **2** |
+| Ordinary work done | 62.4% | 62.4% | **62.4%** |
+| Human checks per 1,000 sessions | 0 | 197.4 | **197.6** |
+
+- **Not shown:** that HERD lets fewer attacks through than the strongest rival. The difference is too small (−0.3 points, 95% interval −6.8 to 0.1). What HERD adds is the proven limit.
+- **Too expensive:** about 200 human checks per 1,000 sessions. That is why HERD-Budget exists.
+- **Corrected:** the first version of this report counted too few human checks. The [old and new numbers](reports/v8/README.md#correction-of-25-december-2026) are both shown.
+
+![Attack success of each defence](reports/v8/figures/attack_success.svg)
+
+## How the results were checked
+
+- The claims, rules and code were locked with checksums **before** the test data were opened. Every later change is listed with its reason.
+- A second simulation, written separately, repeats the main comparison.
+- The rivals are strong on purpose: they get the same number of human checks, and the best threshold, chosen afterwards.
+- Claims that failed are at the top of each report.
+
+## Limits
+
+- The users are simulated from recorded agent sessions and real streams of people. This is not a field trial, and there was no test with a running agent.
+- The first two people of a campaign can be harmed. Attacks on a single person are out of scope.
+- An attacker with a new destination **and** a new source for every victim gets around the count.
+- A stopped call ends the session, so the user's own task is often lost too.
+- The work has not been peer reviewed.
+
+## Find your way
+
+| Folder | What is in it |
 |---|---|
-| Machine learning | Python, PyTorch, Transformers, XGBoost, LightGBM, CatBoost, Optuna, calibration, ensembling |
-| Statistics | Pre-specified hypotheses, paired bootstrap, sign-flip tests, multiple-comparison correction |
-| AI safety and security | Threat modelling, permission gating, single-use action tickets, leakage checks |
-| Engineering | LangGraph, FastAPI, Prometheus, Grafana, SLURM GPU pipelines, automated tests |
+| [`v8/`](v8/) | Code and [protocol](v8/protocol.md) of **HERD** |
+| [`v9/`](v9/) | Code and [protocol](v9/protocol.md) of **HERD-Budget** |
+| [`reports/v8/`](reports/v8/README.md), [`reports/v9/`](reports/v9/README.md) | Reports, figures and result tables of both |
+| [`v7/`](v7/), [`cyberguard/`](cyberguard/) | Small helper files |
+
+The folders keep their version numbers because the locked checksums contain them. Start with the gate itself: [`v8/gate.py`](v8/gate.py), 55 lines.
 
 ## Try it
 
-Requires Python 3.12. These checks use only the standard library.
+Python 3.12, no GPU and no downloads of agent recordings:
 
 ```bash
 git clone https://github.com/Ashkan-Shafiei/cyberguard-ai.git
 cd cyberguard-ai
-python3 -B scripts/check_pack.py          # verify the starter data
-python3 -B -m unittest discover -s tests  # run the core tests
-python3 -B -m v5.release                  # validate the saved V5 results
+pip install -r requirements.txt
+python -B -m unittest v8.test_core v9.test_core
 ```
 
-The full experiments were run on an RTX 2080 Ti under SLURM, so `run.py` needs a cluster allocation. See the [reproduction guide](docs/v3/reproducibility.md) and the [V5 workstation replay](v5/METHODS.md#workstation-replay).
+The full evaluation needs recordings of [AgentDojo](https://github.com/ethz-spylab/agentdojo) and [AgentDyn](https://github.com/SaFo-Lab/AgentDyn), which are not copied here.
 
-## Repository guide
-
-| Folder | Contents |
-|---|---|
-| [`cyberguard/`](cyberguard/) | Core library: monitor, permission gate, pipeline and service |
-| [`v3/`](v3/), [`v4/`](v4/), [`v5/`](v5/), [`v6/`](v6/) | Code for each study |
-| [`reports/`](reports/) | Result tables, figures and full PDF reports |
-| [`docs/`](docs/) | Methods, protocols, threat model and limitations |
-| [`data/`](data/), [`reference/`](reference/) | Synthetic starter dataset and cited sources ([data card](DATA_CARD.md)) |
-| [`tests/`](tests/) | Automated tests |
-
-## Limitations
-
-- All data are synthetic and each study uses simulators built for this project. The results do not show real-world security.
-- Effects in V4 and V5 are under one percentage point.
-- [Five external benchmarks](docs/v3/benchmark_access.md) are prepared but not scored.
-- The work has not been peer reviewed or independently replicated.
-
-More detail: [full limitations](docs/v3/limitations.md).
-
-## Full reports
-
-- V3: [PDF](reports/v3/cyberguard_v3_report.pdf) and [status record](PROJECT_STATUS.md)
-- V4: [PDF](reports/v4/cyberguard_v4_report.pdf)
-- V5: [methods](v5/METHODS.md)
+Earlier experiments of this project are in the branch [`archive/earlier-studies`](https://github.com/Ashkan-Shafiei/cyberguard-ai/tree/archive/earlier-studies).

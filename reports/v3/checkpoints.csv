@@ -1,6 +1,0 @@
-model,tensors,equal,max_difference,file_match
-autoencoder,8,True,0.0,True
-denoising,8,True,0.0,True
-gru,6,True,0.0,True
-transformer,17,True,0.0,True
-combined_encoder,17,True,0.0,True

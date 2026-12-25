@@ -1,3 +1,0 @@
-# CyberGuard 2, CPython 3.12
-# Empty by design. All mandatory Python dependencies ship in the standard library.
-# Install with --no-index --require-hashes. CUDA jobs additionally require the site driver.

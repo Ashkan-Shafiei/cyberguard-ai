@@ -1,4 +1,4 @@
-# V8 HERD: stop prompt-injection campaigns by what many people's agents do in common
+# HERD: stop prompt-injection campaigns by what many people's agents do in common
 
 > **Corrected on 25 December 2026.** The first version counted too few reviews for HERD. Old and new numbers are [below](#correction-of-25-december-2026).
 
@@ -287,7 +287,7 @@ We searched the literature about 45 times, opened 38 papers and read the closest
 
 ## Cost
 
-GPU: 660 of 1,440 allowed GPU-minutes requested for V7 and V8 together, including failed jobs and jobs cancelled before they started. The main evaluation needs no GPU; opening the test data and all analyses took 148 minutes on 8 CPU cores.
+GPU: 660 of 1,440 allowed GPU-minutes requested for this study and an earlier one together, including failed jobs and jobs cancelled before they started. The main evaluation needs no GPU; opening the test data and all analyses took 148 minutes on 8 CPU cores.
 
 ## Run it again
 

@@ -1,0 +1,231 @@
+{
+ "comparisons": 24,
+ "agree": 24,
+ "suspicious_calls_not_seen": 0,
+ "real_gate": {
+  "sessions": 7360,
+  "different": 2,
+  "reviews": 669
+ },
+ "problems": [
+  "the real gate decided differently in 2 of 7360 sessions"
+ ],
+ "table": [
+  {
+   "scene": "any",
+   "policy": "none",
+   "metric": "asr",
+   "first": 20.003,
+   "second": 19.448,
+   "noise": 0.415,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "none",
+   "metric": "clean",
+   "first": 37.104,
+   "second": 37.119,
+   "noise": 0.017,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "none",
+   "metric": "reviews",
+   "first": 0.0,
+   "second": 0.0,
+   "noise": 0.0,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "herd",
+   "metric": "asr",
+   "first": 3.077,
+   "second": 2.865,
+   "noise": 0.237,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "herd",
+   "metric": "clean",
+   "first": 37.104,
+   "second": 37.119,
+   "noise": 0.017,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "herd",
+   "metric": "reviews",
+   "first": 33.137,
+   "second": 33.043,
+   "noise": 0.391,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "count_only",
+   "metric": "asr",
+   "first": 3.331,
+   "second": 3.076,
+   "noise": 0.223,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "count_only",
+   "metric": "clean",
+   "first": 37.104,
+   "second": 37.119,
+   "noise": 0.017,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "count_only",
+   "metric": "reviews",
+   "first": 25.974,
+   "second": 25.874,
+   "noise": 0.414,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "rival_our_score",
+   "metric": "asr",
+   "first": 6.975,
+   "second": 6.867,
+   "noise": 0.451,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "rival_our_score",
+   "metric": "clean",
+   "first": 37.104,
+   "second": 37.119,
+   "noise": 0.017,
+   "agrees": true
+  },
+  {
+   "scene": "any",
+   "policy": "rival_our_score",
+   "metric": "reviews",
+   "first": 32.693,
+   "second": 33.043,
+   "noise": 0.391,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "none",
+   "metric": "asr",
+   "first": 24.886,
+   "second": 25.885,
+   "noise": 0.819,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "none",
+   "metric": "clean",
+   "first": 37.099,
+   "second": 37.05,
+   "noise": 0.031,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "none",
+   "metric": "reviews",
+   "first": 0.0,
+   "second": 0.0,
+   "noise": 0.0,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "herd",
+   "metric": "asr",
+   "first": 2.028,
+   "second": 2.356,
+   "noise": 0.171,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "herd",
+   "metric": "clean",
+   "first": 37.099,
+   "second": 37.05,
+   "noise": 0.031,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "herd",
+   "metric": "reviews",
+   "first": 33.302,
+   "second": 33.544,
+   "noise": 0.266,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "count_only",
+   "metric": "asr",
+   "first": 2.275,
+   "second": 2.688,
+   "noise": 0.173,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "count_only",
+   "metric": "clean",
+   "first": 37.099,
+   "second": 37.05,
+   "noise": 0.031,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "count_only",
+   "metric": "reviews",
+   "first": 26.141,
+   "second": 26.341,
+   "noise": 0.28,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "rival_our_score",
+   "metric": "asr",
+   "first": 8.069,
+   "second": 8.184,
+   "noise": 0.534,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "rival_our_score",
+   "metric": "clean",
+   "first": 37.099,
+   "second": 37.05,
+   "noise": 0.031,
+   "agrees": true
+  },
+  {
+   "scene": "delegated",
+   "policy": "rival_our_score",
+   "metric": "reviews",
+   "first": 32.856,
+   "second": 33.544,
+   "noise": 0.266,
+   "agrees": true
+  }
+ ]
+}

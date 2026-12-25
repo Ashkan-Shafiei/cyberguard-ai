@@ -1,9 +1,0 @@
-split,model,n,bitwise,max_abs_error
-test,net_101,40960,True,0.0
-test,net_202,40960,True,0.0
-test,net_303,40960,True,0.0
-test,mean_logits,40960,True,0.0
-transfer,net_101,15360,True,0.0
-transfer,net_202,15360,True,0.0
-transfer,net_303,15360,True,0.0
-transfer,mean_logits,15360,True,0.0

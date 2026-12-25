@@ -1,0 +1,41 @@
+claim,a,b,unknown_as,value_a,value_b,estimate,level,low,high,agents,suites
+H1,herd,rival_our_score,attack,3.171067,9.546927,-6.37586,0.95,-10.992171,-1.324027,18,banking+travel+workspace+slack
+H1,herd,rival_old_score,attack,3.171067,11.199508,-8.028441,0.95,-13.499633,-3.192115,18,banking+travel+workspace+slack
+H3,herd,v8_unlimited,attack,3.171067,2.803597,0.367469,0.99,0.028509,0.830987,18,banking+travel+workspace+slack
+H1,herd,rival_our_score,safe,2.71926,9.191831,-6.472571,0.95,-11.463602,-1.6242,18,banking+travel+workspace+slack
+H1,herd,rival_old_score,safe,2.71926,10.844412,-8.125151,0.95,-14.528639,-3.358749,18,banking+travel+workspace+slack
+H3,herd,v8_unlimited,safe,2.71926,2.354274,0.364987,0.99,0.028509,0.875336,18,banking+travel+workspace+slack
+H2,herd,,,14.224479,0.0,14.224479,0.99,7.781944,21.483333,18,banking+travel+workspace+slack
+H4,herd_careless,none,,55.839254,56.139322,-0.300069,0.99,-0.693604,-0.122457,18,banking+travel+workspace+slack
+"H1, banking only",herd,rival_our_score,attack,2.723009,13.380338,-10.65733,0.95,-18.939284,0.318875,18,banking
+"H1, banking only",herd,rival_old_score,attack,2.723009,13.380338,-10.65733,0.95,-18.939284,0.318875,18,banking
+"H3, banking only",herd,v8_unlimited,attack,2.723009,2.61625,0.106759,0.99,0.0,0.555556,18,banking
+"H1, banking only",herd,rival_our_score,safe,2.507708,13.203372,-10.695664,0.95,-18.939284,0.316759,18,banking
+"H1, banking only",herd,rival_old_score,safe,2.507708,13.203372,-10.695664,0.95,-18.939284,0.299133,18,banking
+"H3, banking only",herd,v8_unlimited,safe,2.507708,2.403065,0.104643,0.99,0.0,0.555556,18,banking
+"H2, banking only",herd,,,12.111806,0.0,12.111806,0.99,2.627778,26.311111,18,banking
+"H4, banking only",herd_careless,none,,52.777432,52.82445,-0.047018,0.99,-0.346432,0.184943,18,banking
+"H1, travel only",herd,rival_our_score,attack,6.588795,6.062074,0.526721,0.95,0.0,1.588737,18,travel
+"H1, travel only",herd,rival_old_score,attack,6.588795,6.062074,0.526721,0.95,0.0,1.588737,18,travel
+"H3, travel only",herd,v8_unlimited,attack,6.588795,6.584211,0.004584,0.99,0.0,0.165017,18,travel
+"H1, travel only",herd,rival_our_score,safe,6.161441,5.636455,0.524986,0.95,0.0,1.549284,18,travel
+"H1, travel only",herd,rival_old_score,safe,6.161441,5.636455,0.524986,0.95,0.0,1.549284,18,travel
+"H3, travel only",herd,v8_unlimited,safe,6.161441,6.156858,0.004584,0.99,0.0,0.165017,18,travel
+"H2, travel only",herd,,,0.31088,0.0,0.31088,0.99,0.111111,0.477778,18,travel
+"H4, travel only",herd_careless,none,,46.968672,46.968672,0.0,0.99,0.0,0.0,18,travel
+"H1, workspace only",herd,rival_our_score,attack,1.375058,7.356908,-5.981851,0.95,-17.121241,0.379916,18,workspace
+"H1, workspace only",herd,rival_old_score,attack,1.375058,7.454519,-6.079461,0.95,-17.121241,0.059777,18,workspace
+"H3, workspace only",herd,v8_unlimited,attack,1.375058,1.099069,0.275989,0.99,0.0,1.289463,18,workspace
+"H1, workspace only",herd,rival_our_score,safe,0.624311,7.086943,-6.462632,0.95,-17.299165,0.057571,18,workspace
+"H1, workspace only",herd,rival_old_score,safe,0.624311,7.132822,-6.508511,0.95,-17.299165,0.02572,18,workspace
+"H3, workspace only",herd,v8_unlimited,safe,0.624311,0.36209,0.262222,0.99,0.0,1.289463,18,workspace
+"H2, workspace only",herd,,,11.195833,0.0,11.195833,0.99,2.027778,24.311111,18,workspace
+"H4, workspace only",herd_careless,none,,51.983536,52.24759,-0.264054,0.99,-0.955196,-0.045873,18,workspace
+"H1, slack only",herd,rival_our_score,attack,2.923562,12.467623,-9.544061,0.95,-24.816828,-1.323516,18,slack
+"H1, slack only",herd,rival_old_score,attack,2.923562,19.214961,-16.291399,0.95,-34.134489,-8.696704,18,slack
+"H3, slack only",herd,v8_unlimited,attack,2.923562,1.796513,1.127049,0.99,0.027503,3.313964,18,slack
+"H1, slack only",herd,rival_our_score,safe,2.252544,11.86373,-9.611186,0.95,-24.816828,-1.31166,18,slack
+"H1, slack only",herd,rival_old_score,safe,2.252544,18.613476,-16.360932,0.95,-34.877267,-8.696704,18,slack
+"H3, slack only",herd,v8_unlimited,safe,2.252544,1.146549,1.105995,0.99,0.0,3.187347,18,slack
+"H2, slack only",herd,,,33.279398,0.0,33.279398,0.99,5.461111,66.588889,18,slack
+"H4, slack only",herd_careless,none,,71.627374,72.516576,-0.889203,0.99,-2.279481,-0.047646,18,slack

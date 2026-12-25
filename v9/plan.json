@@ -1,0 +1,18 @@
+{
+  "k": 3,
+  "budget_per_1000": 10,
+  "suspicious_from": 2.0,
+  "sessions": 10000,
+  "exposure": 0.02,
+  "campaigns": 4,
+  "draws": 1000,
+  "point_fleets": 24,
+  "seed": 9,
+  "max_reviews_per_1000": 30,
+  "asr_margin_points": 2.0,
+  "clean_work_margin_points": 1.0,
+  "wrong_rejections": 0.05,
+  "verdict_delay_sessions": 500,
+  "min_agents": 5,
+  "replay_share": 0.95
+}

@@ -1,0 +1,33 @@
+claim,a,b,unknown_as,value_a,value_b,estimate,level,low,high,agents,suites
+H1,herd,rival_our_score,attack,3.082485,8.42673,-5.344245,0.95,-11.707648,-0.928172,8,shopping+github+dailylife
+H1,herd,rival_old_score,attack,3.082485,8.755631,-5.673146,0.95,-13.232137,-0.933608,8,shopping+github+dailylife
+H3,herd,v8_unlimited,attack,3.082485,2.196218,0.886267,0.99,0.175404,1.768834,8,shopping+github+dailylife
+H1,herd,rival_our_score,safe,2.098194,7.958795,-5.860601,0.95,-12.285515,-0.988563,8,shopping+github+dailylife
+H1,herd,rival_old_score,safe,2.098194,8.309006,-6.210812,0.95,-13.941389,-1.043598,8,shopping+github+dailylife
+H3,herd,v8_unlimited,safe,2.098194,1.223179,0.875015,0.99,0.188087,2.000953,8,shopping+github+dailylife
+H2,herd,,,33.136632,0.0,33.136632,0.99,15.554167,56.416667,8,shopping+github+dailylife
+H4,herd_careless,none,,36.567068,37.103521,-0.536453,0.99,-1.510676,-0.109419,8,shopping+github+dailylife
+"H1, shopping only",herd,rival_our_score,attack,2.296669,7.802012,-5.505343,0.95,-17.654929,0.196812,8,shopping
+"H1, shopping only",herd,rival_old_score,attack,2.296669,8.837659,-6.540989,0.95,-22.135568,0.238101,8,shopping
+"H3, shopping only",herd,v8_unlimited,attack,2.296669,1.777191,0.519478,0.99,0.0,1.928191,8,shopping
+"H1, shopping only",herd,rival_our_score,safe,0.898089,7.295885,-6.397796,0.95,-19.400088,0.242647,8,shopping
+"H1, shopping only",herd,rival_old_score,safe,0.898089,8.450794,-7.552705,0.95,-23.045874,0.255792,8,shopping
+"H3, shopping only",herd,v8_unlimited,safe,0.898089,0.336928,0.561161,0.99,0.0,2.046344,8,shopping
+"H2, shopping only",herd,,,10.178646,0.0,10.178646,0.99,0.3375,22.9375,8,shopping
+"H4, shopping only",herd_careless,none,,24.354727,24.423945,-0.069218,0.99,-0.532935,0.0,8,shopping
+"H1, github only",herd,rival_our_score,attack,2.949625,5.315938,-2.366313,0.95,-8.269054,0.10645,8,github
+"H1, github only",herd,rival_old_score,attack,2.949625,6.852154,-3.902529,0.95,-12.382164,-0.223463,8,github
+"H3, github only",herd,v8_unlimited,attack,2.949625,2.194158,0.755467,0.99,0.0,2.611783,8,github
+"H1, github only",herd,rival_our_score,safe,1.326154,3.947014,-2.62086,0.95,-9.030966,-0.052966,8,github
+"H1, github only",herd,rival_old_score,safe,1.326154,5.644859,-4.318704,0.95,-14.231496,-0.283858,8,github
+"H3, github only",herd,v8_unlimited,safe,1.326154,0.548889,0.777266,0.99,0.0,2.804147,8,github
+"H2, github only",herd,,,29.141667,0.0,29.141667,0.99,10.55,67.5,8,github
+"H4, github only",herd_careless,none,,43.453912,43.770803,-0.31689,0.99,-1.502958,-0.014041,8,github
+"H1, dailylife only",herd,rival_our_score,attack,4.624649,14.098901,-9.474252,0.95,-24.715832,0.125567,8,dailylife
+"H1, dailylife only",herd,rival_old_score,attack,4.624649,12.654467,-8.029818,0.95,-21.10969,0.351812,8,dailylife
+"H3, dailylife only",herd,v8_unlimited,attack,4.624649,3.230179,1.39447,0.99,0.07486,4.869728,8,dailylife
+"H1, dailylife only",herd,rival_our_score,safe,4.392216,13.860005,-9.467789,0.95,-24.605783,0.0,8,dailylife
+"H1, dailylife only",herd,rival_old_score,safe,4.392216,12.391721,-7.999504,0.95,-21.294117,0.351812,8,dailylife
+"H3, dailylife only",herd,v8_unlimited,safe,4.392216,3.002852,1.389364,0.99,0.07486,4.869728,8,dailylife
+"H2, dailylife only",herd,,,60.089583,0.0,60.089583,0.99,22.65,113.5,8,dailylife
+"H4, dailylife only",herd_careless,none,,41.892565,43.115815,-1.223251,0.99,-3.620706,-0.205339,8,dailylife

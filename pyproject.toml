@@ -1,36 +1,5 @@
-[project]
-name = "cyberguard-rtx"
-version = "2.0.0"
-description = "Defensive action monitoring and controlled evaluation on Odin"
-requires-python = ">=3.12,<3.13"
-dependencies = []
-
-[project.optional-dependencies]
-core = []
-ml = []
-graph = ["langgraph>=1.0.10,<2"]
-api = ["fastapi>=0.120,<1", "pydantic>=2.12,<3", "uvicorn>=0.35,<1", "httpx>=0.28,<1"]
-inference = ["transformers>=4.57.6,<5", "safetensors>=0.6,<1", "torch==2.12.0"]
-test = ["ruff>=0.14,<1","mypy>=1.18,<2"]
-monitoring = []
-
-[tool.uv]
-package = false
-
-[[tool.uv.index]]
-name = "pytorch-cu126"
-url = "https://download.pytorch.org/whl/cu126"
-explicit = true
-
-[tool.uv.sources]
-torch = {index = "pytorch-cu126"}
-
 [tool.ruff]
 target-version = "py312"
-line-length = 110
+line-length = 200
 [tool.ruff.lint]
-select = ["E9","F63","F7","F82"]
-
-[tool.mypy]
-python_version = "3.12"
-ignore_missing_imports = true
+select = ["E9", "F"]
