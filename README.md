@@ -25,6 +25,10 @@ flowchart LR
 Rewording the text does not help the attacker. Only new destinations **and** new sources do. If the human checks are right, one campaign with one destination harms at most **2 people** through it. This is
 [proved](v8/protocol.md#4-what-can-be-proved), not only measured.
 
+The full design, with the four stages of the gate:
+
+![Architecture of the HERD gate](docs/diagrams/fig2_architecture.png)
+
 There are two versions:
 
 - **HERD** also checks every suspicious call at first sight. That is safer, but costs many human checks.
@@ -91,6 +95,7 @@ There are two versions:
 | [`v8/`](v8/) | Code and [protocol](v8/protocol.md) of **HERD** |
 | [`v9/`](v9/) | Code and [protocol](v9/protocol.md) of **HERD-Budget** |
 | [`reports/v8/`](reports/v8/README.md), [`reports/v9/`](reports/v9/README.md) | Reports, figures and result tables of both |
+| [`docs/diagrams/`](docs/diagrams/) | The four diagrams, as images and as editable draw.io files |
 | [`v7/`](v7/), [`cyberguard/`](cyberguard/) | Small helper files |
 
 The folders keep their version numbers because the locked checksums contain them. Start with the gate itself: [`v8/gate.py`](v8/gate.py), 55 lines.
@@ -109,3 +114,9 @@ python -B -m unittest v8.test_core v9.test_core
 The full evaluation needs recordings of [AgentDojo](https://github.com/ethz-spylab/agentdojo) and [AgentDyn](https://github.com/SaFo-Lab/AgentDyn), which are not copied here.
 
 Earlier experiments of this project are in the branch [`archive/earlier-studies`](https://github.com/Ashkan-Shafiei/cyberguard-ai/tree/archive/earlier-studies).
+
+## Cite and licence
+
+A paper with the title *HERD: Bounding the number of victims of prompt injection campaigns across fleets of LLM agents* is in preparation. Until it is published, please cite this repository with the data in [`CITATION.cff`](CITATION.cff).
+
+The code and the result files are under the [MIT licence](LICENSE). The file [`v8/public_suffix_list.dat`](v8/public_suffix_list.dat) is the [Public Suffix List](https://publicsuffix.org) and stays under the Mozilla Public License 2.0. AgentDojo, AgentDyn, WildChat, the Enron corpus and LLMail-Inject keep their own licences and are not copied here.

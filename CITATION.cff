@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "HERD: Bounding the number of victims of prompt injection campaigns across fleets of LLM agents"
+type: software
+authors:
+  - family-names: Shafiei
+    given-names: Ashkan
+repository-code: "https://github.com/Ashkan-Shafiei/cyberguard-ai"
+license: MIT
+keywords:
+  - prompt injection
+  - LLM agents
+  - human oversight
+  - anomaly detection

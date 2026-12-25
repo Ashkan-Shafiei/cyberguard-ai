@@ -147,7 +147,7 @@ def live():
 
 
 def correction(d):
-    """Old and new numbers side by side. The old ones are the published files of commit a5d7f4d."""
+    """Old and new numbers side by side. The old ones are the files of the first published version, kept in reports/v8/before_correction."""
     from .report import table as read
     from .verify import verdicts
     src = ROOT / "reports/v8/before_correction"
